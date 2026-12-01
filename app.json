@@ -2,7 +2,7 @@
   "expo": {
     "name": "Leoqo Football Quiz",
     "slug": "leoqo-football-quiz",
-    "version": "0.5.8",
+    "version": "0.6.0",
     "orientation": "portrait",
     "icon": "./assets/brand/lion-ball.png",
     "userInterfaceStyle": "light",
@@ -16,7 +16,12 @@
       "permissions": [
         "android.permission.MODIFY_AUDIO_SETTINGS"
       ],
-      "icon": "./assets/brand/lion-ball.png"
+      "icon": "./assets/brand/lion-ball.png",
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
     },
     "web": {
       "favicon": "./assets/brand/lion-ball.png",
@@ -38,7 +43,8 @@
           "enableBackgroundPlayback": false
         }
       ],
-      "expo-asset"
+      "expo-asset",
+      "expo-notifications"
     ],
     "scheme": "leoqo",
     "extra": {

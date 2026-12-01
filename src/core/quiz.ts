@@ -20,13 +20,15 @@ export type Answer = { questionId: string; value: string; correct: boolean; hint
 export type Session = {
   id: string; mode: Mode; difficulty: Difficulty; questionIds: string[]; answers: Answer[];
   index: number; seed: string; daily: boolean; family: boolean; completed: boolean;
+  /** A friend's score on this exact question set, from a shared challenge code. */
+  challenge?: {score:number};
 };
 export type Profile = {
   lineupProgress?: LineupProgress;
   totals?: {rounds:number;answered:number;correct:number};
   dailyCompleted?: string[]; latestDaily?: Session|null;
   version: 1; solved?: string[]; seen: string[]; mistakes: string[]; history: Session[]; session: Session | null;
-  largeText: boolean; sound: boolean; timed: boolean; difficulty: Difficulty; reports: { questionId: string; reason: string; at: string }[];
+  largeText: boolean; sound: boolean; timed: boolean; reminder?: boolean; difficulty: Difficulty; reports: { questionId: string; reason: string; at: string }[];
 };
 export const TIMER_SECONDS = 20;
 export const initialProfile = (): Profile => ({ version: 1, solved: [], seen: [], mistakes: [], history: [], session: null, largeText: false, sound: false, timed: false, difficulty: 'fan', reports: [] });
@@ -156,7 +158,8 @@ export function hydrate(raw: string | null, bank: Question[]): Profile {
     || !Array.isArray(p.reports) || !p.reports.every(r => record(r) && typeof r.questionId === 'string' && typeof r.reason === 'string' && typeof r.at === 'string')
     || !['starter', 'fan', 'expert'].includes(String(p.difficulty))
     || typeof p.largeText !== 'boolean' || typeof p.sound !== 'boolean'
-    || (p.timed !== undefined && typeof p.timed !== 'boolean')) {
+    || (p.timed !== undefined && typeof p.timed !== 'boolean')
+    || (p.reminder !== undefined && typeof p.reminder !== 'boolean')) {
     throw new Error('Saved data could not be read. Export it before resetting.');
   }
   if(p.lineupProgress!==undefined&&!validLineupProgress(p.lineupProgress))throw new Error('Saved lineup progress could not be read.');
@@ -187,6 +190,7 @@ function validSession(value: unknown): value is Session {
     || typeof value.index !== 'number' || value.index < 0 || value.index >= value.questionIds.length
     || typeof value.daily !== 'boolean' || typeof value.family !== 'boolean' || typeof value.completed !== 'boolean') return false;
   const ids = value.questionIds;
+  if (value.challenge !== undefined && (!record(value.challenge) || !Number.isInteger(value.challenge.score) || Number(value.challenge.score) < 0 || Number(value.challenge.score) > ids.length)) return false;
   if (!value.answers.every((a, i) => record(a) && a.questionId === ids[i]
     && typeof a.value === 'string' && typeof a.correct === 'boolean' && typeof a.hinted === 'boolean')) return false;
   return value.completed
