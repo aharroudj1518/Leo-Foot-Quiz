@@ -35,3 +35,22 @@ Expo hook reference: https://docs.expo.dev/build-reference/npm-hooks/
 Squads and current-season facts are refreshed in the first week of September and the first week of February, and after a World Cup or European Championship.
 
 Settings shows "Content updated to <date>". The date is `contentUpdatedTo` in `src/content/editorial-status.json`. The content scripts (`build-content.py`, `add-visual-content.mjs`, `add-connections.mjs`, `import-club-season.mjs`) set it to the day they run; do not type it in UI code.
+
+## Reviewing questions
+
+`node scripts/review-queue.mjs` prints the next 30 questions to review, hand-written questions first (every category except squads), Starter, then Fan, then Expert. `node scripts/review-queue.mjs 2` prints sitting 2.
+
+For each question, open the source, check the fact, the wording and that it suits a reader aged 10 to 12, then record the result under your own name:
+
+```
+node scripts/review-queue.mjs approve starter-world-host-2022 --reviewer "Your name"
+node scripts/review-queue.mjs reject starter-rules-bleeding --reviewer "Your name" --note "Wording unclear"
+```
+
+This writes `review-ledger.json` with the content hash, so an edited question shows up for review again. Fix rejected questions in the content scripts and review them again.
+
+## Player photo rule
+
+No player convicted of a violent or sexual offence appears as a photo. Court convictions only: accusations, charges and acquittals do not count. The owner decides each removal. A removed photo is deleted, not swapped for another player.
+
+Check every new portrait before adding it. Add an excluded player's name to `players` in `src/content/excluded-players.json`; `tests/content-rules.test.ts` then fails while that name is still a photo or an answer anywhere in the bank. The check of the 86 portraits from 12 Dec 2026 is in `docs/research/conviction-check.md`.

@@ -6,21 +6,29 @@ test('exhausted topics offer explicit revision and do not replace progress on ca
   await page.getByRole('tab', { name: 'Settings', exact: true }).click();
   await page.getByRole('button', { name: 'Starter difficulty', exact: true }).click();
   await page.getByRole('tab', { name: 'Play', exact: true }).click();
-  await page.getByRole('button', { name: /Know the game, 15 questions/ }).click();
-  for (let i = 1; i <= 5; i++) {
-    await page.getByRole('button', { name: 'Skip question', exact: true }).click();
-    await page
-      .getByRole('button', { name: i === 5 ? 'See my result' : 'Next question', exact: true })
-      .click();
+  await page.getByRole('button', { name: /^Know the game, \d+ questions/ }).click();
+  const seenAll = page.getByText('You’ve seen this set.', { exact: true });
+  let saved: string | null = null;
+  // Play Starter rounds until every Starter rules question has been seen.
+  for (let round = 1; !(await seenAll.isVisible()); round++) {
+    expect(round).toBeLessThan(8);
+    const label = await page.getByText(/^QUESTION 1 OF \d+$/).textContent();
+    const total = Number(label!.match(/\d+$/)![0]);
+    for (let i = 1; i <= total; i++) {
+      await page.getByRole('button', { name: 'Skip question', exact: true }).click();
+      await page
+        .getByRole('button', { name: i === total ? 'See my result' : 'Next question', exact: true })
+        .click();
+    }
+    saved = await page.evaluate(() => localStorage.getItem('leoqo.profile.v1'));
+    await page.getByRole('button', { name: 'Play another round', exact: true }).click();
+    await expect(seenAll.or(page.getByText(/^QUESTION 1 OF \d+$/))).toBeVisible();
   }
-  const saved = await page.evaluate(() => localStorage.getItem('leoqo.profile.v1'));
-  await page.getByRole('button', { name: 'Play another round', exact: true }).click();
-  await expect(page.getByText('You’ve seen this set.', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Explore another topic', exact: true }).click();
   expect(await page.evaluate(() => localStorage.getItem('leoqo.profile.v1'))).toBe(saved);
-  await page.getByRole('button', { name: /Know the game, 15 questions/ }).click();
+  await page.getByRole('button', { name: /^Know the game, \d+ questions/ }).click();
   await page.getByRole('button', { name: 'Start a revision round', exact: true }).click();
-  await expect(page.getByText('QUESTION 1 OF 5')).toBeVisible();
+  await expect(page.getByText(/^QUESTION 1 OF \d+$/)).toBeVisible();
 });
 test('daily challenge becomes available after UTC midnight without reloading', async ({ page }) => {
   await page.clock.install({ time: new Date('2026-09-09T23:59:50Z') });
