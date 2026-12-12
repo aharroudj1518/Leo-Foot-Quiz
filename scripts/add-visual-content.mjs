@@ -249,6 +249,7 @@ fs.writeFileSync(new URL('questions.json', dir), JSON.stringify(bank, null, 2) +
 const editorial = JSON.parse(fs.readFileSync(new URL('editorial-status.json', dir), 'utf8'));
 editorial.questions = bank.length;
 editorial.independentEditorialApproval = false;
+editorial.contentUpdatedTo = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(new URL('editorial-status.json', dir), JSON.stringify(editorial, null, 2) + '\n');
 const crests = JSON.parse(
   fs.readFileSync(new URL('../assets/crests/manifest.json', import.meta.url), 'utf8'),

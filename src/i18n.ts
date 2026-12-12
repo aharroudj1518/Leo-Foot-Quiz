@@ -126,12 +126,28 @@ export const en = {
   settings_default_difficulty: 'Default difficulty',
   settings_saved_device_title: 'Saved on this device',
   settings_saved_device_body:
-    'Your rounds and preferences stay here. Cloud backup is not connected in this first version. Export your progress before changing devices.',
+    'Your rounds and preferences stay here. Cloud backup is not connected in this first version. Export your progress before changing devices, then import it on the new one.',
   settings_export_progress: 'Export my progress',
+  settings_import_progress: 'Import my progress',
+  import_title: 'Import a progress file',
+  import_body:
+    'Paste the text of a progress file exported from Leoqo. Importing replaces the progress on this device.',
+  import_label: 'Progress file text',
+  import_choose_file: 'Choose a file',
+  import_invalid: 'This is not a Leoqo progress file. Nothing was changed.',
+  import_compare: 'Rounds played in the file: {file}. On this device: {device}.',
+  import_confirm: 'Replace my progress',
+  import_cancel: 'Cancel import',
+  import_done: 'Progress imported.',
+  settings_content_date: 'Content updated to {date}',
+  streak_saved: 'Your streak was saved',
+  streak_frozen_day: 'streak saved by a freeze',
+  challenge_code_show: 'Your challenge code. A friend types it on the home screen:',
+  challenge_code_a11y: 'Challenge code: {code}',
   settings_export_reports: 'Export question reports ({n})',
   settings_purchases: 'Purchases & restore',
   settings_privacy: 'Privacy & about Leoqo',
-  settings_footer: 'English · Version 0.1.0 · Development preview',
+  settings_footer: 'English · Development preview',
 
   quiz_save_leave_label: 'Save and leave round',
   quiz_save_leave: 'Save & leave',
@@ -233,7 +249,7 @@ export const en = {
   privacy_privacy_body:
     'Quiz progress, settings and question reports are stored on this device. We do not ask for a name, email, birthday or location. There are no advertising or analytics SDKs running during free play. Reports are not uploaded. The optional daily reminder is scheduled on this device only; no push service is used. A challenge code contains question numbers and a score, nothing about you.',
   privacy_purchases_body:
-    'If enabled in a store build, adult shopping uses RevenueCat and Apple or Google to verify purchases. They process purchase and device information. External source links open in your browser only after the adult step.',
+    'If enabled in a store build, adult shopping uses RevenueCat and Apple or Google to verify purchases. They process purchase and device information. External source links open in your browser only after the adult step. The adult step stops accidental taps; to require your approval for every purchase, switch on Ask to Buy on iPhone or purchase approvals on Google Play.',
   privacy_section_content_h2: 'Content and feedback',
   privacy_content_body:
     'This first version includes original text questions and reference links. The question bank is awaiting independent editorial approval before a paid release. You can flag a question from its quiz screen.',

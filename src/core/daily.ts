@@ -38,18 +38,38 @@ export function dailyResult(profile: Profile, day: string): Session | undefined 
 function shiftDay(day: string, offset: number) {
   return new Date(Date.parse(day + 'T00:00:00Z') + offset * 86400000).toISOString().slice(0, 10);
 }
-export function dailyCalendar(profile: Profile, today: string) {
-  if (!isUtcDate(today)) throw new Error('Expected a UTC calendar date');
-  const completed = new Set(completedDailyDates(profile).filter((day) => day <= today));
-  let cursor = completed.has(today) ? today : shiftDay(today, -1),
-    streak = 0;
-  while (completed.has(cursor)) {
-    streak++;
-    cursor = shiftDay(cursor, -1);
+// Streak freeze: every player starts with one, earns one per 7 days of streak, holds at most one.
+// Only the dates a freeze was used on are saved; the rest is derived by replaying the dates.
+function replay(profile: Profile, end: string) {
+  const done = new Set(completedDailyDates(profile)),
+    used = new Set(profile.freezesUsed ?? []);
+  let streak = 0,
+    freezes = 1;
+  for (let day = [...done][0]; day && day <= end; day = shiftDay(day, 1)) {
+    if (done.has(day)) {
+      if (++streak % 7 === 0) freezes = 1;
+    } else if (used.has(day)) freezes = 0;
+    else if (day < end) streak = 0; // the last day still has time to be played
   }
+  return { streak, freezes, done, used };
+}
+/** Uses the freeze on the first missed date after the last completed one. Returns the same profile when nothing changes. */
+export function spendStreakFreeze(profile: Profile, today: string): Profile {
+  if (!isUtcDate(today)) throw new Error('Expected a UTC calendar date');
+  const last = completedDailyDates(profile)
+    .filter((day) => day < today)
+    .pop();
+  if (!last) return profile;
+  const missed = shiftDay(last, 1);
+  if (missed >= today || profile.freezesUsed?.includes(missed) || !replay(profile, last).freezes)
+    return profile;
+  return { ...profile, freezesUsed: [...(profile.freezesUsed ?? []), missed] };
+}
+export function dailyCalendar(profile: Profile, today: string) {
+  const { streak, freezes, done, used } = replay(spendStreakFreeze(profile, today), today);
   const days = Array.from({ length: 7 }, (_, i) => {
     const day = shiftDay(today, i - 6);
-    return { day, completed: completed.has(day), today: day === today };
+    return { day, completed: done.has(day), frozen: used.has(day), today: day === today };
   });
-  return { streak, days };
+  return { streak, freezes, saved: streak > 0 && used.has(shiftDay(today, -1)), days };
 }

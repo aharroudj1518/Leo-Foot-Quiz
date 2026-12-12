@@ -24,6 +24,7 @@ import { useAudioPlayer } from 'expo-audio';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import data from './src/content/questions.json';
 import appConfig from './app.json';
+import editorial from './src/content/editorial-status.json';
 import {
   advance,
   replayClub,
@@ -33,6 +34,7 @@ import {
   needsMoreSpecificAnswer,
   Difficulty,
   hydrate,
+  readProgressFile,
   initialProfile,
   makeSession,
   mastery,
@@ -57,7 +59,7 @@ import {
 import { Button, C, Icon, Kicker, s } from './src/ui';
 import { t } from './src/i18n';
 import { useUtcDay, utcDay } from './src/useUtcDay';
-import { dailyResult } from './src/core/daily';
+import { dailyResult, spendStreakFreeze } from './src/core/daily';
 import { challengeCode, challengeSession, readChallenge } from './src/core/challenge';
 import { REMINDER_HOUR, remindersSupported, setDailyReminder } from './src/services/reminder';
 import {
@@ -201,7 +203,8 @@ function Leoqo() {
   const gateAction = useRef<() => void>(() => {}),
     scroll = useRef<ScrollView>(null);
   const [code, setCode] = useState(''),
-    [linked, setLinked] = useState(false);
+    [linked, setLinked] = useState(false),
+    [importText, setImportText] = useState<string | null>(null);
   const session = screen === 'result' && viewedResult ? viewedResult : profile.session,
     q = session ? bank.find((q) => q.id === session.questionIds[session.index]) : undefined,
     answer = session?.answers[session.index];
@@ -320,6 +323,12 @@ function Leoqo() {
       setBusy(false);
     }
   }
+  // A freeze is used on the first missed date; saved so later rounds do not undo it.
+  useEffect(() => {
+    if (!ready || fatal) return;
+    const next = spendStreakFreeze(profileRef.current, today);
+    if (next !== profileRef.current) void commit(next);
+  }, [ready, fatal, today, profile]);
   function home(t: Tab = 'play') {
     setTab(t);
     setScreen('tabs');
@@ -616,6 +625,7 @@ function Leoqo() {
       />
     </View>
   );
+  const importFile = importText ? readProgressFile(importText, bank) : null;
   const mine = session?.answers.filter((a) => a.correct).length ?? 0,
     shareCode = screen === 'result' && session ? challengeCode(session, bank) : null;
   const stats = careerTotals(profile),
@@ -1080,6 +1090,79 @@ function Leoqo() {
               />
               <Button
                 secondary
+                title={t('settings_import_progress')}
+                icon="push-outline"
+                onPress={() =>
+                  adultStep(() => {
+                    home('settings');
+                    setImportText('');
+                  })
+                }
+              />
+              {importText !== null && (
+                <View style={s.infoBox} testID="import-progress">
+                  <View style={{ flex: 1, gap: 8 }}>
+                    <Text style={s.modeTitle}>{t('import_title')}</Text>
+                    <Text style={body}>{t('import_body')}</Text>
+                    <TextInput
+                      accessibilityLabel={t('import_label')}
+                      placeholder={t('import_label')}
+                      placeholderTextColor={C.muted}
+                      value={importText}
+                      onChangeText={setImportText}
+                      autoCapitalize="none"
+                      autoCorrect={false}
+                      multiline
+                      style={[s.input, { fontSize: 16, height: 96 }]}
+                    />
+                    {Platform.OS === 'web' && (
+                      <Button
+                        secondary
+                        title={t('import_choose_file')}
+                        onPress={() => {
+                          const input = document.createElement('input');
+                          input.type = 'file';
+                          input.accept = '.txt,.json,text/plain,application/json';
+                          input.onchange = () => void input.files?.[0]?.text().then(setImportText);
+                          input.click();
+                        }}
+                      />
+                    )}
+                    {!!importText.trim() && (
+                      <Text style={body}>
+                        {importFile
+                          ? t('import_compare', {
+                              file: careerTotals(importFile).rounds,
+                              device: stats.rounds,
+                            })
+                          : t('import_invalid')}
+                      </Text>
+                    )}
+                    <Button
+                      title={t('import_confirm')}
+                      disabled={!importFile || busy}
+                      onPress={() =>
+                        adultStep(() => {
+                          home('settings');
+                          if (importFile)
+                            void commit(importFile).then((ok) => {
+                              if (!ok) return;
+                              setImportText(null);
+                              setNotice(t('import_done'));
+                            });
+                        })
+                      }
+                    />
+                    <Button
+                      secondary
+                      title={t('import_cancel')}
+                      onPress={() => setImportText(null)}
+                    />
+                  </View>
+                </View>
+              )}
+              <Button
+                secondary
                 title={t('settings_export_reports', { n: profile.reports.length })}
                 onPress={() =>
                   adultStep(() => {
@@ -1104,6 +1187,14 @@ function Leoqo() {
               />
               <Button secondary title="Artwork credits" onPress={() => setScreen('credits')} />
               <Text style={s.tiny}>Visual edition · {appConfig.expo.version}</Text>
+              <Text style={s.tiny}>
+                {t('settings_content_date', {
+                  date: new Date(editorial.contentUpdatedTo + 'T00:00:00Z').toLocaleDateString(
+                    'en-GB',
+                    { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' },
+                  ),
+                })}
+              </Text>
               <Text style={s.tiny}>{t('settings_footer')}</Text>
             </View>
           )}
@@ -1486,6 +1577,18 @@ function Leoqo() {
                   }}
                 />
                 <Button secondary title={t('result_review')} onPress={() => home('learn')} />
+                {!!shareCode && (
+                  <View testID="challenge-code" style={{ alignItems: 'center', gap: 4 }}>
+                    <Text style={s.small}>{t('challenge_code_show')}</Text>
+                    <Text
+                      selectable
+                      accessibilityLabel={t('challenge_code_a11y', { code: shareCode })}
+                      style={[body, { fontWeight: '800', letterSpacing: 1 }]}
+                    >
+                      {shareCode}
+                    </Text>
+                  </View>
+                )}
                 {!!shareCode && (
                   <Button
                     secondary

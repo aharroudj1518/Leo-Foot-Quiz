@@ -4,6 +4,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import type { Profile } from './core/quiz';
 import { dailyCalendar } from './core/daily';
 import { C, Icon } from './ui';
+import { t } from './i18n';
 
 export function DailyChallenge({
   profile,
@@ -43,12 +44,13 @@ export function DailyChallenge({
           </Text>
           <Text style={styles.reset}>Resets 00:00 UTC</Text>
         </View>
+        {calendar.saved && <Text style={styles.streak}>{t('streak_saved')}</Text>}
         <View style={styles.days}>
-          {calendar.days.map(({ day, completed: done, today: isToday }) => (
+          {calendar.days.map(({ day, completed: done, frozen, today: isToday }) => (
             <View
               key={day}
               accessible
-              accessibilityLabel={`${day}${isToday ? ', today' : ''}: ${done ? 'completed' : 'not completed'}`}
+              accessibilityLabel={`${day}${isToday ? ', today' : ''}: ${done ? 'completed' : frozen ? t('streak_frozen_day') : 'not completed'}`}
               style={styles.day}
             >
               <Text style={[styles.dayLabel, isToday && { fontWeight: '800' }]}>
@@ -61,6 +63,8 @@ export function DailyChallenge({
               <View style={[styles.mark, done && styles.done, isToday && !done && styles.today]}>
                 {done ? (
                   <Icon name="checkmark" color="white" size={16} />
+                ) : frozen ? (
+                  <Icon name="snow-outline" color={C.navy} size={16} />
                 ) : (
                   <Text style={styles.date}>{Number(day.slice(-2))}</Text>
                 )}
