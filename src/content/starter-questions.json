@@ -1,0 +1,1959 @@
+[
+  {
+    "id": "starter-world-host-2022",
+    "prompt": "Which country hosted the 2022 men’s World Cup?",
+    "answer": "Qatar",
+    "options": [
+      "Qatar",
+      "Russia",
+      "Brazil",
+      "United States"
+    ],
+    "explanation": "Qatar hosted the 2022 men’s World Cup, the first played in the Middle East. It took place in November and December.",
+    "hint": "The tournament was played in winter for the first time.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+    "era": "2022",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-host-2018",
+    "prompt": "Which country hosted the 2018 men’s World Cup?",
+    "answer": "Russia",
+    "options": [
+      "Russia",
+      "Germany",
+      "Qatar",
+      "Brazil"
+    ],
+    "explanation": "Russia hosted the 2018 men’s World Cup. France won the final in Moscow.",
+    "hint": "The final was played in Moscow.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup",
+    "era": "2018",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-host-2014",
+    "prompt": "Which country hosted the 2014 men’s World Cup?",
+    "answer": "Brazil",
+    "options": [
+      "Brazil",
+      "Argentina",
+      "Mexico",
+      "South Africa"
+    ],
+    "explanation": "Brazil hosted the 2014 men’s World Cup. Germany won the final at the Maracanã in Rio de Janeiro.",
+    "hint": "The final was played in Rio de Janeiro.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+    "era": "2014",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-host-2010",
+    "prompt": "Which country hosted the 2010 men’s World Cup, the first held in Africa?",
+    "answer": "South Africa",
+    "options": [
+      "South Africa",
+      "Nigeria",
+      "Egypt",
+      "Morocco"
+    ],
+    "explanation": "South Africa hosted the 2010 men’s World Cup, the first on the African continent. Spain won it.",
+    "hint": "The final was played in Johannesburg.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+    "era": "2010",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-host-2026",
+    "prompt": "Which three countries hosted the 2026 men’s World Cup together?",
+    "answer": "United States, Canada and Mexico",
+    "options": [
+      "United States, Canada and Mexico",
+      "Spain, Portugal and Morocco",
+      "Argentina, Uruguay and Paraguay",
+      "Japan, South Korea and China"
+    ],
+    "explanation": "The 2026 men’s World Cup was shared by the United States, Canada and Mexico, the first World Cup with three hosts.",
+    "hint": "All three countries are in North America.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+    "era": "2026",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-teams-2026",
+    "prompt": "How many teams played at the 2026 men’s World Cup?",
+    "answer": "48",
+    "options": [
+      "48",
+      "32",
+      "24",
+      "64"
+    ],
+    "explanation": "The 2026 men’s World Cup was the first with 48 teams. From 1998 to 2022 there were 32.",
+    "hint": "It grew by half from the 32 teams of earlier tournaments.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+    "era": "2026",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-how-often",
+    "prompt": "How often is the men’s World Cup normally held?",
+    "answer": "Every four years",
+    "options": [
+      "Every four years",
+      "Every two years",
+      "Every year",
+      "Every five years"
+    ],
+    "explanation": "The men’s World Cup is normally held every four years. The same is true of the Women’s World Cup.",
+    "hint": "Think of the gap between 2018 and 2022.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+    "era": "Tournament format",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-brazil-five",
+    "prompt": "Which national team won the men’s World Cup five times between 1958 and 2002?",
+    "answer": "Brazil",
+    "options": [
+      "Brazil",
+      "Germany",
+      "Italy",
+      "Argentina"
+    ],
+    "explanation": "Brazil won the men’s World Cup in 1958, 1962, 1970, 1994 and 2002.",
+    "hint": "The team plays in yellow shirts.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Brazil_national_football_team",
+    "era": "1958–2002",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-les-bleus",
+    "prompt": "Which national team is nicknamed “Les Bleus”?",
+    "answer": "France",
+    "options": [
+      "France",
+      "Italy",
+      "Belgium",
+      "Netherlands"
+    ],
+    "explanation": "France are nicknamed “Les Bleus”, French for “the Blues”, after their blue shirts.",
+    "hint": "The nickname is in French.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/France_national_football_team",
+    "era": "Nicknames",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-azzurri",
+    "prompt": "Which national team is nicknamed the “Azzurri”?",
+    "answer": "Italy",
+    "options": [
+      "Italy",
+      "France",
+      "Argentina",
+      "Uruguay"
+    ],
+    "explanation": "Italy are known as the “Azzurri”, Italian for “the light blues”.",
+    "hint": "The nickname is Italian.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Italy_national_football_team",
+    "era": "Nicknames",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-albiceleste",
+    "prompt": "Which national team is nicknamed “La Albiceleste”?",
+    "answer": "Argentina",
+    "options": [
+      "Argentina",
+      "Uruguay",
+      "Chile",
+      "Colombia"
+    ],
+    "explanation": "Argentina are “La Albiceleste”, the white and sky blue, after the colours of their striped shirts.",
+    "hint": "The shirt has white and sky-blue stripes.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Argentina_national_football_team",
+    "era": "Nicknames",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-three-lions",
+    "prompt": "Which national team is nicknamed the “Three Lions”?",
+    "answer": "England",
+    "options": [
+      "England",
+      "Scotland",
+      "Wales",
+      "Germany"
+    ],
+    "explanation": "England are nicknamed the “Three Lions” after the three lions on their badge.",
+    "hint": "Look at the badge of the team that plays at Wembley.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/England_national_football_team",
+    "era": "Nicknames",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-oranje",
+    "prompt": "Which national team is nicknamed “Oranje”?",
+    "answer": "Netherlands",
+    "options": [
+      "Netherlands",
+      "Belgium",
+      "Denmark",
+      "Austria"
+    ],
+    "explanation": "The Netherlands are called “Oranje” because they play in orange, the colour of the Dutch royal family.",
+    "hint": "The capital of this country is Amsterdam.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Netherlands_national_football_team",
+    "era": "Nicknames",
+    "premium": false,
+    "aliases": [
+      "The Netherlands",
+      "Holland"
+    ]
+  },
+  {
+    "id": "starter-world-copa-2024",
+    "prompt": "Which country won the 2024 Copa América?",
+    "answer": "Argentina",
+    "options": [
+      "Argentina",
+      "Colombia",
+      "Brazil",
+      "Uruguay"
+    ],
+    "explanation": "Argentina beat Colombia 1–0 after extra time in the 2024 Copa América final in Miami.",
+    "hint": "They were also the 2022 men’s world champions.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2024_Copa_Am%C3%A9rica",
+    "era": "2024",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-copa-continent",
+    "prompt": "The Copa América is the championship of which continent’s national teams?",
+    "answer": "South America",
+    "options": [
+      "South America",
+      "Europe",
+      "Africa",
+      "Asia"
+    ],
+    "explanation": "The Copa América is South America’s championship, run by CONMEBOL. Guest teams from other continents have sometimes taken part.",
+    "hint": "Brazil and Argentina play in it.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica",
+    "era": "Tournament format",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-afcon-name",
+    "prompt": "Which tournament do African national teams play to become champions of their continent?",
+    "answer": "Africa Cup of Nations",
+    "options": [
+      "Africa Cup of Nations",
+      "Copa América",
+      "Asian Cup",
+      "Gold Cup"
+    ],
+    "explanation": "The Africa Cup of Nations, often called AFCON, decides the champions of Africa.",
+    "hint": "Its short name is AFCON.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Africa_Cup_of_Nations",
+    "era": "Tournament format",
+    "premium": false,
+    "aliases": [
+      "AFCON"
+    ]
+  },
+  {
+    "id": "starter-world-afcon-2023",
+    "prompt": "Which country won the 2023 Africa Cup of Nations, played at home in early 2024?",
+    "answer": "Ivory Coast",
+    "options": [
+      "Ivory Coast",
+      "Nigeria",
+      "Senegal",
+      "Egypt"
+    ],
+    "explanation": "Hosts Ivory Coast beat Nigeria 2–1 in the final in Abidjan in February 2024.",
+    "hint": "The team is also called Côte d’Ivoire.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2023_Africa_Cup_of_Nations",
+    "era": "2024",
+    "premium": false,
+    "aliases": [
+      "Côte d’Ivoire",
+      "Cote d'Ivoire"
+    ]
+  },
+  {
+    "id": "starter-world-women-euro-2022",
+    "prompt": "Which country won the 2022 Women’s European Championship?",
+    "answer": "England",
+    "options": [
+      "England",
+      "Germany",
+      "Spain",
+      "Netherlands"
+    ],
+    "explanation": "England beat Germany 2–1 after extra time in the final at Wembley.",
+    "hint": "The final was played at Wembley.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Women%27s_Euro_2022",
+    "era": "2022",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-host-euro-2024",
+    "prompt": "Which country hosted Euro 2024?",
+    "answer": "Germany",
+    "options": [
+      "Germany",
+      "France",
+      "England",
+      "Spain"
+    ],
+    "explanation": "Germany hosted Euro 2024. Spain won the final in Berlin.",
+    "hint": "The final was played in Berlin.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024",
+    "era": "2024",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-host-women-2023",
+    "prompt": "Which country co-hosted the 2023 Women’s World Cup with New Zealand?",
+    "answer": "Australia",
+    "options": [
+      "Australia",
+      "Japan",
+      "Canada",
+      "Fiji"
+    ],
+    "explanation": "Australia and New Zealand shared the 2023 Women’s World Cup. The final was in Sydney.",
+    "hint": "The final was played in Sydney.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2023_FIFA_Women%27s_World_Cup",
+    "era": "2023",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-host-1966",
+    "prompt": "Which country hosted the 1966 men’s World Cup?",
+    "answer": "England",
+    "options": [
+      "England",
+      "Mexico",
+      "Brazil",
+      "Sweden"
+    ],
+    "explanation": "England hosted the 1966 men’s World Cup and won the final at Wembley.",
+    "hint": "The hosts won the trophy that year.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+    "era": "1966",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-fifa",
+    "prompt": "Which organisation runs the men’s World Cup?",
+    "answer": "FIFA",
+    "options": [
+      "FIFA",
+      "UEFA",
+      "CONMEBOL",
+      "The Premier League"
+    ],
+    "explanation": "FIFA, the world governing body of football, runs the men’s and women’s World Cups.",
+    "hint": "It is the world governing body, based in Zurich.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/FIFA",
+    "era": "Organisations",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-world-uefa",
+    "prompt": "Which organisation runs the Champions League and the European Championship?",
+    "answer": "UEFA",
+    "options": [
+      "UEFA",
+      "FIFA",
+      "CONMEBOL",
+      "CAF"
+    ],
+    "explanation": "UEFA is the governing body of football in Europe. It runs the Champions League and the Euros.",
+    "hint": "It is the European governing body.",
+    "category": "world",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/UEFA",
+    "era": "Organisations",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-old-trafford",
+    "prompt": "Which club plays its home games at Old Trafford?",
+    "answer": "Manchester United",
+    "options": [
+      "Manchester United",
+      "Manchester City",
+      "Liverpool",
+      "Leeds United"
+    ],
+    "explanation": "Old Trafford has been Manchester United’s home since 1910.",
+    "hint": "The club is nicknamed the Red Devils.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+    "era": "Grounds",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-emirates",
+    "prompt": "Which club plays its home games at the Emirates Stadium?",
+    "answer": "Arsenal",
+    "options": [
+      "Arsenal",
+      "Tottenham Hotspur",
+      "Chelsea",
+      "West Ham United"
+    ],
+    "explanation": "Arsenal moved to the Emirates Stadium in north London in 2006, after 93 years at Highbury.",
+    "hint": "The club is nicknamed the Gunners.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Emirates_Stadium",
+    "era": "Grounds",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-stamford-bridge",
+    "prompt": "Which club plays its home games at Stamford Bridge?",
+    "answer": "Chelsea",
+    "options": [
+      "Chelsea",
+      "Fulham",
+      "Arsenal",
+      "Crystal Palace"
+    ],
+    "explanation": "Chelsea have played at Stamford Bridge in west London since the club was founded in 1905.",
+    "hint": "The club is nicknamed the Blues.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)",
+    "era": "Grounds",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-san-siro",
+    "prompt": "Which club shares the San Siro stadium with Inter Milan?",
+    "answer": "AC Milan",
+    "options": [
+      "AC Milan",
+      "Juventus",
+      "Napoli",
+      "Roma"
+    ],
+    "explanation": "AC Milan and Inter Milan both play at the San Siro, also called the Giuseppe Meazza.",
+    "hint": "The club plays in red and black stripes.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/San_Siro",
+    "era": "Grounds",
+    "premium": false,
+    "aliases": [
+      "Milan"
+    ]
+  },
+  {
+    "id": "starter-clubs-metropolitano",
+    "prompt": "Which Spanish club plays at the Metropolitano stadium in Madrid?",
+    "answer": "Atlético Madrid",
+    "options": [
+      "Atlético Madrid",
+      "Real Madrid",
+      "Getafe",
+      "Rayo Vallecano"
+    ],
+    "explanation": "Atlético Madrid moved to the Metropolitano in 2017.",
+    "hint": "The club plays in red and white stripes.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Metropolitano_Stadium",
+    "era": "Grounds",
+    "premium": false,
+    "aliases": [
+      "Atletico Madrid",
+      "Atlético de Madrid",
+      "Atletico"
+    ]
+  },
+  {
+    "id": "starter-clubs-spurs",
+    "prompt": "Which London club is nicknamed “Spurs”?",
+    "answer": "Tottenham Hotspur",
+    "options": [
+      "Tottenham Hotspur",
+      "Arsenal",
+      "Chelsea",
+      "West Ham United"
+    ],
+    "explanation": "Tottenham Hotspur are known as Spurs. The name comes from Harry Hotspur, a medieval knight.",
+    "hint": "The club badge shows a cockerel.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+    "era": "Nicknames",
+    "premium": false,
+    "aliases": [
+      "Tottenham"
+    ]
+  },
+  {
+    "id": "starter-clubs-ibrox",
+    "prompt": "Which Scottish club plays its home games at Ibrox?",
+    "answer": "Rangers",
+    "options": [
+      "Rangers",
+      "Celtic",
+      "Aberdeen",
+      "Hearts"
+    ],
+    "explanation": "Rangers have played at Ibrox in Glasgow since 1899.",
+    "hint": "The club plays in blue in Glasgow.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+    "era": "Grounds",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-parc-des-princes",
+    "prompt": "Which French club plays its home games at the Parc des Princes?",
+    "answer": "Paris Saint-Germain",
+    "options": [
+      "Paris Saint-Germain",
+      "Marseille",
+      "Lyon",
+      "Monaco"
+    ],
+    "explanation": "Paris Saint-Germain have played at the Parc des Princes since 1974.",
+    "hint": "The club is from the French capital.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Parc_des_Princes",
+    "era": "Grounds",
+    "premium": false,
+    "aliases": [
+      "PSG"
+    ]
+  },
+  {
+    "id": "starter-clubs-leicester-2016",
+    "prompt": "Which club won the 2015/16 Premier League, after starting the season as 5000-to-1 outsiders?",
+    "answer": "Leicester City",
+    "options": [
+      "Leicester City",
+      "Tottenham Hotspur",
+      "Arsenal",
+      "West Ham United"
+    ],
+    "explanation": "Leicester City won the 2015/16 Premier League under Claudio Ranieri, one of the biggest surprises in football.",
+    "hint": "The club is nicknamed the Foxes.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2015%E2%80%9316_Leicester_City_F.C._season",
+    "era": "2015/16",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-invincibles",
+    "prompt": "Which club went the whole 2003/04 Premier League season unbeaten?",
+    "answer": "Arsenal",
+    "options": [
+      "Arsenal",
+      "Chelsea",
+      "Manchester United",
+      "Liverpool"
+    ],
+    "explanation": "Arsenal won the 2003/04 Premier League without losing a match. The team became known as the Invincibles.",
+    "hint": "The team was nicknamed the Invincibles.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/The_Invincibles_(football)",
+    "era": "2003/04",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-ucl-2025",
+    "prompt": "Which club won the 2025 men’s Champions League final?",
+    "answer": "Paris Saint-Germain",
+    "options": [
+      "Paris Saint-Germain",
+      "Inter Milan",
+      "Arsenal",
+      "Barcelona"
+    ],
+    "explanation": "Paris Saint-Germain beat Inter Milan 5–0 in Munich to win their first Champions League.",
+    "hint": "It was the club’s first European Cup, won in Munich.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final",
+    "era": "2025",
+    "premium": false,
+    "aliases": [
+      "PSG"
+    ]
+  },
+  {
+    "id": "starter-clubs-pl-2025",
+    "prompt": "Which club won the 2024/25 Premier League?",
+    "answer": "Liverpool",
+    "options": [
+      "Liverpool",
+      "Arsenal",
+      "Manchester City",
+      "Chelsea"
+    ],
+    "explanation": "Liverpool won the 2024/25 Premier League in Arne Slot’s first season as manager.",
+    "hint": "The club plays at Anfield.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Premier_League",
+    "era": "2024/25",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-city-four",
+    "prompt": "Which club won the Premier League four seasons in a row, from 2020/21 to 2023/24?",
+    "answer": "Manchester City",
+    "options": [
+      "Manchester City",
+      "Liverpool",
+      "Arsenal",
+      "Manchester United"
+    ],
+    "explanation": "Manchester City won four Premier League titles in a row under Pep Guardiola, the first club to do so.",
+    "hint": "Their manager was Pep Guardiola.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Manchester_City_F.C.",
+    "era": "2020/21–2023/24",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-leverkusen",
+    "prompt": "Which club won the 2023/24 Bundesliga without losing a league match?",
+    "answer": "Bayer Leverkusen",
+    "options": [
+      "Bayer Leverkusen",
+      "Bayern Munich",
+      "Borussia Dortmund",
+      "RB Leipzig"
+    ],
+    "explanation": "Bayer Leverkusen won their first German title in 2023/24 under Xabi Alonso and were unbeaten in the league.",
+    "hint": "Their manager was Xabi Alonso.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Bayer_04_Leverkusen_season",
+    "era": "2023/24",
+    "premium": false,
+    "aliases": [
+      "Leverkusen"
+    ]
+  },
+  {
+    "id": "starter-clubs-atalanta",
+    "prompt": "Which Italian club beat Bayer Leverkusen in the 2024 Europa League final?",
+    "answer": "Atalanta",
+    "options": [
+      "Atalanta",
+      "Roma",
+      "Lazio",
+      "Fiorentina"
+    ],
+    "explanation": "Atalanta won 3–0 in Dublin, with a hat-trick from Ademola Lookman.",
+    "hint": "The club is from Bergamo.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2024_UEFA_Europa_League_final",
+    "era": "2024",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-women-ucl-2025",
+    "prompt": "Which English club won the 2025 Women’s Champions League final in Lisbon?",
+    "answer": "Arsenal",
+    "options": [
+      "Arsenal",
+      "Chelsea",
+      "Manchester City",
+      "Manchester United"
+    ],
+    "explanation": "Arsenal beat Barcelona 1–0 in Lisbon to win their second Women’s Champions League, after 2007.",
+    "hint": "The club is from north London.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2025_UEFA_Women%27s_Champions_League_final",
+    "era": "2025",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-lyon-women",
+    "prompt": "Which French club has won the most Women’s Champions League titles?",
+    "answer": "Lyon",
+    "options": [
+      "Lyon",
+      "Paris Saint-Germain",
+      "Montpellier",
+      "Paris FC"
+    ],
+    "explanation": "Lyon have won the Women’s Champions League eight times, more than any other club.",
+    "hint": "The club is from France’s third-largest city.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Women%27s_Champions_League",
+    "era": "Records",
+    "premium": false,
+    "aliases": [
+      "Olympique Lyonnais",
+      "OL Lyonnes"
+    ]
+  },
+  {
+    "id": "starter-clubs-los-blancos",
+    "prompt": "Which Spanish club is nicknamed “Los Blancos”, the Whites?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Barcelona",
+      "Valencia",
+      "Sevilla"
+    ],
+    "explanation": "Real Madrid are “Los Blancos” because they play in all white.",
+    "hint": "The club plays at the Santiago Bernabéu.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+    "era": "Nicknames",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-clubs-napoli-2023",
+    "prompt": "Which Italian club won Serie A in 2022/23, its first title for 33 years?",
+    "answer": "Napoli",
+    "options": [
+      "Napoli",
+      "Inter Milan",
+      "AC Milan",
+      "Juventus"
+    ],
+    "explanation": "Napoli won Serie A in 2022/23, their first title since 1990.",
+    "hint": "The club is from Naples.",
+    "category": "clubs",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2022%E2%80%9323_SSC_Napoli_season",
+    "era": "2022/23",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-players-mbappe-final",
+    "prompt": "Which player scored a hat-trick for France in the 2022 men’s World Cup final?",
+    "answer": "Kylian Mbappé",
+    "options": [
+      "Kylian Mbappé",
+      "Antoine Griezmann",
+      "Olivier Giroud",
+      "Ousmane Dembélé"
+    ],
+    "explanation": "Kylian Mbappé scored three goals in the final, but Argentina won on penalties after a 3–3 draw.",
+    "hint": "He wore the number 10 shirt for France.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+    "era": "2022",
+    "premium": false,
+    "aliases": [
+      "Mbappé"
+    ]
+  },
+  {
+    "id": "starter-players-messi-captain",
+    "prompt": "Which Argentina captain lifted the men’s World Cup in 2022?",
+    "answer": "Lionel Messi",
+    "options": [
+      "Lionel Messi",
+      "Ángel Di María",
+      "Lautaro Martínez",
+      "Emiliano Martínez"
+    ],
+    "explanation": "Lionel Messi captained Argentina to the 2022 title and was named the tournament’s best player.",
+    "hint": "He played most of his career at Barcelona.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Messi",
+    "era": "2022",
+    "premium": false,
+    "aliases": [
+      "Messi"
+    ]
+  },
+  {
+    "id": "starter-players-ronaldo-intl",
+    "prompt": "Which player holds the record for the most goals in men’s international football?",
+    "answer": "Cristiano Ronaldo",
+    "options": [
+      "Cristiano Ronaldo",
+      "Lionel Messi",
+      "Ali Daei",
+      "Robert Lewandowski"
+    ],
+    "explanation": "Cristiano Ronaldo passed Iran’s Ali Daei in 2021 and has kept adding goals for Portugal.",
+    "hint": "He plays for Portugal.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/List_of_men%27s_footballers_with_50_or_more_international_goals",
+    "era": "Records",
+    "premium": false,
+    "aliases": [
+      "Ronaldo",
+      "Cristiano"
+    ]
+  },
+  {
+    "id": "starter-players-haaland-36",
+    "prompt": "Which striker scored 36 Premier League goals in his first season at Manchester City, 2022/23?",
+    "answer": "Erling Haaland",
+    "options": [
+      "Erling Haaland",
+      "Harry Kane",
+      "Mohamed Salah",
+      "Alexander Isak"
+    ],
+    "explanation": "Erling Haaland’s 36 goals set a record for a 38-game Premier League season.",
+    "hint": "He plays for Norway.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Erling_Haaland",
+    "era": "2022/23",
+    "premium": false,
+    "aliases": [
+      "Haaland"
+    ]
+  },
+  {
+    "id": "starter-players-kane-england",
+    "prompt": "Which striker is England’s all-time top scorer in men’s football?",
+    "answer": "Harry Kane",
+    "options": [
+      "Harry Kane",
+      "Wayne Rooney",
+      "Bobby Charlton",
+      "Gary Lineker"
+    ],
+    "explanation": "Harry Kane passed Wayne Rooney’s record of 53 goals in 2023.",
+    "hint": "He started his career at Tottenham Hotspur.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Harry_Kane",
+    "era": "Records",
+    "premium": false,
+    "aliases": [
+      "Kane"
+    ]
+  },
+  {
+    "id": "starter-players-salah-2017",
+    "prompt": "Which Egyptian forward joined Liverpool from Roma in 2017?",
+    "answer": "Mohamed Salah",
+    "options": [
+      "Mohamed Salah",
+      "Sadio Mané",
+      "Roberto Firmino",
+      "Riyad Mahrez"
+    ],
+    "explanation": "Mohamed Salah joined Liverpool from Roma in 2017 and became one of the club’s greatest goalscorers.",
+    "hint": "He is nicknamed the Egyptian King.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+    "era": "2017",
+    "premium": false,
+    "aliases": [
+      "Salah",
+      "Mo Salah"
+    ]
+  },
+  {
+    "id": "starter-players-pele-three",
+    "prompt": "Which Brazilian is the only man to win the men’s World Cup three times as a player?",
+    "answer": "Pelé",
+    "options": [
+      "Pelé",
+      "Ronaldo Nazário",
+      "Cafu",
+      "Ronaldinho"
+    ],
+    "explanation": "Pelé won the World Cup with Brazil in 1958, 1962 and 1970.",
+    "hint": "He played for Santos in Brazil.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+    "era": "1958–1970",
+    "premium": false,
+    "aliases": [
+      "Pele"
+    ]
+  },
+  {
+    "id": "starter-players-bellingham-madrid",
+    "prompt": "Which England midfielder joined Real Madrid from Borussia Dortmund in 2023?",
+    "answer": "Jude Bellingham",
+    "options": [
+      "Jude Bellingham",
+      "Declan Rice",
+      "Phil Foden",
+      "Mason Mount"
+    ],
+    "explanation": "Jude Bellingham moved from Dortmund to Real Madrid in 2023 and wears the number 5 shirt there.",
+    "hint": "He began his career at Birmingham City.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Jude_Bellingham",
+    "era": "2023",
+    "premium": false,
+    "aliases": [
+      "Bellingham"
+    ]
+  },
+  {
+    "id": "starter-players-yamal-euro",
+    "prompt": "Which Barcelona teenager won Euro 2024 with Spain, the day after turning 17?",
+    "answer": "Lamine Yamal",
+    "options": [
+      "Lamine Yamal",
+      "Pedri",
+      "Nico Williams",
+      "Dani Olmo"
+    ],
+    "explanation": "Lamine Yamal turned 17 on 13 July 2024 and won the final against England the next day.",
+    "hint": "He came through Barcelona’s academy, La Masia.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Lamine_Yamal",
+    "era": "2024",
+    "premium": false,
+    "aliases": [
+      "Yamal"
+    ]
+  },
+  {
+    "id": "starter-players-aitana-2023",
+    "prompt": "Which Spanish midfielder won the Women’s Ballon d’Or in 2023?",
+    "answer": "Aitana Bonmatí",
+    "options": [
+      "Aitana Bonmatí",
+      "Alexia Putellas",
+      "Sam Kerr",
+      "Linda Caicedo"
+    ],
+    "explanation": "Aitana Bonmatí won the 2023 Women’s Ballon d’Or after winning the World Cup and Champions League that year.",
+    "hint": "She plays for Barcelona.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
+    "era": "2023",
+    "premium": false,
+    "aliases": [
+      "Aitana",
+      "Bonmatí"
+    ]
+  },
+  {
+    "id": "starter-players-messi-eight",
+    "prompt": "Which player has won the men’s Ballon d’Or a record eight times?",
+    "answer": "Lionel Messi",
+    "options": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Michel Platini",
+      "Johan Cruyff"
+    ],
+    "explanation": "Lionel Messi won his eighth Ballon d’Or in 2023. Cristiano Ronaldo is second with five.",
+    "hint": "He is from Argentina.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Ballon_d%27Or",
+    "era": "Records",
+    "premium": false,
+    "aliases": [
+      "Messi"
+    ]
+  },
+  {
+    "id": "starter-players-modric-2018",
+    "prompt": "Which Croatian midfielder won the 2018 Ballon d’Or?",
+    "answer": "Luka Modrić",
+    "options": [
+      "Luka Modrić",
+      "Ivan Rakitić",
+      "Mario Mandžukić",
+      "Ivan Perišić"
+    ],
+    "explanation": "Luka Modrić won the 2018 Ballon d’Or after leading Croatia to the World Cup final.",
+    "hint": "He played for Real Madrid at the time.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+    "era": "2018",
+    "premium": false,
+    "aliases": [
+      "Modrić"
+    ]
+  },
+  {
+    "id": "starter-players-rodri-2024",
+    "prompt": "Which Spanish midfielder won the 2024 men’s Ballon d’Or?",
+    "answer": "Rodri",
+    "options": [
+      "Rodri",
+      "Vinícius Júnior",
+      "Jude Bellingham",
+      "Dani Carvajal"
+    ],
+    "explanation": "Rodri won the 2024 Ballon d’Or after winning Euro 2024 and the Premier League with Manchester City.",
+    "hint": "He played for Manchester City.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Rodri_(footballer,_born_1996)",
+    "era": "2024",
+    "premium": false,
+    "aliases": [
+      "Rodrigo Hernández"
+    ]
+  },
+  {
+    "id": "starter-players-fenomeno",
+    "prompt": "Which Brazilian striker was nicknamed “O Fenômeno”, the Phenomenon?",
+    "answer": "Ronaldo Nazário",
+    "options": [
+      "Ronaldo Nazário",
+      "Romário",
+      "Rivaldo",
+      "Ronaldinho"
+    ],
+    "explanation": "Ronaldo Nazário scored 15 men’s World Cup goals and won the tournament in 1994 and 2002.",
+    "hint": "He scored twice in the 2002 World Cup final.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+    "era": "1990s–2000s",
+    "premium": false,
+    "aliases": [
+      "Ronaldo"
+    ]
+  },
+  {
+    "id": "starter-players-van-dijk",
+    "prompt": "Which Dutch centre-back joined Liverpool from Southampton in January 2018?",
+    "answer": "Virgil van Dijk",
+    "options": [
+      "Virgil van Dijk",
+      "Matthijs de Ligt",
+      "Stefan de Vrij",
+      "Nathan Aké"
+    ],
+    "explanation": "Virgil van Dijk joined Liverpool in January 2018 and later became club captain.",
+    "hint": "He also captains the Netherlands.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Virgil_van_Dijk",
+    "era": "2018",
+    "premium": false,
+    "aliases": [
+      "Van Dijk"
+    ]
+  },
+  {
+    "id": "starter-players-casillas-2010",
+    "prompt": "Which goalkeeper captained Spain to the 2010 men’s World Cup?",
+    "answer": "Iker Casillas",
+    "options": [
+      "Iker Casillas",
+      "Pepe Reina",
+      "Víctor Valdés",
+      "David de Gea"
+    ],
+    "explanation": "Iker Casillas captained Spain to the 2010 World Cup and Euro 2008 and Euro 2012.",
+    "hint": "He played for Real Madrid.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Iker_Casillas",
+    "era": "2010",
+    "premium": false,
+    "aliases": [
+      "Casillas"
+    ]
+  },
+  {
+    "id": "starter-players-henry-arsenal",
+    "prompt": "Which French forward is Arsenal’s all-time top goalscorer?",
+    "answer": "Thierry Henry",
+    "options": [
+      "Thierry Henry",
+      "Ian Wright",
+      "Robin van Persie",
+      "Dennis Bergkamp"
+    ],
+    "explanation": "Thierry Henry scored 228 goals for Arsenal in all competitions.",
+    "hint": "He wore the number 14 shirt.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Thierry_Henry",
+    "era": "Records",
+    "premium": false,
+    "aliases": [
+      "Henry"
+    ]
+  },
+  {
+    "id": "starter-players-son-boot",
+    "prompt": "Which South Korean forward shared the 2021/22 Premier League Golden Boot with Mohamed Salah?",
+    "answer": "Son Heung-min",
+    "options": [
+      "Son Heung-min",
+      "Park Ji-sung",
+      "Hwang Hee-chan",
+      "Kim Min-jae"
+    ],
+    "explanation": "Son Heung-min and Mohamed Salah both scored 23 league goals in 2021/22.",
+    "hint": "He played for Tottenham Hotspur.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Son_Heung-min",
+    "era": "2021/22",
+    "premium": false,
+    "aliases": [
+      "Son",
+      "Heung-min Son"
+    ]
+  },
+  {
+    "id": "starter-players-lewandowski-five",
+    "prompt": "Which striker scored five goals in nine minutes for Bayern Munich in 2015?",
+    "answer": "Robert Lewandowski",
+    "options": [
+      "Robert Lewandowski",
+      "Thomas Müller",
+      "Arjen Robben",
+      "Mario Gómez"
+    ],
+    "explanation": "Robert Lewandowski came on at half-time against Wolfsburg and scored five goals in nine minutes.",
+    "hint": "He plays for Poland.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
+    "era": "2015",
+    "premium": false,
+    "aliases": [
+      "Lewandowski"
+    ]
+  },
+  {
+    "id": "starter-players-kane-2018",
+    "prompt": "Which England striker won the Golden Boot at the 2018 men’s World Cup?",
+    "answer": "Harry Kane",
+    "options": [
+      "Harry Kane",
+      "Kylian Mbappé",
+      "Romelu Lukaku",
+      "Cristiano Ronaldo"
+    ],
+    "explanation": "Harry Kane scored six goals at the 2018 World Cup, more than any other player.",
+    "hint": "He was England’s captain at the tournament.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup",
+    "era": "2018",
+    "premium": false,
+    "aliases": [
+      "Kane"
+    ]
+  },
+  {
+    "id": "starter-players-mead-2022",
+    "prompt": "Which England forward won the Golden Boot at Women’s Euro 2022?",
+    "answer": "Beth Mead",
+    "options": [
+      "Beth Mead",
+      "Alessia Russo",
+      "Ellen White",
+      "Lauren Hemp"
+    ],
+    "explanation": "Beth Mead scored six goals at Euro 2022 and was also named player of the tournament.",
+    "hint": "She played for Arsenal at the time.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Beth_Mead",
+    "era": "2022",
+    "premium": false,
+    "aliases": [
+      "Mead"
+    ]
+  },
+  {
+    "id": "starter-players-russo-backheel",
+    "prompt": "Which England forward scored a backheel goal against Sweden in the Women’s Euro 2022 semi-final?",
+    "answer": "Alessia Russo",
+    "options": [
+      "Alessia Russo",
+      "Chloe Kelly",
+      "Ella Toone",
+      "Beth Mead"
+    ],
+    "explanation": "Alessia Russo came off the bench and scored with a backheel in England’s 4–0 win over Sweden.",
+    "hint": "She came on as a substitute.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Alessia_Russo",
+    "era": "2022",
+    "premium": false,
+    "aliases": [
+      "Russo"
+    ]
+  },
+  {
+    "id": "starter-players-kelly-final",
+    "prompt": "Which England player scored the winning goal in the Women’s Euro 2022 final?",
+    "answer": "Chloe Kelly",
+    "options": [
+      "Chloe Kelly",
+      "Ella Toone",
+      "Lucy Bronze",
+      "Millie Bright"
+    ],
+    "explanation": "Chloe Kelly scored in extra time to beat Germany 2–1 at Wembley.",
+    "hint": "She celebrated by swinging her shirt over her head.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Chloe_Kelly",
+    "era": "2022",
+    "premium": false,
+    "aliases": [
+      "Kelly"
+    ]
+  },
+  {
+    "id": "starter-players-kerr-record",
+    "prompt": "Which striker is Australia’s all-time top goalscorer in women’s football?",
+    "answer": "Sam Kerr",
+    "options": [
+      "Sam Kerr",
+      "Caitlin Foord",
+      "Mary Fowler",
+      "Lisa De Vanna"
+    ],
+    "explanation": "Sam Kerr passed Lisa De Vanna’s record and became Australia’s top scorer.",
+    "hint": "She captained the Matildas.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Sam_Kerr",
+    "era": "Records",
+    "premium": false,
+    "aliases": [
+      "Kerr"
+    ]
+  },
+  {
+    "id": "starter-players-marta-goals",
+    "prompt": "Which Brazilian forward has scored the most goals at Women’s World Cups?",
+    "answer": "Marta",
+    "options": [
+      "Marta",
+      "Formiga",
+      "Cristiane",
+      "Debinha"
+    ],
+    "explanation": "Marta has scored 17 goals at Women’s World Cups, more than any other player.",
+    "hint": "She is nicknamed “Rainha”, the Queen.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Marta_(footballer)",
+    "era": "Records",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-players-de-bruyne",
+    "prompt": "Which Belgian midfielder joined Manchester City from Wolfsburg in 2015?",
+    "answer": "Kevin De Bruyne",
+    "options": [
+      "Kevin De Bruyne",
+      "Eden Hazard",
+      "Romelu Lukaku",
+      "Youri Tielemans"
+    ],
+    "explanation": "Kevin De Bruyne joined Manchester City in 2015 and won six Premier League titles there.",
+    "hint": "He wore the number 17 shirt.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+    "era": "2015",
+    "premium": false,
+    "aliases": [
+      "De Bruyne"
+    ]
+  },
+  {
+    "id": "starter-players-deschamps",
+    "prompt": "Which France captain of 1998 later coached France to the 2018 World Cup?",
+    "answer": "Didier Deschamps",
+    "options": [
+      "Didier Deschamps",
+      "Zinedine Zidane",
+      "Laurent Blanc",
+      "Thierry Henry"
+    ],
+    "explanation": "Didier Deschamps won the World Cup as France’s captain in 1998 and as their coach in 2018.",
+    "hint": "He was a defensive midfielder.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Didier_Deschamps",
+    "era": "1998 and 2018",
+    "premium": false,
+    "aliases": [
+      "Deschamps"
+    ]
+  },
+  {
+    "id": "starter-players-ronaldinho-2005",
+    "prompt": "Which Brazilian won the 2005 Ballon d’Or while playing for Barcelona?",
+    "answer": "Ronaldinho",
+    "options": [
+      "Ronaldinho",
+      "Kaká",
+      "Rivaldo",
+      "Ronaldo Nazário"
+    ],
+    "explanation": "Ronaldinho won the 2005 Ballon d’Or after winning La Liga with Barcelona.",
+    "hint": "He was famous for his smile and tricks.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Ronaldinho",
+    "era": "2005",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-rules-two-yellows",
+    "prompt": "How many yellow cards in the same match lead to a sending-off?",
+    "answer": "Two",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "explanation": "A second caution in the same match means a sending-off: the referee shows the yellow card and then the red.",
+    "hint": "The referee then shows a red card.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "2"
+    ]
+  },
+  {
+    "id": "starter-rules-handle",
+    "prompt": "Which player may handle the ball inside their own penalty area?",
+    "answer": "The goalkeeper",
+    "options": [
+      "The goalkeeper",
+      "The captain",
+      "Any defender",
+      "The player taking a throw-in"
+    ],
+    "explanation": "Only the goalkeeper may handle the ball, and only inside their own penalty area.",
+    "hint": "This player usually wears gloves.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-players/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Goalkeeper",
+      "Keeper"
+    ]
+  },
+  {
+    "id": "starter-rules-goal-kick",
+    "prompt": "What restarts play when an attacker last touches the ball before it goes over the goal line, without a goal?",
+    "answer": "A goal kick",
+    "options": [
+      "A goal kick",
+      "A corner kick",
+      "A throw-in",
+      "A penalty kick"
+    ],
+    "explanation": "A goal kick is awarded when the ball last touched by an attacker passes over the goal line without a goal.",
+    "hint": "The defending team restarts from their goal area.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-goal-kick/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Goal kick"
+    ]
+  },
+  {
+    "id": "starter-rules-corner-kick",
+    "prompt": "What restarts play when a defender last touches the ball before it goes over their own goal line, without a goal?",
+    "answer": "A corner kick",
+    "options": [
+      "A corner kick",
+      "A goal kick",
+      "A throw-in",
+      "A drop ball"
+    ],
+    "explanation": "A corner kick is awarded when the ball last touched by a defender passes over their own goal line without a goal.",
+    "hint": "The attacking team takes it from near the flag.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-corner-kick/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Corner",
+      "Corner kick"
+    ]
+  },
+  {
+    "id": "starter-rules-throw-in",
+    "prompt": "What restarts play when the ball goes out over the touchline?",
+    "answer": "A throw-in",
+    "options": [
+      "A throw-in",
+      "A corner kick",
+      "A goal kick",
+      "A free kick"
+    ],
+    "explanation": "A throw-in is awarded to the opponents of the player who last touched the ball.",
+    "hint": "It is taken with both hands.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-throw-in/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Throw-in",
+      "Throw in"
+    ]
+  },
+  {
+    "id": "starter-rules-corner-arc",
+    "prompt": "Where is a corner kick taken from?",
+    "answer": "The corner arc",
+    "options": [
+      "The corner arc",
+      "The penalty mark",
+      "The centre circle",
+      "The halfway line"
+    ],
+    "explanation": "The ball is placed in the corner arc nearest to where it went out.",
+    "hint": "Look for the flag.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-corner-kick/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Corner arc"
+    ]
+  },
+  {
+    "id": "starter-rules-penalty-foul",
+    "prompt": "A defender commits a foul inside their own penalty area that deserves a direct free kick. What does the other team get?",
+    "answer": "A penalty kick",
+    "options": [
+      "A penalty kick",
+      "A corner kick",
+      "A throw-in",
+      "A goal kick"
+    ],
+    "explanation": "A direct free kick offence by a defender inside their own penalty area is punished with a penalty kick.",
+    "hint": "It is taken from the penalty mark.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-penalty-kick/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Penalty",
+      "Penalty kick"
+    ]
+  },
+  {
+    "id": "starter-rules-corner-goal",
+    "prompt": "Can a goal be scored directly from a corner kick?",
+    "answer": "Yes",
+    "options": [
+      "Yes",
+      "No",
+      "Only in a penalty shoot-out",
+      "Only if a defender touches it first"
+    ],
+    "explanation": "A goal may be scored directly from a corner kick, but only against the opposing team.",
+    "hint": "Some players have curled it straight in.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-corner-kick/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-rules-offside-own-half",
+    "prompt": "Can a player be offside in their own half?",
+    "answer": "No",
+    "options": [
+      "No",
+      "Yes",
+      "Only at a corner kick",
+      "Only in the second half"
+    ],
+    "explanation": "A player cannot be in an offside position in their own half of the field.",
+    "hint": "Offside only applies in the opponents’ half.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/offside/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-rules-offside-corner",
+    "prompt": "Can a player be offside directly from a corner kick?",
+    "answer": "No",
+    "options": [
+      "No",
+      "Yes",
+      "Only inside the penalty area",
+      "Only if the ball goes high"
+    ],
+    "explanation": "There is no offside offence when a player receives the ball directly from a corner kick, goal kick or throw-in.",
+    "hint": "The same is true for a throw-in.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/offside/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-rules-five-subs",
+    "prompt": "In top competitions, how many substitutes may each team use in a match?",
+    "answer": "Five",
+    "options": [
+      "Five",
+      "Three",
+      "Seven",
+      "Ten"
+    ],
+    "explanation": "The Laws allow up to five substitutes in top competitions. Some competitions add extra concussion substitutes.",
+    "hint": "It is more than three.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-players/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "5"
+    ]
+  },
+  {
+    "id": "starter-rules-after-goal",
+    "prompt": "How does play restart after a goal is scored?",
+    "answer": "A kick-off",
+    "options": [
+      "A kick-off",
+      "A goal kick",
+      "A drop ball",
+      "A corner kick"
+    ],
+    "explanation": "After a goal, play restarts with a kick-off from the centre mark.",
+    "hint": "It is taken from the centre of the pitch.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Kick-off",
+      "Kick off"
+    ]
+  },
+  {
+    "id": "starter-rules-conceded-kickoff",
+    "prompt": "Which team takes the kick-off after a goal?",
+    "answer": "The team that conceded",
+    "options": [
+      "The team that conceded",
+      "The team that scored",
+      "The home team",
+      "The team that won the coin toss"
+    ],
+    "explanation": "The team that conceded the goal takes the kick-off.",
+    "hint": "It is the team that has just let in a goal.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-rules-advantage",
+    "prompt": "What is it called when the referee lets play continue after a foul because stopping would hurt the team that was fouled?",
+    "answer": "Advantage",
+    "options": [
+      "Advantage",
+      "Offside",
+      "Handball",
+      "Dissent"
+    ],
+    "explanation": "The referee plays advantage when stopping play would help the team that committed the foul.",
+    "hint": "The referee stretches both arms forward.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-referee/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Playing advantage"
+    ]
+  },
+  {
+    "id": "starter-rules-coin-toss",
+    "prompt": "How is it decided which team chooses ends or takes the first kick-off?",
+    "answer": "A coin toss",
+    "options": [
+      "A coin toss",
+      "A penalty kick",
+      "The home team always chooses",
+      "The referee picks a captain"
+    ],
+    "explanation": "A coin is tossed. The winning team chooses which goal to attack in the first half or to take the kick-off.",
+    "hint": "Heads or tails.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-start-and-restart-of-play/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Coin toss",
+      "Toss of a coin"
+    ]
+  },
+  {
+    "id": "starter-rules-var",
+    "prompt": "What does VAR stand for?",
+    "answer": "Video Assistant Referee",
+    "options": [
+      "Video Assistant Referee",
+      "Video Action Replay",
+      "Visual Attack Review",
+      "Very Accurate Referee"
+    ],
+    "explanation": "The video assistant referee checks clear and obvious errors in goals, penalties, red cards and mistaken identity.",
+    "hint": "It is a match official who watches screens.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Video_assistant_referee",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Video assistant referee"
+    ]
+  },
+  {
+    "id": "starter-rules-shootout",
+    "prompt": "A match must have a winner but is still level after extra time. What normally decides it?",
+    "answer": "A penalty shoot-out",
+    "options": [
+      "A penalty shoot-out",
+      "A coin toss",
+      "A replay the next day",
+      "The referee’s choice"
+    ],
+    "explanation": "The Laws call it kicks from the penalty mark, better known as a penalty shoot-out.",
+    "hint": "Each team takes turns from the penalty mark.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Penalties",
+      "Penalty shootout",
+      "Kicks from the penalty mark"
+    ]
+  },
+  {
+    "id": "starter-rules-extra-time",
+    "prompt": "How long is each period of extra time, at most?",
+    "answer": "15 minutes",
+    "options": [
+      "15 minutes",
+      "10 minutes",
+      "20 minutes",
+      "30 minutes"
+    ],
+    "explanation": "Extra time is two equal periods of no more than 15 minutes each.",
+    "hint": "Two of them make half an hour.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-duration-of-the-match/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "15",
+      "Fifteen minutes"
+    ]
+  },
+  {
+    "id": "starter-rules-back-pass",
+    "prompt": "Which pass from a teammate may a goalkeeper not pick up with their hands?",
+    "answer": "A deliberate kick",
+    "options": [
+      "A deliberate kick",
+      "A header",
+      "A pass with the chest",
+      "A pass with the knee"
+    ],
+    "explanation": "A goalkeeper may not handle the ball after a teammate deliberately kicks it to them. A header or chest pass is allowed.",
+    "hint": "It is often called the back-pass rule.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-rules-halfway",
+    "prompt": "Which line divides the pitch into two halves?",
+    "answer": "The halfway line",
+    "options": [
+      "The halfway line",
+      "The goal line",
+      "The touchline",
+      "The penalty line"
+    ],
+    "explanation": "The halfway line runs across the middle of the pitch, with the centre mark at its midpoint.",
+    "hint": "The kick-off is taken on it.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-field-of-play/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Halfway line"
+    ]
+  },
+  {
+    "id": "starter-rules-touchline",
+    "prompt": "What are the two long boundary lines along the sides of the pitch called?",
+    "answer": "Touchlines",
+    "options": [
+      "Touchlines",
+      "Goal lines",
+      "Halfway lines",
+      "Penalty lines"
+    ],
+    "explanation": "The two longer boundary lines are touchlines; the two shorter ones are goal lines.",
+    "hint": "Throw-ins are taken from beside them.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-field-of-play/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Touchline",
+      "Sidelines"
+    ]
+  },
+  {
+    "id": "starter-rules-keeper-colours",
+    "prompt": "Which player must wear different colours from both teams and the officials?",
+    "answer": "The goalkeeper",
+    "options": [
+      "The goalkeeper",
+      "The captain",
+      "The penalty taker",
+      "The substitutes"
+    ],
+    "explanation": "Each goalkeeper must wear colours that stand out from the other players and the match officials.",
+    "hint": "This player may handle the ball in their own penalty area.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-players-equipment/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Goalkeeper",
+      "Keeper"
+    ]
+  },
+  {
+    "id": "starter-rules-bleeding",
+    "prompt": "What must a player who is bleeding do?",
+    "answer": "Leave the pitch until it stops",
+    "options": [
+      "Leave the pitch until it stops",
+      "Keep playing",
+      "Swap shirts with a substitute",
+      "Take a free kick"
+    ],
+    "explanation": "A bleeding player must leave the field and may only return when the bleeding has stopped and the referee allows it.",
+    "hint": "It is for everyone’s safety.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-referee/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "starter-rules-flag",
+    "prompt": "What does an assistant referee raise to signal offside?",
+    "answer": "A flag",
+    "options": [
+      "A flag",
+      "A whistle",
+      "A card",
+      "A board"
+    ],
+    "explanation": "Assistant referees use a flag to signal offside, throw-ins, corners and goal kicks.",
+    "hint": "The assistant carries it in one hand.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-other-match-officials/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Flag"
+    ]
+  },
+  {
+    "id": "starter-rules-jewellery",
+    "prompt": "What must players take off before playing, for safety?",
+    "answer": "Jewellery",
+    "options": [
+      "Jewellery",
+      "Shin guards",
+      "Football boots",
+      "Socks"
+    ],
+    "explanation": "All jewellery is forbidden and must be removed. Taping it over is not allowed.",
+    "hint": "Rings, necklaces and earrings.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-players-equipment/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Jewelry"
+    ]
+  },
+  {
+    "id": "starter-rules-shin-guards",
+    "prompt": "Which protective equipment must every player wear on their lower legs?",
+    "answer": "Shin guards",
+    "options": [
+      "Shin guards",
+      "Knee pads",
+      "Ankle weights",
+      "Gloves"
+    ],
+    "explanation": "Shin guards are compulsory equipment and must be covered by the socks.",
+    "hint": "They are worn under the socks.",
+    "category": "rules",
+    "difficulty": "starter",
+    "source": "https://www.theifab.com/laws/latest/the-players-equipment/",
+    "era": "Standard adult association football · 2026/27",
+    "premium": false,
+    "aliases": [
+      "Shin pads",
+      "Shinguards"
+    ]
+  }
+]
