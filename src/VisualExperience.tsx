@@ -1,7 +1,7 @@
 import {Text} from './Typography';
 import {clubCrests} from './clubCrests';
 import cormorantLicense from './content/cormorant-license.json';
-import React, {useEffect, useRef, useState} from 'react';
+import React, {useEffect, useState} from 'react';
 import {AccessibilityInfo,Animated,Image,ImageSourcePropType,Pressable,StyleSheet,View} from 'react-native';
 import {LinearGradient} from 'expo-linear-gradient';
 import {C, Icon} from './ui';
@@ -31,7 +31,7 @@ export function useReducedMotion(){
   return reduced;
 }
 export function Reveal({children,identity}:{children:React.ReactNode;identity:string}){
-  const motion=useRef(new Animated.Value(1)).current,reduced=useReducedMotion();
+  const [motion]=useState(()=>new Animated.Value(1)),reduced=useReducedMotion();
   useEffect(()=>{if(reduced){motion.setValue(1);return;}motion.setValue(0);const animation=Animated.spring(motion,{toValue:1,damping:18,stiffness:130,mass:1,useNativeDriver:true});animation.start();return()=>animation.stop();},[identity,reduced,motion]);
   return <Animated.View style={{opacity:motion,transform:[{translateY:motion.interpolate({inputRange:[0,1],outputRange:[18,0]})},{scale:motion.interpolate({inputRange:[0,1],outputRange:[.97,1]})}]}}>{children}</Animated.View>;
 }
@@ -72,22 +72,22 @@ export function VisualHome({onStart,profile,onCredits,onAlbum,onDaily,dailyDone,
 }
 
 export function VisualQuestion({question,answered,correct}:{question:Question;answered:boolean;correct:boolean}){
-  const [failed,setFailed]=useState(false),[textClue,setTextClue]=useState(false);
+  const [failedId,setFailedId]=useState(''),[clueId,setClueId]=useState('');
+  const failed=failedId===question.id,textClue=clueId===question.id; // keyed by question, so a new question starts clean
   const visual=question.visual!;
-  useEffect(()=>{setFailed(false);setTextClue(false);},[question.id]);
   const credit=credits.find(c=>c.id===visual.key);
   return <Reveal identity={question.id}><View style={v.visualWrap}>
     <View testID="visual-question" style={[v.visualFrame,visual.kind==='portrait'&&{height:285,borderColor:C.gold,borderWidth:4,borderBottomWidth:8,borderBottomLeftRadius:42,borderBottomRightRadius:42},visual.kind==='badge'&&{backgroundColor:'#154D6B'}]}>
-      {failed||textClue?<View style={v.textClue}><Icon name="bulb-outline" size={30}/><Text style={v.clueText}>{visual.description}</Text><Text style={v.small}>{question.hint}</Text></View>:visual.kind==='badge'?<ClubBadge id={visual.key} size={155}/>:<Image source={visualImages[visual.key]} resizeMode={visual.kind==='portrait'?'contain':'cover'} style={[StyleSheet.absoluteFill,{width:'100%',height:'100%'},visual.key==='allianz'&&!answered&&{width:'200%',height:'200%',right:undefined,bottom:undefined}]} accessibilityLabel={visual.description} onError={()=>setFailed(true)}/>}
+      {failed||textClue?<View style={v.textClue}><Icon name="bulb-outline" size={30}/><Text style={v.clueText}>{visual.description}</Text><Text style={v.small}>{question.hint}</Text></View>:visual.kind==='badge'?<ClubBadge id={visual.key} size={155}/>:<Image source={visualImages[visual.key]} resizeMode={visual.kind==='portrait'?'contain':'cover'} style={[StyleSheet.absoluteFill,{width:'100%',height:'100%'},visual.key==='allianz'&&!answered&&{width:'200%',height:'200%',right:undefined,bottom:undefined}]} accessibilityLabel={visual.description} onError={()=>setFailedId(question.id)}/>}
       <View style={v.visualLabel}><Text style={v.visualLabelText}>{visual.kind==='portrait'?'NAME THE PLAYER':visual.kind==='badge'?'NAME THE CLUB':'NAME THE GROUND'}</Text></View>
       {answered&&<View style={[v.answerStamp,{backgroundColor:correct?'#166F66':'#4B6170'}]}><Icon name={correct?'checkmark':'book-outline'} color="white" size={18}/><Text style={v.stampText}>{correct?'NAILED IT':'ONE TO REMEMBER'}</Text></View>}
     </View>
-    <View style={v.headingRow}><Text style={[v.small,{flex:1,fontSize:10}]}>{credit?`Photo: ${credit.creator} · ${credit.license}`:visual.kind==='badge'?'Club crest · rights belong to the club':'Original stadium illustration'}</Text><Pressable accessibilityRole="button" accessibilityLabel={textClue?'Show visual clue':'Use text clue'} onPress={()=>setTextClue(!textClue)} style={{minHeight:44,justifyContent:'center'}}><Text style={v.textToggle}>{textClue?'Show image':'Text clue'}</Text></Pressable></View>
+    <View style={v.headingRow}><Text style={[v.small,{flex:1,fontSize:10}]}>{credit?`Photo: ${credit.creator} · ${credit.license}`:visual.kind==='badge'?'Club crest · rights belong to the club':'Original stadium illustration'}</Text><Pressable accessibilityRole="button" accessibilityLabel={textClue?'Show visual clue':'Use text clue'} onPress={()=>setClueId(textClue?'':question.id)} style={{minHeight:44,justifyContent:'center'}}><Text style={v.textToggle}>{textClue?'Show image':'Text clue'}</Text></Pressable></View>
   </View></Reveal>;
 }
 
 export function GoalCelebration({perfect}:{perfect:boolean}){
-  const reduced=useReducedMotion(),motion=useRef(new Animated.Value(0)).current;
+  const reduced=useReducedMotion(),[motion]=useState(()=>new Animated.Value(0));
   useEffect(()=>{motion.setValue(0);if(reduced)return;const a=Animated.timing(motion,{toValue:1,duration:1300,useNativeDriver:true});a.start();return()=>a.stop();},[reduced,motion]);
   return <View style={v.celebration} accessible={false}>
     {!reduced&&Array.from({length:16},(_,i)=><Animated.View key={i} style={{position:'absolute',left:`${5+i*6}%`,top:0,width:7,height:14,borderRadius:2,backgroundColor:['#FFDB45','#54A897','#AE267D'][i%3],opacity:motion.interpolate({inputRange:[0,.1,.75,1],outputRange:[0,1,1,0]}),transform:[{translateY:motion.interpolate({inputRange:[0,1],outputRange:[-20,120+(i%4)*18]})},{rotate:motion.interpolate({inputRange:[0,1],outputRange:['0deg',`${i%2?240:-240}deg`]})}]}}/>)}

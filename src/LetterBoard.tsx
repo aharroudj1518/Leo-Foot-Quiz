@@ -12,11 +12,10 @@ export function LetterBoard({answer,seed,disabled,onSubmit}:{answer:string;seed:
   const count=words.join('').length;
   const display=shuffled(pool,seed+':shuffle:'+shuffle);
   const value=assembleAnswer(words,pool,selected);
-  let offset=0;
   return <View style={styles.board} testID="letter-board">
     <Text style={styles.instruction}>Tap the letters to build the name</Text>
     <View style={styles.words}>{words.map((word,wordIndex)=>{
-      const start=offset;offset+=word.length;
+      const start=words.slice(0,wordIndex).join('').length;
       return <View key={wordIndex} style={styles.word}>{word.split('').map((_,i)=>{
         const index=start+i,id=selected[index],letter=pool.find(tile=>tile.id===id)?.letter;
         return <Pressable key={index} accessibilityRole="button" accessibilityLabel={letter?`Remove ${letter} at position ${index+1}`:`Empty position ${index+1}`} disabled={disabled||id===undefined} onPress={()=>setSelected(s=>s.filter((_,at)=>at!==index))} style={[styles.slot,letter&&styles.filled]}><Text style={styles.letter}>{letter??''}</Text></Pressable>;
