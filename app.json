@@ -8,7 +8,8 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.leoqo.footballquiz"
+      "bundleIdentifier": "com.leoqo.footballquiz",
+      "config": { "usesNonExemptEncryption": false }
     },
     "android": {
       "predictiveBackGestureEnabled": false,
