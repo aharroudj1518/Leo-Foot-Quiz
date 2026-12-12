@@ -14,6 +14,8 @@ npm run web            # expo start --web
 npm run phone          # expo start --go --lan (Expo Go on a phone)
 npm run typecheck      # tsc --noEmit
 npm run lint           # eslint . (eslint-config-expo; errors fail, warnings do not)
+npm run format         # prettier --write .
+npm run format:check   # prettier --check .
 npm test               # vitest run (tests/**/*.test.ts and *.test.mjs, node environment)
 npm run test:coverage  # vitest run --coverage
 npm run build:web      # expo export --platform web, writes dist/
@@ -76,7 +78,7 @@ EAS profiles are in `eas.json`: `preview` builds an Android `.apk`; `production`
 
 ## Style
 
-- `App.tsx` and `src/ui.tsx` are deliberately compact: one dense line per style group or function, minimal whitespace. Match it; do not reformat.
+- Prettier formats the code (`.prettierrc`). Run `npm run format` before committing; do not hand-format.
 - Give new `Pressable`s an `accessibilityRole` and `accessibilityLabel`, as existing ones have.
 
 ## Agent skills
