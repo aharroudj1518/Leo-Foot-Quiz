@@ -345,6 +345,7 @@ write('questions.json', bank);
 const editorial = read('editorial-status.json');
 editorial.questions = bank.length;
 editorial.independentEditorialApproval = false;
+editorial.contentUpdatedTo = new Date().toISOString().slice(0, 10);
 write('editorial-status.json', editorial);
 write('sources/club-season-import.json', {
   season: '2026/27',

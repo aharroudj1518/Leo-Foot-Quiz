@@ -94,5 +94,6 @@ fs.writeFileSync(new URL('questions.json', root), JSON.stringify(bank, null, 2) 
 const editorial = JSON.parse(fs.readFileSync(new URL('editorial-status.json', root), 'utf8'));
 editorial.questions = bank.length;
 editorial.independentEditorialApproval = false;
+editorial.contentUpdatedTo = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(new URL('editorial-status.json', root), JSON.stringify(editorial, null, 2) + '\n');
 console.log(`${additions.length} club-connection questions; ${bank.length} total.`);

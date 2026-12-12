@@ -29,3 +29,9 @@ The register currently covers declared question images only. App icons, UI artwo
 Use Node 22.18+ for the script's native TypeScript loading (local verification used Node 22.20). No secrets or remote requests are involved. `tests/release-content.test.mjs` covers changed content, self-review, invalid/expired dates, missing images and platform/commercial clearance. Existing game-bank tests validate options and answer shape.
 
 Expo hook reference: https://docs.expo.dev/build-reference/npm-hooks/
+
+## Content refresh schedule
+
+Squads and current-season facts are refreshed in the first week of September and the first week of February, and after a World Cup or European Championship.
+
+Settings shows "Content updated to <date>". The date is `contentUpdatedTo` in `src/content/editorial-status.json`. The content scripts (`build-content.py`, `add-visual-content.mjs`, `add-connections.mjs`, `import-club-season.mjs`) set it to the day they run; do not type it in UI code.

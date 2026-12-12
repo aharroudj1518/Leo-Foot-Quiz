@@ -29,6 +29,18 @@ test('a finished round becomes a code that a friend plays and compares against',
     .click();
   await page.getByRole('button', { name: 'Next question', exact: true }).click();
   await finish(page, total, 2);
+  // The code is readable on the result screen before any adult step.
+  const shown = (await page
+    .getByTestId('challenge-code')
+    .getByLabel(/^Challenge code: /)
+    .textContent())!;
+  const typist = await (await browser.newContext({ baseURL: 'http://127.0.0.1:8081' })).newPage();
+  await typist.goto('/');
+  await typist.getByRole('textbox', { name: 'Challenge code' }).fill(shown);
+  await typist.getByRole('button', { name: 'Play challenge', exact: true }).click();
+  await expect(typist.getByText('FRIEND CHALLENGE', { exact: true })).toBeVisible();
+  expect((await session(typist)).questionIds).toEqual(mine.questionIds);
+  await typist.context().close();
   await page.getByRole('button', { name: 'Challenge a friend', exact: true }).click();
   const instruction = await page.getByText(/Enter these digits in reverse order:/).textContent();
   const digits = instruction!.match(/\d{3}/)![0];
@@ -41,6 +53,7 @@ test('a finished round becomes a code that a friend plays and compares against',
   const message = await readFile(await (await download).path(), 'utf8');
   expect(message).toContain(`I scored 1/${total}`);
   const code = message.match(/Challenge code: (\S+)/)![1];
+  expect(code).toBe(shown);
   expect(message).toContain('https://leo-foot-quiz.vercel.app/?c=' + code);
 
   const friend = await (await browser.newContext({ baseURL: 'http://127.0.0.1:8081' })).newPage();

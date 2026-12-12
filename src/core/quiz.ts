@@ -55,6 +55,8 @@ export type Profile = {
   lineupProgress?: LineupProgress;
   totals?: { rounds: number; answered: number; correct: number };
   dailyCompleted?: string[];
+  /** UTC dates on which a streak freeze was used. */
+  freezesUsed?: string[];
   latestDaily?: Session | null;
   version: 1;
   solved?: string[];
@@ -375,8 +377,9 @@ export function hydrate(raw: string | null, bank: Question[]): Profile {
   )
     throw new Error('Saved career totals could not be read.');
   if (
-    p.dailyCompleted !== undefined &&
-    (!strings(p.dailyCompleted) || !p.dailyCompleted.every(isUtcDate))
+    [p.dailyCompleted, p.freezesUsed].some(
+      (dates) => dates !== undefined && (!strings(dates) || !dates.every(isUtcDate)),
+    )
   )
     throw new Error('Saved daily progress could not be read.');
   if (p.latestDaily != null && (!validSession(p.latestDaily) || dailyDate(p.latestDaily) === null))
@@ -400,6 +403,14 @@ export function hydrate(raw: string | null, bank: Question[]): Profile {
     solved,
     totals: careerTotals(profile),
   });
+}
+/** Reads an exported progress file. Returns null for an empty, damaged or wrong file. */
+export function readProgressFile(raw: string, bank: Question[]): Profile | null {
+  try {
+    return raw.trim() ? hydrate(raw, bank) : null;
+  } catch {
+    return null;
+  }
 }
 
 function record(value: unknown): value is Record<string, unknown> {
