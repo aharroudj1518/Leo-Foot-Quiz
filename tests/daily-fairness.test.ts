@@ -8,14 +8,23 @@ describe('daily challenge purchase fairness', () => {
     for (let day = 1; day <= 31; day++) {
       const seed = `daily-2026-10-${String(day).padStart(2, '0')}`;
       const guest = makeSession(bank, 'mixed', 'starter', [], seed, { daily: true });
-      const owner = makeSession(bank, 'mixed', 'expert', bank.map(q => q.id), seed, { daily: true, premium: true });
+      const owner = makeSession(
+        bank,
+        'mixed',
+        'expert',
+        bank.map((q) => q.id),
+        seed,
+        { daily: true, premium: true },
+      );
       expect(owner.questionIds).toEqual(guest.questionIds);
-      expect(owner.questionIds.every(id => !bank.find(q => q.id === id)!.premium)).toBe(true);
+      expect(owner.questionIds.every((id) => !bank.find((q) => q.id === id)!.premium)).toBe(true);
     }
   });
   it('still includes purchased content in ordinary practice', () => {
     const session = makeSession(bank, 'legends', 'fan', [], 'practice', { premium: true });
     expect(session.questionIds.length).toBeGreaterThan(0);
-    expect(session.questionIds.every(id => bank.find(q => q.id === id)!.category === 'legends')).toBe(true);
+    expect(
+      session.questionIds.every((id) => bank.find((q) => q.id === id)!.category === 'legends'),
+    ).toBe(true);
   });
 });

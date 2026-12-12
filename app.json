@@ -14,9 +14,7 @@
     "android": {
       "predictiveBackGestureEnabled": false,
       "package": "com.leoqo.footballquiz",
-      "permissions": [
-        "android.permission.MODIFY_AUDIO_SETTINGS"
-      ],
+      "permissions": ["android.permission.MODIFY_AUDIO_SETTINGS"],
       "icon": "./assets/brand/lion-ball.png",
       "blockedPermissions": [
         "android.permission.SYSTEM_ALERT_WINDOW",
