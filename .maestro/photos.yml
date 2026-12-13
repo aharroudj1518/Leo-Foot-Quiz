@@ -5,22 +5,22 @@ name: Photo quiz has both a portrait and a text clue
     clearState: true
 - extendedWaitUntil:
     visible:
-      id: ".*daily-play"
+      id: '.*daily-play'
     timeout: 45000
 - scrollUntilVisible:
     element:
-      id: ".*game-portraits"
+      id: '.*game-portraits'
     direction: DOWN
     timeout: 15000
     visibilityPercentage: 70
 - tapOn:
-    id: ".*game-portraits"
-- assertVisible: "Photo: .*"
-- assertVisible: "Use text clue"
-- tapOn: "Use text clue"
-- assertVisible: "Show visual clue"
-- tapOn: "Show visual clue"
-- assertVisible: "Use text clue"
-- tapOn: "Leoqo home"
+    id: '.*game-portraits'
+- assertVisible: 'Photo: .*'
+- assertVisible: 'Use text clue'
+- tapOn: 'Use text clue'
+- assertVisible: 'Show visual clue'
+- tapOn: 'Show visual clue'
+- assertVisible: 'Use text clue'
+- tapOn: 'Leoqo home'
 - assertVisible:
-    id: ".*resume-round"
+    id: '.*resume-round'

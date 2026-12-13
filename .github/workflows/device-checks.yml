@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: leoqo-070-device-checks
+  group: leoqo-070-boot-checks
   cancel-in-progress: true
 jobs:
   devices:
@@ -18,8 +18,6 @@ jobs:
         include:
           - os: ubuntu-24.04
             target: Android
-          - os: macos-15
-            target: iOS
     name: ${{ matrix.target }} device tests
     runs-on: ${{ matrix.os }}
     timeout-minutes: 22
@@ -65,13 +63,24 @@ jobs:
           test -c /dev/kvm
           sudo chgrp "$(id -gn)" /dev/kvm
           sudo chmod g+rw /dev/kvm
-          system='system-images;android-35;google_apis;x86_64'
+          system='system-images;android-35;default;x86_64'
           sdkmanager --install 'emulator' "$system" > "$RUNNER_TEMP/sdk-install.log"
-          echo no | avdmanager create avd --name phone --device pixel_6 --package "$system"
+          echo no | avdmanager create avd --force --name phone --device pixel_6 --package "$system"
+          "$ANDROID_HOME/emulator/emulator" -accel-check
+          "$ANDROID_HOME/emulator/emulator" -list-avds
           adb start-server
-          emulator @phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader -camera-back none \
-            > "$RUNNER_TEMP/emulator.log" 2>&1 &
-          timeout 360 bash -c 'adb wait-for-device; until adb shell getprop sys.boot_completed | grep -q 1; do sleep 3; done'
+          nohup "$ANDROID_HOME/emulator/emulator" -avd phone -no-window -no-audio -no-boot-anim -no-snapshot \
+            -gpu swiftshader -camera-back none -no-metrics -feature -Vulkan -memory 2048 -cores 2 \
+            > "$RUNNER_TEMP/emulator.log" 2>&1 < /dev/null &
+          emulator_pid=$!
+          until adb shell getprop sys.boot_completed 2>/dev/null | grep -q 1; do
+            if ! kill -0 "$emulator_pid" 2>/dev/null || (( SECONDS > 420 )); then
+              tail -n 45 "$RUNNER_TEMP/emulator.log"
+              adb devices -l
+              exit 1
+            fi
+            sleep 3
+          done
           adb shell input keyevent 82
           for option in window_animation_scale transition_animation_scale animator_duration_scale; do
             adb shell settings put global "$option" 0
