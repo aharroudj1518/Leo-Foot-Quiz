@@ -21,6 +21,22 @@ name: Photo quiz has both a portrait and a text clue
 - assertVisible: 'Show visual clue'
 - tapOn: 'Show visual clue'
 - assertVisible: 'Use text clue'
-- tapOn: 'Leoqo home'
+- tapOn: 'Use answer choices'
+- tapOn:
+    id: '.*option-0'
+- assertVisible: 'Next question'
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - back
+- runFlow:
+    when:
+      platform: iOS
+    commands:
+      - tapOn: 'Leoqo home'
 - assertVisible:
     id: '.*resume-round'
+- tapOn:
+    id: '.*resume-round'
+- assertVisible: 'Next question'

@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: leoqo-070-boot-checks
+  group: leoqo-070-device-checks
   cancel-in-progress: true
 jobs:
   devices:
@@ -18,6 +18,8 @@ jobs:
         include:
           - os: ubuntu-24.04
             target: Android
+          - os: macos-15
+            target: iOS
     name: ${{ matrix.target }} device tests
     runs-on: ${{ matrix.os }}
     timeout-minutes: 22
@@ -45,8 +47,8 @@ jobs:
       - name: Fetch private validation build
         shell: bash
         env:
-          ANDROID_URL: ${{ matrix.target == 'Android' && secrets.LEO_QA_070_ANDROID || '' }}
-          IOS_URL: ${{ matrix.target == 'iOS' && secrets.LEO_QA_070_IOS || '' }}
+          ANDROID_URL: ${{ matrix.target == 'Android' && secrets.LEO_QA_071_ANDROID || '' }}
+          IOS_URL: ${{ matrix.target == 'iOS' && secrets.LEO_QA_071_IOS || '' }}
         run: |
           set -euo pipefail
           url="${ANDROID_URL:-$IOS_URL}"
@@ -95,6 +97,7 @@ jobs:
           mv "$RUNNER_TEMP/validation-build" "$RUNNER_TEMP/leoqo.apk"
           adb install -r "$RUNNER_TEMP/leoqo.apk"
           adb shell pm path com.leoqo.footballquiz
+          adb shell dumpsys package com.leoqo.footballquiz | grep -F 'versionName=0.7.1'
           echo "DEVICE=$(adb get-serialno)" >> "$GITHUB_ENV"
       - name: Install on iPhone simulator
         if: matrix.target == 'iOS'
@@ -107,6 +110,7 @@ jobs:
           app_path="$(find app -type d -name '*.app' -print -quit)"
           test -n "$app_path"
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app_path/Info.plist")" = com.leoqo.footballquiz
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$app_path/Info.plist")" = 0.7.1
           device="$(xcrun simctl list devices available -j | python3 -c '
           import json,sys
           choices=json.load(sys.stdin)["devices"]
