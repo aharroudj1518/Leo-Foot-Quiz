@@ -1,11 +1,10 @@
 import { test, expect } from '@playwright/test';
 import manifest from '../assets/players/manifest.json';
-test('all eighty-six album portraits load across the three chapters', async ({ page }) => {
+test('all sixty album portraits load across the two chapters', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Open player album', exact: true }).click();
   for (const [title, count] of [
     ['World stars', 37],
-    ['Game changers', 26],
     ['The greats', 23],
   ] as const) {
     await page.getByRole('tab', { name: title, exact: true }).click();
@@ -29,18 +28,18 @@ test('all eighty-six album portraits load across the three chapters', async ({ p
 test('album chapters keep their own questions and restore progress', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Open player album', exact: true }).click();
-  await page.getByRole('tab', { name: 'Game changers', exact: true }).click();
-  await expect(page.getByRole('progressbar', { name: 'Game changers collection' })).toHaveAttribute(
+  await page.getByRole('tab', { name: 'The greats', exact: true }).click();
+  await expect(page.getByRole('progressbar', { name: 'The greats collection' })).toHaveAttribute(
     'aria-valuemax',
-    '26',
+    '23',
   );
-  await page.getByRole('button', { name: 'Play Game changers', exact: true }).click();
+  await page.getByRole('button', { name: 'Play The greats', exact: true }).click();
   await expect(page.getByTestId('visual-question')).toBeVisible();
   const ids = await page.evaluate(
     () => JSON.parse(localStorage.getItem('leoqo.profile.v1')!).session.questionIds,
   );
   expect(ids).toHaveLength(10);
-  const allowed = manifest.filter((p) => p.collection === 'women').map((p) => 'visual-' + p.id);
+  const allowed = manifest.filter((p) => p.collection === 'legends').map((p) => 'visual-' + p.id);
   expect(ids.every((id: string) => allowed.includes(id))).toBe(true);
   const player = manifest.find((p) => 'visual-' + p.id === ids[0])!;
   await page.getByRole('button', { name: 'Use answer choices', exact: true }).click();
@@ -50,9 +49,9 @@ test('album chapters keep their own questions and restore progress', async ({ pa
   await expect(page.getByText('NAILED IT', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Leoqo home', exact: true }).click();
   await page.getByRole('button', { name: 'Open player album', exact: true }).click();
-  await page.getByRole('tab', { name: 'Game changers', exact: true }).click();
+  await page.getByRole('tab', { name: 'The greats', exact: true }).click();
   await expect(page.getByText(player.name, { exact: true })).toBeVisible();
-  await expect(page.getByRole('progressbar', { name: 'Game changers collection' })).toHaveAttribute(
+  await expect(page.getByRole('progressbar', { name: 'The greats collection' })).toHaveAttribute(
     'aria-valuenow',
     '1',
   );

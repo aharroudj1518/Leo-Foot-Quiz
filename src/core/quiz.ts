@@ -256,8 +256,11 @@ function dailyLineup(items: Question[], seed: string) {
       'calendar:' + c,
     );
     const index = ((day % ordered.length) + ordered.length) % ordered.length;
-    const pick = ordered[index];
-    if (!picks.some((q) => q.answer === pick.answer)) picks.push(pick);
+    // On a repeated answer take the topic's next question, so the day keeps its two stories.
+    const pick = [...ordered.slice(index), ...ordered.slice(0, index)].find(
+      (item) => !picks.some((q) => q.answer === item.answer),
+    );
+    if (pick) picks.push(pick);
     if (picks.length === 5) return picks;
   }
   return [...picks, ...interleaveTopics(items, seed).filter((item) => !picks.includes(item))];

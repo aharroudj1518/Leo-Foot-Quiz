@@ -103,6 +103,14 @@ for (const q of bank.filter((q) => /^player-\d+$/.test(q.id))) {
       .split(' These are selected')[0]
       .replace(' represents ', ' represented ');
 }
+// Retire, never delete: shared codes contain indexes. The list is src/content/retired-questions.json.
+for (const id of read('retired-questions.json').ids) {
+  const q = byId.get(id);
+  if (!q) throw Error('Unknown retired question ' + id);
+  q.retired = true;
+  const visual = visuals.find((v) => v.id === id);
+  if (visual) visual.retired = true;
+}
 const issues = validateBank(bank);
 if (issues.length) throw Error(issues.join('\n'));
 write('questions.json', bank);

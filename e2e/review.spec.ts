@@ -5,7 +5,7 @@ test('a visual mistake shows its clue and a successful retry clears it', async (
   await page.goto('/');
   await page
     .getByRole('button', {
-      name: `Guess the player, ${bank.filter((q) => q.category === 'portraits').length} photo questions`,
+      name: `Guess the player, ${bank.filter((q) => q.category === 'portraits' && !q.retired).length} photo questions`,
       exact: true,
     })
     .click();
