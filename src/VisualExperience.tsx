@@ -11,21 +11,15 @@ import {
   StyleSheet,
   View,
 } from 'react-native';
-import { LinearGradient } from 'expo-linear-gradient';
-import { C, Icon } from './ui';
-import { DailyChallenge } from './DailyChallenge';
-import type { Mode, Profile, Question } from './core/quiz';
+import { C, Icon, s } from './ui';
+import type { Question } from './core/quiz';
+import barlowLicense from './content/barlow-license.json';
 import baseCredits from '../assets/visual/credits.json';
 import playerCredits from '../assets/players/manifest.json';
-import questions from './content/visual-questions.json';
-import connectionQuestions from './content/connection-questions.json';
 import { playerImages } from './playerImages';
 import stadiumCredits from '../assets/stadiums/manifest.json';
 import { stadiumImages } from './stadiumImages';
 const credits = [...baseCredits, ...playerCredits, ...stadiumCredits.filter((p) => p.visualReview)];
-const stadiumCount = questions.filter((q) => q.category === 'stadiums').length;
-const portraitCount = questions.filter((q) => q.category === 'portraits').length;
-
 export const visualImages: Record<string, ImageSourcePropType> = {
   ...playerImages,
   ...stadiumImages,
@@ -110,203 +104,6 @@ export function ClubBadge({ id, size = 130 }: { id: string; size?: number }) {
     </View>
   );
 }
-export function VisualHome({
-  onStart,
-  profile,
-  onCredits,
-  onAlbum,
-  onDaily,
-  dailyDone,
-  today,
-  competitions,
-}: {
-  competitions?: React.ReactNode;
-  today: string;
-  onDaily: () => void;
-  dailyDone: boolean;
-  onAlbum: () => void;
-  onStart: (mode: Mode) => void;
-  profile: Profile;
-  onCredits: () => void;
-}) {
-  const completed = (profile.solved ?? []).filter((id) => id.startsWith('visual-')).length;
-  return (
-    <View style={{ gap: 20, marginBottom: 24 }}>
-      <View style={v.headingRow}>
-        <View style={{ flex: 1 }}>
-          <Text style={v.eyebrow}>THE VISUAL FOOTBALL QUIZ</Text>
-          <Text style={v.heading}>READY FOR KICK-OFF?</Text>
-        </View>
-        <View style={v.progressPill}>
-          <Icon name="football" size={16} />
-          <Text style={v.progressText}>
-            {completed}/{questions.length}
-          </Text>
-        </View>
-      </View>
-      <Reveal identity="spotlight">
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={`Guess the player, ${portraitCount} photo questions`}
-          onPress={() => onStart('portraits')}
-          style={({ pressed }) => [v.spotlight, pressed && v.pressed]}
-        >
-          <Image
-            source={visualImages.wembley}
-            style={StyleSheet.absoluteFill}
-            resizeMode="cover"
-            accessible={false}
-          />
-          <LinearGradient
-            colors={['rgba(6,43,86,.85)', 'rgba(10,63,102,.36)']}
-            style={StyleSheet.absoluteFill}
-          />
-          <View style={v.heroTop}>
-            <View style={v.heroCopy}>
-              <Text style={v.heroTag}>PLAYER SPOTLIGHT</Text>
-              <Text style={v.heroTitle}>KNOW THE FACE?</Text>
-              <Text style={v.heroSub}>Stars, icons and trailblazers. How many can you name?</Text>
-            </View>
-            <View accessible={false} style={v.photoStack}>
-              <View
-                style={[v.playerCard, { transform: [{ rotate: '12deg' }], right: -5, top: 17 }]}
-              >
-                <Image source={visualImages.ronaldo} style={v.cardPhoto} />
-              </View>
-              <View style={[v.playerCard, { transform: [{ rotate: '-9deg' }], right: 14, top: 0 }]}>
-                <Image source={visualImages.messi} style={v.cardPhoto} />
-                <View style={v.mystery}>
-                  <Text style={v.mysteryText}>?</Text>
-                </View>
-              </View>
-            </View>
-          </View>
-          <View style={v.playButton}>
-            <Text style={v.playText}>Guess the player</Text>
-            <Icon name="arrow-forward" size={20} color={C.navy} />
-          </View>
-        </Pressable>
-      </Reveal>
-      <DailyChallenge profile={profile} today={today} completed={dailyDone} onPlay={onDaily} />
-      {competitions}
-      <View style={v.headingRow}>
-        <Text style={v.sectionTitle}>Pick your challenge</Text>
-        <Text style={v.small}>Play free · All levels</Text>
-      </View>
-      <View style={v.challengeRow}>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="Guess the badge, 6 club puzzles"
-          onPress={() => onStart('badges')}
-          style={({ pressed }) => [
-            v.challenge,
-            { backgroundColor: '#183F69' },
-            pressed && v.pressed,
-          ]}
-        >
-          <View style={v.badgePair}>
-            <View style={{ transform: [{ rotate: '-13deg' }], marginRight: -13 }}>
-              <ClubBadge id="arsenal" size={67} />
-            </View>
-            <View style={{ transform: [{ rotate: '12deg' }] }}>
-              <ClubBadge id="madrid" size={67} />
-            </View>
-          </View>
-          <Text style={v.cardTitle}>Guess the badge</Text>
-          <Text style={v.cardSub}>6 authentic club crests</Text>
-          <View style={v.cardFooter}>
-            <Text style={v.cardTag}>CLUB CULTURE</Text>
-            <Icon name="arrow-forward-circle" size={27} />
-          </View>
-        </Pressable>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel={`Stadium tour, ${stadiumCount} visual questions`}
-          onPress={() => onStart('stadiums')}
-          style={({ pressed }) => [
-            v.challenge,
-            { backgroundColor: '#1C567D' },
-            pressed && v.pressed,
-          ]}
-        >
-          <Image
-            source={visualImages.wembley}
-            style={v.stadiumThumb}
-            resizeMode="cover"
-            accessible={false}
-          />
-          <Text style={v.cardTitle}>Stadium tour</Text>
-          <Text style={v.cardSub}>{stadiumCount} iconic grounds to name</Text>
-          <View style={v.cardFooter}>
-            <Text style={v.cardTag}>AWAY DAYS</Text>
-            <Icon name="arrow-forward-circle" size={27} />
-          </View>
-        </Pressable>
-      </View>
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={`Club connections, ${connectionQuestions.length} puzzles`}
-        onPress={() => onStart('connections')}
-        style={({ pressed }) => [
-          { backgroundColor: '#103D3B', padding: 20, borderRadius: 18, gap: 10 },
-          pressed && v.pressed,
-        ]}
-      >
-        <View style={v.headingRow}>
-          <Icon name="git-branch-outline" color="#FFDB45" size={26} />
-          <Text style={{ color: '#FFDB45', fontSize: 11, fontWeight: '800' }}>
-            {connectionQuestions.length} CONNECTIONS
-          </Text>
-        </View>
-        <Text style={[v.cardTitle, { color: 'white', fontSize: 23 }]}>
-          Different shirts. Same player.
-        </Text>
-        <Text style={{ color: '#C4D6D0', fontSize: 13, lineHeight: 20 }}>
-          Connect the clubs to uncover the footballer.
-        </Text>
-        <View style={v.cardFooter}>
-          <Text style={{ color: 'white', fontWeight: '800' }}>Play club connections</Text>
-          <Icon name="arrow-forward" color="white" size={23} />
-        </View>
-      </Pressable>
-      <Pressable
-        accessibilityRole="button"
-        onPress={onAlbum}
-        accessibilityLabel="Open player album"
-        style={{
-          paddingVertical: 16,
-          flexDirection: 'row',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          borderBottomWidth: 1,
-          borderColor: C.line,
-        }}
-      >
-        <View style={{ gap: 5 }}>
-          <Text style={v.sectionTitle}>Fill your player album</Text>
-          <Text style={v.small}>World stars · Game changers · The greats</Text>
-        </View>
-        <Icon name="albums-outline" size={27} />
-      </Pressable>
-      <Pressable
-        onPress={onCredits}
-        accessibilityRole="button"
-        accessibilityLabel="Artwork credits"
-        style={{
-          minHeight: 44,
-          flexDirection: 'row',
-          gap: 7,
-          alignItems: 'center',
-          justifyContent: 'center',
-        }}
-      >
-        <Icon name="information-circle-outline" size={18} />
-        <Text style={v.small}>Artwork credits</Text>
-      </Pressable>
-    </View>
-  );
-}
-
 export function VisualQuestion({
   question,
   answered,
@@ -329,15 +126,9 @@ export function VisualQuestion({
           testID="visual-question"
           style={[
             v.visualFrame,
-            visual.kind === 'portrait' && {
-              height: 285,
-              borderColor: C.gold,
-              borderWidth: 4,
-              borderBottomWidth: 8,
-              borderBottomLeftRadius: 42,
-              borderBottomRightRadius: 42,
-            },
-            visual.kind === 'badge' && { backgroundColor: '#154D6B' },
+            visual.kind === 'portrait' && { height: 202 },
+            visual.kind === 'badge' && { backgroundColor: C.panel, height: 184 },
+            (failed || textClue) && { height: 'auto', minHeight: 185 },
           ]}
         >
           {failed || textClue ? (
@@ -347,7 +138,43 @@ export function VisualQuestion({
               <Text style={v.small}>{question.hint}</Text>
             </View>
           ) : visual.kind === 'badge' ? (
-            <ClubBadge id={visual.key} size={155} />
+            <View
+              accessible
+              accessibilityLabel={visual.description}
+              style={{
+                width: 146,
+                height: 146,
+                backgroundColor: '#EFF4F5',
+                overflow: 'hidden',
+                alignItems: 'center',
+                justifyContent: 'center',
+                borderRadius: answered ? 18 : 75,
+              }}
+            >
+              <View
+                style={
+                  !answered && {
+                    transform: [
+                      {
+                        translateY:
+                          visual.key === 'barcelona'
+                            ? -92
+                            : visual.key === 'arsenal'
+                              ? -63
+                              : visual.key === 'crest-ucl27-50137'
+                                ? 70
+                                : 0,
+                      },
+                    ],
+                  }
+                }
+              >
+                <ClubBadge
+                  id={visual.key.startsWith('crest-') ? question.answer : visual.key}
+                  size={answered ? 124 : visual.key === 'juventus' ? 211 : 346}
+                />
+              </View>
+            </View>
           ) : (
             <Image
               source={visualImages[visual.key]}
@@ -367,24 +194,15 @@ export function VisualQuestion({
               onError={() => setFailedId(question.id)}
             />
           )}
-          <View style={v.visualLabel}>
-            <Text style={v.visualLabelText}>
-              {visual.kind === 'portrait'
-                ? 'NAME THE PLAYER'
-                : visual.kind === 'badge'
-                  ? 'NAME THE CLUB'
-                  : 'NAME THE GROUND'}
-            </Text>
-          </View>
           {answered && (
-            <View style={[v.answerStamp, { backgroundColor: correct ? '#166F66' : '#4B6170' }]}>
+            <View style={[v.answerStamp, { backgroundColor: correct ? '#166F66' : '#364952' }]}>
               <Icon name={correct ? 'checkmark' : 'book-outline'} color="white" size={18} />
               <Text style={v.stampText}>{correct ? 'NAILED IT' : 'ONE TO REMEMBER'}</Text>
             </View>
           )}
         </View>
         <View style={v.headingRow}>
-          <Text style={[v.small, { flex: 1, fontSize: 10 }]}>
+          <Text style={[v.small, { flex: 1, fontSize: 11 }]}>
             {credit
               ? `Photo: ${credit.creator} · ${credit.license}`
               : visual.kind === 'badge'
@@ -405,19 +223,20 @@ export function VisualQuestion({
   );
 }
 
-export function GoalCelebration({ perfect }: { perfect: boolean }) {
+export function GoalCelebration({ perfect, title }: { perfect: boolean; title: string }) {
   const reduced = useReducedMotion(),
     [motion] = useState(() => new Animated.Value(0));
   useEffect(() => {
     motion.setValue(0);
-    if (reduced) return;
+    if (reduced || !perfect) return;
     const a = Animated.timing(motion, { toValue: 1, duration: 1300, useNativeDriver: true });
     a.start();
     return () => a.stop();
-  }, [reduced, motion]);
+  }, [reduced, motion, perfect]);
   return (
     <View style={v.celebration} accessible={false}>
-      {!reduced &&
+      {perfect &&
+        !reduced &&
         Array.from({ length: 16 }, (_, i) => (
           <Animated.View
             key={i}
@@ -450,10 +269,15 @@ export function GoalCelebration({ perfect }: { perfect: boolean }) {
             }}
           />
         ))}
-      <View style={v.resultBall}>
-        <Icon name={perfect ? 'trophy' : 'football'} size={60} color="#123A40" />
-      </View>
-      <Text style={v.resultWord}>{perfect ? 'TOP BINS.' : 'FINAL WHISTLE.'}</Text>
+      <Image
+        accessible={false}
+        source={perfect ? require('../assets/brand/cup.png') : require('../assets/brand/boots.png')}
+        style={{ height: 106, width: 106 }}
+        resizeMode="contain"
+      />
+      <Text accessibilityRole="header" style={v.resultWord}>
+        {title}
+      </Text>
     </View>
   );
 }
@@ -465,8 +289,9 @@ export function ArtworkCredits({ onOpen }: { onOpen: (url: string) => void }) {
       <Text style={v.heading}>Artwork credits</Text>
       <Text style={v.sectionTitle}>Bundled font archive</Text>
       <Text style={v.small}>
-        The game uses your device’s sans-serif typeface. Archived Cormorant assets are copyright
-        2015 the Cormorant Project Authors, licensed under the SIL Open Font License, Version 1.1.
+        Barlow and Barlow Condensed © 2017 The Barlow Project Authors. Archived Cormorant assets are
+        copyright 2015 the Cormorant Project Authors, licensed under the SIL Open Font License,
+        Version 1.1.
       </Text>
       <Pressable
         accessibilityRole="button"
@@ -480,6 +305,8 @@ export function ArtworkCredits({ onOpen }: { onOpen: (url: string) => void }) {
       </Pressable>
       {showFontLicense && (
         <Text selectable style={v.small}>
+          {barlowLicense.text}
+          {'\n'}
           {cormorantLicense.text}
         </Text>
       )}
@@ -534,8 +361,9 @@ export function ArtworkCredits({ onOpen }: { onOpen: (url: string) => void }) {
         </View>
       ))}
       <Text style={v.small}>
-        Stadium spotlight: original AI-generated illustration. Club crests are authentic club marks.
-        Rights remain with their respective clubs. Shirts illustrate traditional club colours.
+        The Daily Five cover and game illustrations were created for Leoqo with AI. Club crests are
+        authentic club marks. Rights remain with their respective clubs. Shirts illustrate
+        traditional club colours.
       </Text>
       <Pressable
         accessibilityRole="link"
@@ -556,161 +384,26 @@ export function ArtworkCredits({ onOpen }: { onOpen: (url: string) => void }) {
 }
 
 const v = StyleSheet.create({
+  heading: s.h1,
+  sectionTitle: s.modeTitle,
+  small: s.small,
   headingRow: {
     flexDirection: 'row',
     alignItems: 'center',
+    gap: 12,
     justifyContent: 'space-between',
-    gap: 8,
-    flexWrap: 'wrap',
   },
-  eyebrow: { fontSize: 10, letterSpacing: 1.5, fontWeight: '900', color: C.lime, marginBottom: 6 },
-  heading: { fontSize: 26, lineHeight: 30, fontWeight: '900', letterSpacing: -0.7, color: C.white },
-  progressPill: {
-    flexDirection: 'row',
-    gap: 5,
-    padding: 9,
-    borderRadius: 10,
-    backgroundColor: C.navy,
-    borderWidth: 1,
-    borderColor: '#65A5D0',
-  },
-  progressText: { fontSize: 11, fontWeight: '900', color: C.lime },
-  spotlight: {
-    minHeight: 260,
-    borderRadius: 22,
-    borderWidth: 2,
-    borderBottomWidth: 5,
-    borderColor: C.gold,
-    borderBottomColor: '#92712E',
-    overflow: 'hidden',
-    backgroundColor: C.panel,
-    padding: 18,
-  },
-  heroTop: { flexDirection: 'row', gap: 14, alignItems: 'center', minHeight: 172 },
-  heroCopy: { flex: 1, gap: 10 },
-  heroTag: { fontSize: 10, fontWeight: '900', letterSpacing: 1.4, color: C.lime },
-  heroTitle: {
-    fontSize: 30,
-    lineHeight: 33,
-    fontWeight: '900',
-    letterSpacing: -0.7,
-    color: C.white,
-  },
-  heroSub: { fontSize: 13, lineHeight: 19, color: '#E0EFF9', maxWidth: 210 },
-  playButton: {
-    backgroundColor: C.lime,
-    paddingHorizontal: 16,
-    paddingVertical: 14,
-    borderRadius: 12,
-    borderWidth: 1,
-    borderBottomWidth: 4,
-    borderColor: '#FFF1B4',
-    borderBottomColor: '#BA8A21',
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    gap: 7,
-    marginTop: 16,
-  },
-  playText: { fontSize: 15, fontWeight: '900', color: C.navy },
-  photoStack: { width: 104, height: 168, flexShrink: 0 },
-  playerCard: {
-    position: 'absolute',
-    width: 91,
-    height: 151,
-    borderWidth: 4,
-    borderColor: '#F7D981',
-    borderTopLeftRadius: 14,
-    borderTopRightRadius: 14,
-    borderBottomLeftRadius: 28,
-    borderBottomRightRadius: 28,
-    overflow: 'hidden',
-    backgroundColor: C.navy,
-  },
-  cardPhoto: { width: '100%', height: '100%' },
-  mystery: {
-    position: 'absolute',
-    bottom: 0,
-    left: 0,
-    right: 0,
-    backgroundColor: '#FFDB45',
-    alignItems: 'center',
-    height: 27,
-  },
-  mysteryText: { fontWeight: '900', fontSize: 21, color: '#173B40' },
-  pressed: { transform: [{ scale: 0.98 }], opacity: 0.92 },
-  sectionTitle: { fontSize: 18, fontWeight: '900', color: C.white, letterSpacing: -0.3 },
-  small: { fontSize: 12, lineHeight: 18, color: C.muted },
-  challengeRow: { flexDirection: 'row', gap: 12 },
-  challenge: {
-    flex: 1,
-    minWidth: 0,
-    padding: 13,
-    borderRadius: 18,
-    borderWidth: 2,
-    borderBottomWidth: 5,
-    borderColor: '#73ACCC',
-    borderBottomColor: C.navy,
-    overflow: 'hidden',
-  },
-  badgePair: {
-    height: 100,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginBottom: 8,
-  },
-  stadiumThumb: { height: 100, width: '100%', borderRadius: 10, marginBottom: 8 },
-  cardTitle: { fontSize: 18, fontWeight: '900', color: C.white, letterSpacing: -0.4 },
-  cardSub: { fontSize: 12, lineHeight: 18, color: C.muted, marginTop: 5 },
-  cardFooter: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    marginTop: 10,
-  },
-  cardTag: { fontSize: 9, letterSpacing: 0.5, fontWeight: '800', color: C.lime },
-  collection: { gap: 12 },
-  lineup: { flexDirection: 'row', gap: 7 },
-  miniCard: {
-    flex: 1,
-    height: 99,
-    borderRadius: 10,
-    backgroundColor: '#D5DFE1',
-    overflow: 'hidden',
-  },
-  miniPhoto: { width: '100%', height: '100%' },
-  number: {
-    position: 'absolute',
-    left: 4,
-    bottom: 4,
-    backgroundColor: '#FFDB45',
-    borderRadius: 4,
-    paddingHorizontal: 4,
-    paddingVertical: 2,
-  },
-  numberText: { fontSize: 9, fontWeight: '900', color: '#132B38' },
-  visualWrap: { marginBottom: 12 },
+  visualWrap: { marginBottom: 4 },
   visualFrame: {
-    height: 250,
+    height: 210,
     borderRadius: 22,
-    borderWidth: 2,
-    borderColor: '#8AC5D9',
+    borderWidth: 1,
+    borderColor: '#344956',
     overflow: 'hidden',
     alignItems: 'center',
     justifyContent: 'center',
     backgroundColor: C.navy,
   },
-  visualLabel: {
-    position: 'absolute',
-    top: 12,
-    left: 12,
-    backgroundColor: 'rgba(7,30,40,.8)',
-    paddingHorizontal: 9,
-    paddingVertical: 6,
-    borderRadius: 6,
-  },
-  visualLabelText: { fontSize: 10, letterSpacing: 1, fontWeight: '900', color: C.white },
   answerStamp: {
     position: 'absolute',
     bottom: 12,
@@ -726,30 +419,18 @@ const v = StyleSheet.create({
     padding: 22,
     gap: 10,
     alignItems: 'center',
-    backgroundColor: '#144B68',
+    backgroundColor: C.panel,
     width: '100%',
-    height: '100%',
     justifyContent: 'center',
   },
   clueText: { fontSize: 16, lineHeight: 23, color: C.ink, textAlign: 'center' },
-  textToggle: { fontSize: 12, fontWeight: '800', color: C.green },
+  textToggle: { fontSize: 14, fontWeight: '800', color: C.green },
   celebration: {
     width: '100%',
-    height: 165,
+    minHeight: 140,
     alignItems: 'center',
     justifyContent: 'center',
     gap: 9,
   },
-  resultBall: {
-    width: 108,
-    height: 108,
-    backgroundColor: C.lime,
-    borderWidth: 4,
-    borderColor: '#FFF1B1',
-    borderRadius: 32,
-    alignItems: 'center',
-    justifyContent: 'center',
-    transform: [{ rotate: '-8deg' }],
-  },
-  resultWord: { fontSize: 22, fontWeight: '900', letterSpacing: 1, color: C.lime },
+  resultWord: { fontSize: 22, fontWeight: '800', textAlign: 'center', color: C.ink },
 });

@@ -42,8 +42,9 @@ for (const largeText of [false, true])
       expect(b!.height).toBeGreaterThanOrEqual(44);
       expect(b!.x + b!.width).toBeLessThanOrEqual(320);
     }
-    if (largeText) expect(new Set(buttons.map((b) => Math.round(b!.x))).size).toBe(1);
-    else expect(new Set(buttons.map((b) => Math.round(b!.x))).size).toBe(2);
+    // Names now have a full-width row at both sizes on small screens.
+    expect(new Set(buttons.map((b) => Math.round(b!.x))).size).toBe(1);
+    expect(buttons.every((b) => b!.width >= 285)).toBe(true);
     await page.screenshot({
       path: `.expo/shirt-${largeText ? 'large' : 'standard'}-${testInfo.project.name}.png`,
     });

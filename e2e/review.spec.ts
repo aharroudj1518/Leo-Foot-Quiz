@@ -25,7 +25,7 @@ test('a visual mistake shows its clue and a successful retry clears it', async (
     .getByRole('button', { name: `Practise ${question.answer} again`, exact: true })
     .click();
   await expect(page.getByText('QUESTION 1 OF 1', { exact: true })).toBeVisible();
-  await page.getByRole('button', { name: 'Use answer choices', exact: true }).click();
+  await expect(page.getByTestId('option-0')).toBeVisible();
   await page.getByRole('button', { name: question.answer, exact: true }).click();
   await page.getByRole('button', { name: 'See my result', exact: true }).click();
   await page.getByRole('button', { name: 'Leoqo home', exact: true }).click();

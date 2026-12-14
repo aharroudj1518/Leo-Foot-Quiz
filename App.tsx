@@ -1,8 +1,14 @@
 import { LineupDetective } from './src/LineupDetective';
 import { lineups } from './src/core/lineups';
 import { Text, TextInput } from './src/Typography';
-import { StadiumBackdrop } from './src/StadiumBackdrop';
-import React, { useEffect, useRef, useState } from 'react';
+import { GameMenu } from './src/GameMenu';
+import { ClueBoard, RoundRecap, TopicPrompt, RoundMeter } from './src/Match';
+import { useFonts } from 'expo-font';
+import * as Haptics from 'expo-haptics';
+import { BarlowCondensed_800ExtraBold_Italic } from '@expo-google-fonts/barlow-condensed/800ExtraBold_Italic';
+import { Barlow_700Bold } from '@expo-google-fonts/barlow/700Bold';
+import { Barlow_800ExtraBold } from '@expo-google-fonts/barlow/800ExtraBold';
+import React, { useEffect, useEffectEvent, useRef, useState } from 'react';
 import {
   ActivityIndicator,
   Image,
@@ -19,7 +25,6 @@ import {
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
-import { LinearGradient } from 'expo-linear-gradient';
 import { useAudioPlayer } from 'expo-audio';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import data from './src/content/questions.json';
@@ -27,6 +32,8 @@ import appConfig from './app.json';
 import editorial from './src/content/editorial-status.json';
 import {
   advance,
+  parkRound,
+  revealNextClue,
   replayClub,
   seenQuestionIds,
   careerTotals,
@@ -62,12 +69,7 @@ import { useUtcDay, utcDay } from './src/useUtcDay';
 import { dailyResult, spendStreakFreeze } from './src/core/daily';
 import { challengeCode, challengeSession, readChallenge } from './src/core/challenge';
 import { REMINDER_HOUR, remindersSupported, setDailyReminder } from './src/services/reminder';
-import {
-  ArtworkCredits,
-  GoalCelebration,
-  VisualHome,
-  VisualQuestion,
-} from './src/VisualExperience';
+import { ArtworkCredits, GoalCelebration, VisualQuestion } from './src/VisualExperience';
 import { ClubConnections } from './src/ClubConnections';
 import { LetterBoard } from './src/LetterBoard';
 import { CollectionProgress } from './src/CollectionProgress';
@@ -119,8 +121,15 @@ const modes: {
     tint: '#F2E5C5',
   },
   {
+    id: 'mystery',
+    name: 'Who am I?',
+    sub: 'Use fewer clues to earn more stars.',
+    icon: 'help-circle-outline',
+    tint: '#FFEBCD',
+  },
+  {
     id: 'portraits',
-    name: 'Player gallery',
+    name: 'Guess the player',
     sub: 'Recognise the face. Find the name.',
     icon: 'person-outline',
     tint: '#E1EBF2',
@@ -128,7 +137,7 @@ const modes: {
   {
     id: 'badges',
     name: 'Guess the badge',
-    sub: 'Reimagined crests, real clubs.',
+    sub: 'Identify the club from a close-up.',
     icon: 'shield-outline',
     tint: '#E6EBD5',
   },
@@ -175,8 +184,13 @@ export default function App() {
   );
 }
 function Leoqo() {
-  const { width } = useWindowDimensions(),
-    wide = width >= 800;
+  const { width, fontScale } = useWindowDimensions(),
+    wide = width >= 840 && fontScale < 1.4;
+  const [fontsReady, fontError] = useFonts({
+    Match: BarlowCondensed_800ExtraBold_Italic,
+    BarlowBold: Barlow_700Bold,
+    BarlowExtra: Barlow_800ExtraBold,
+  });
   const [profile, setProfile] = useState<Profile>(initialProfile),
     profileRef = useRef(profile),
     saving = useRef(false);
@@ -255,6 +269,7 @@ function Leoqo() {
   );
   useEffect(() => {
     const sub = AppState.addEventListener('change', (state) => {
+      setForeground(state === 'active');
       if (state === 'active') void refreshOwnership();
       if (state !== 'active') {
         setAdult(false);
@@ -286,26 +301,26 @@ function Leoqo() {
     const sub = Linking.addEventListener('url', (e) => open(e.url));
     return () => sub.remove();
   }, []);
+  const [foreground, setForeground] = useState(true);
   const [left, setLeft] = useState(TIMER_SECONDS),
     ticking = profile.timed && screen === 'quiz' && !!session && !answer;
   useEffect(() => {
-    if (!ticking) return;
     setLeft(TIMER_SECONDS);
+  }, [session?.id, session?.index, ticking]);
+  useEffect(() => {
+    if (!ticking || !foreground) return;
     const id = setInterval(() => setLeft((l) => l - 1), 1000);
     return () => clearInterval(id);
-  }, [ticking, session?.id, session?.index]);
+  }, [ticking, foreground, session?.id, session?.index]);
+  const expire = useEffectEvent(() => {
+    if (ticking && foreground) void choose('__timed_out__');
+  });
   useEffect(() => {
-    if (ticking && left <= 0) void choose('__timed_out__');
+    if (left <= 0) expire();
   }, [left]);
   const ding = useAudioPlayer(require('./assets/correct.wav')),
     buzz = useAudioPlayer(require('./assets/wrong.wav'));
-  // ponytail: also replays once when a saved round is reopened on an answered question; harmless, revisit if it annoys.
-  useEffect(() => {
-    if (!answer || !profile.sound) return;
-    const p = answer.correct ? ding : buzz;
-    p.seekTo(0);
-    p.play();
-  }, [answer]);
+
   async function commit(next: Profile): Promise<boolean> {
     if (saving.current || fatal) return false;
     saving.current = true;
@@ -323,11 +338,12 @@ function Leoqo() {
       setBusy(false);
     }
   }
+  const saveFreeze = useEffectEvent((next: Profile) => void commit(next));
   // A freeze is used on the first missed date; saved so later rounds do not undo it.
   useEffect(() => {
     if (!ready || fatal) return;
     const next = spendStreakFreeze(profileRef.current, today);
-    if (next !== profileRef.current) void commit(next);
+    if (next !== profileRef.current) saveFreeze(next);
   }, [ready, fatal, today, profile]);
   function home(t: Tab = 'play') {
     setTab(t);
@@ -398,7 +414,7 @@ function Leoqo() {
     }
   }
   async function beginRound(next: Session) {
-    if (await commit({ ...profileRef.current, session: next })) {
+    if (await commit(parkRound(profileRef.current, next))) {
       setPendingRound(null);
       setViewedResult(null);
       resetQuestion();
@@ -434,10 +450,27 @@ function Leoqo() {
       return;
     }
     setAnswerHelp('');
-    await commit(submit(profileRef.current, bank, value, hint));
+    const before = profileRef.current;
+    if (before.session?.questionIds[before.session.index] !== q.id || busy) return;
+    const after = submit(before, bank, value, hint);
+    if (after === before || !(await commit(after))) return;
+    const right = after.session?.answers.at(-1)?.correct;
+    if (before.sound) {
+      const player = right ? ding : buzz;
+      void player
+        .seekTo(0)
+        .then(() => player.play())
+        .catch(() => {});
+    }
+    if (Platform.OS !== 'web' && before.haptics !== false && !value.startsWith('__'))
+      void Haptics.notificationAsync(
+        right ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Warning,
+      ).catch(() => {});
+    scroll.current?.scrollTo({ y: 0, animated: false });
   }
   async function next() {
     const p = advance(profileRef.current);
+    if (p === profileRef.current || busy) return;
     if (await commit(p)) {
       resetQuestion();
       if (p.session?.completed) {
@@ -559,7 +592,13 @@ function Leoqo() {
     );
   }
   function modeRow(mode: (typeof modes)[number]) {
-    const count = bank.filter((q) => q.category === mode.id && !q.retired).length;
+    const count = bank.filter(
+      (q) =>
+        (mode.id === 'mystery' ? q.clues : q.category === mode.id) &&
+        !q.retired &&
+        (!['world', 'players', 'clubs', 'rules'].includes(mode.id) ||
+          q.difficulty === profile.difficulty),
+    ).length;
     return (
       <Pressable
         key={mode.id}
@@ -570,8 +609,8 @@ function Leoqo() {
         }}
         style={({ pressed }) => [s.modeRow, pressed && { backgroundColor: C.pale }]}
       >
-        <View style={[s.modeIcon, { backgroundColor: '#235E88' }]}>
-          <Icon name={mode.icon} size={25} />
+        <View style={[s.modeIcon, { backgroundColor: C.pale }]}>
+          <Icon name={mode.icon} color={mode.tint} size={23} />
         </View>
         <View style={{ flex: 1, gap: 4 }}>
           <Text style={s.modeTitle}>{mode.name}</Text>
@@ -630,7 +669,62 @@ function Leoqo() {
     shareCode = screen === 'result' && session ? challengeCode(session, bank) : null;
   const stats = careerTotals(profile),
     accuracy = stats.answered ? Math.round((stats.correct / stats.answered) * 100) : 0;
-  if (!ready)
+  const navigation = screen === 'tabs' && !fatal && (
+    <View style={[s.nav, wide && { flex: 1, maxWidth: 590, borderTopWidth: 0 }]}>
+      {(
+        [
+          { id: 'play', label: t('nav_play'), icon: 'football-outline' },
+          { id: 'explore', label: t('nav_explore'), icon: 'compass-outline' },
+          { id: 'learn', label: t('nav_learn'), icon: 'stats-chart-outline' },
+          { id: 'settings', label: t('nav_settings'), icon: 'settings-outline' },
+        ] as const
+      ).map((item) => (
+        <Pressable
+          key={item.id}
+          accessibilityRole="tab"
+          accessibilityState={{ selected: tab === item.id }}
+          accessibilityLabel={item.label}
+          onPress={() => home(item.id)}
+          style={({ pressed }) => [
+            s.navItem,
+            wide && { flexDirection: 'row', gap: 7 },
+            pressed && { backgroundColor: C.panel },
+          ]}
+        >
+          <Icon
+            name={
+              tab === item.id
+                ? (
+                    {
+                      play: 'football',
+                      learn: 'stats-chart',
+                      explore: 'compass',
+                      settings: 'settings',
+                    } as const
+                  )[item.id]
+                : item.icon
+            }
+            color={tab === item.id ? C.lime : C.muted}
+            size={wide ? 20 : 23}
+          />
+          <Text
+            style={[
+              s.navLabel,
+              wide && { fontSize: 16 },
+              tab === item.id && { color: C.lime, fontWeight: '800' },
+            ]}
+          >
+            {item.label}
+          </Text>
+        </Pressable>
+      ))}
+    </View>
+  );
+  const paused = [profile.session, ...(profile.paused ?? [])].filter(
+    (p): p is Session => !!p && !p.completed,
+  );
+  const dailyInProgress = paused.find((p) => p.seed === 'daily-' + today);
+  if (!ready || (!fontsReady && !fontError))
     return (
       <SafeAreaView style={s.root}>
         <ActivityIndicator
@@ -643,42 +737,72 @@ function Leoqo() {
   return (
     <SafeAreaView style={s.root}>
       <StatusBar style="light" />
-      <StadiumBackdrop quiz={screen === 'quiz' || screen === 'lineups'} />
       <View style={s.shell}>
-        <View style={[s.header, screen === 'quiz' && { paddingVertical: 6 }]}>
+        <View
+          style={[
+            s.header,
+            wide && { paddingHorizontal: 36, paddingVertical: 12 },
+            screen === 'quiz' && { paddingVertical: 2 },
+          ]}
+        >
           <Pressable
-            onPress={() => home()}
-            accessibilityRole="button"
             accessibilityLabel={t('home_leoqo_label')}
-            style={s.brand}
+            accessibilityRole="button"
+            onPress={() => home()}
+            style={({ pressed }) => [s.brand, pressed && { opacity: 0.78 }]}
           >
             <Image
-              source={require('./assets/brand/lion-ball.png')}
+              source={require('./assets/brand/lion-mini.png')}
               accessible={false}
               style={{
-                width: screen === 'quiz' ? 32 : 46,
-                height: screen === 'quiz' ? 32 : 46,
-                borderRadius: 10,
+                width: screen === 'quiz' ? 31 : 41,
+                height: screen === 'quiz' ? 31 : 41,
+                borderRadius: 12,
               }}
             />
-            <Text style={[s.wordmark, screen === 'quiz' && { fontSize: 25 }]}>
-              leoqo<Text style={{ color: C.green }}>.</Text>
+            <Text
+              maxFontSizeMultiplier={1.25}
+              style={[s.wordmark, screen === 'quiz' && { fontSize: 26 }]}
+            >
+              LEOQO<Text style={{ fontFamily: 'Match', color: C.lime }}>.</Text>
             </Text>
           </Pressable>
-          {width >= 360 && (
-            <View style={s.guest}>
-              <Icon name="star" color={C.lime} size={17} />
-              <Text style={s.guestText}>{(profile.solved ?? []).length} solved</Text>
-            </View>
+          {wide && navigation}
+          {screen === 'quiz' ? (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={t('quiz_save_leave_label')}
+              onPress={() => home()}
+              style={s.back}
+            >
+              <Text style={[s.small, { fontWeight: '700' }]}>{t('quiz_save_leave')}</Text>
+              <Icon name="close" size={22} />
+            </Pressable>
+          ) : (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="View my progress"
+              onPress={() => home('learn')}
+              style={({ pressed }) => [s.back, pressed && { opacity: 0.75 }]}
+            >
+              <View style={s.guest}>
+                <Icon name="star" color={C.gold} size={16} />
+                <Text maxFontSizeMultiplier={1.3} style={s.guestText}>
+                  {(profile.solved ?? []).length}
+                  {width >= 360 && fontScale <= 1.3 ? ' solved' : ''}
+                </Text>
+              </View>
+            </Pressable>
           )}
         </View>
         <ScrollView
           ref={scroll}
           style={{ flex: 1 }}
+          showsVerticalScrollIndicator={false}
           contentContainerStyle={[
             s.content,
             wide && { paddingHorizontal: 36 },
-            screen === 'quiz' && { paddingTop: 10 },
+            screen === 'quiz' && { paddingTop: 0, paddingBottom: 12 },
           ]}
           keyboardShouldPersistTaps="handled"
           automaticallyAdjustKeyboardInsets
@@ -748,11 +872,14 @@ function Leoqo() {
               <Button
                 secondary
                 title={t('fatal_export')}
-                onPress={() => {
-                  readProfile()
-                    .then((raw) => shareText(raw ?? t('fatal_no_save'), 'leoqo-recovery'))
-                    .catch(() => setNotice(t('fatal_export_read_failed')));
-                }}
+                onPress={() =>
+                  adultStep(() => {
+                    home();
+                    readProfile()
+                      .then((raw) => shareText(raw ?? t('fatal_no_save'), 'leoqo-recovery'))
+                      .catch(() => setNotice(t('fatal_export_read_failed')));
+                  })
+                }
               />
               <Button
                 secondary
@@ -776,69 +903,50 @@ function Leoqo() {
           {!fatal && screen === 'tabs' && tab === 'play' && (
             <>
               {linked && challengeCard}
-              {session && !session.completed && (
+              {!!paused.length && (
                 <Pressable
                   accessibilityRole="button"
-                  onPress={() => {
-                    resetQuestion();
-                    setScreen('quiz');
-                  }}
+                  accessibilityLabel={
+                    'Continue your round, ' +
+                    (paused[0].index + 1) +
+                    ' of ' +
+                    paused[0].questionIds.length
+                  }
+                  testID="resume-round"
+                  onPress={() => void beginRound(paused[0])}
                   style={s.resume}
                 >
-                  <Icon name="play-circle-outline" />
-                  <Text style={[s.modeTitle, { flex: 1 }]}>{t('home_resume')}</Text>
-                  <Text style={s.small}>
-                    {session.answers.length}/{session.questionIds.length}
-                  </Text>
-                  <Icon name="arrow-forward" size={18} />
+                  <Icon name="play-circle" color={C.lime} />
+                  <View style={{ flex: 1 }}>
+                    <Text style={s.modeTitle}>{t('home_resume')}</Text>
+                    <Text style={s.small}>
+                      {paused[0].daily
+                        ? 'Daily Five'
+                        : (modes.find((m) => m.id === paused[0].mode)?.name ?? 'Mixed quiz')}{' '}
+                      · {paused[0].answers.length}/{paused[0].questionIds.length}
+                    </Text>
+                  </View>
+                  <Icon name="chevron-forward" size={18} />
                 </Pressable>
               )}
-              <VisualHome
-                competitions={
-                  <>
-                    <Button
-                      title={`Lineup detective · ${lineups.length} clubs · 2026/27`}
-                      icon="football-outline"
-                      onPress={() => setScreen('lineups')}
-                    />
-                    <CompetitionHome
-                      onOpen={(id) => {
-                        setCompetition(id);
-                        setScreen('squads');
-                      }}
-                    />
-                  </>
-                }
+              <GameMenu
                 today={today}
-                dailyDone={!!dailyDone}
                 onDaily={() => {
                   if (dailyDone) {
                     setViewedResult(dailyDone);
                     setScreen('result');
-                  } else void start('mixed', { daily: true });
+                  } else if (dailyInProgress) void beginRound(dailyInProgress);
+                  else void start('mixed', { daily: true });
                 }}
                 onAlbum={() => setScreen('album')}
+                onLineups={() => setScreen('lineups')}
                 profile={profile}
-                onStart={(mode) => {
-                  void start(mode);
-                }}
-                onCredits={() => setScreen('credits')}
+                onStart={(mode) => void start(mode)}
               />
-              <CollectionProgress
-                compact
-                bank={bank}
-                profile={profile}
-                onStart={(mode) => {
-                  if (mode === 'portraits') setScreen('album');
-                  else void start(mode);
-                }}
-              />
-              <Button
-                title={t('home_kickoff_label')}
-                secondary
-                icon="shuffle-outline"
-                onPress={() => {
-                  void start();
+              <CompetitionHome
+                onOpen={(id) => {
+                  setCompetition(id);
+                  setScreen('squads');
                 }}
               />
               <View style={[s.columns, !wide && { flexDirection: 'column' }]}>
@@ -876,30 +984,47 @@ function Leoqo() {
                   {!linked && challengeCard}
                 </View>
               </View>
-              <View style={s.footerNote}>
-                <Icon name="heart-outline" size={17} />
-                <Text style={s.small}>{t('home_footer_note')}</Text>
+              <View style={{ marginTop: 26 }}>
+                <CollectionProgress
+                  compact
+                  bank={bank}
+                  profile={profile}
+                  onStart={(mode) => {
+                    if (mode === 'portraits') setScreen('album');
+                    else void start(mode);
+                  }}
+                />
               </View>
+              <Pressable
+                accessibilityLabel="Artwork credits"
+                accessibilityRole="button"
+                onPress={() => setScreen('credits')}
+                style={[s.textLink, { alignSelf: 'center' }]}
+              >
+                <Icon name="information-circle-outline" size={18} color={C.muted} />
+                <Text style={s.small}>Artwork credits</Text>
+              </Pressable>
             </>
           )}
           {!fatal && screen === 'tabs' && tab === 'explore' && (
             <View style={s.section}>
-              <Kicker>{t('explore_kicker')}</Kicker>
               <Text style={s.h1}>{t('explore_h1')}</Text>
               <Text style={body}>{t('explore_body')}</Text>
               {difficultyPicker()}
-              <View style={s.modeList}>{modes.map(modeRow)}</View>
+              <View style={s.modeList}>{modes.slice(0, 4).map(modeRow)}</View>
+              <Text style={s.h2}>All levels</Text>
+              <View style={s.modeList}>{modes.slice(5).map(modeRow)}</View>
               <Button
                 title={`Lineup detective · ${lineups.length} clubs · 2026/27`}
                 icon="football-outline"
                 onPress={() => setScreen('lineups')}
               />
+              {modeRow(modes[4])}
               <Text style={s.tiny}>{t('explore_footnote')}</Text>
             </View>
           )}
           {!fatal && screen === 'tabs' && tab === 'learn' && (
             <View style={s.section}>
-              <Kicker>{t('learn_kicker')}</Kicker>
               <Text style={s.h1}>{t('learn_h1')}</Text>
               <View style={s.statRow}>
                 {[
@@ -913,6 +1038,28 @@ function Leoqo() {
                   </View>
                 ))}
               </View>
+              {paused.length > 0 && (
+                <View style={{ gap: 10 }}>
+                  <Text style={s.h2}>Saved rounds</Text>
+                  {paused.map((round) => (
+                    <Button
+                      key={round.id}
+                      secondary
+                      title={
+                        'Resume ' +
+                        (round.daily
+                          ? 'Daily Five'
+                          : (modes.find((m) => m.id === round.mode)?.name ?? 'Mixed quiz')) +
+                        ' · ' +
+                        round.answers.length +
+                        '/' +
+                        round.questionIds.length
+                      }
+                      onPress={() => void beginRound(round)}
+                    />
+                  ))}
+                </View>
+              )}
               {mastery(profile, bank).length > 0 && (
                 <>
                   <Text style={s.h2}>{t('learn_mastery_h2')}</Text>
@@ -937,7 +1084,9 @@ function Leoqo() {
               <Text style={s.h2}>{t('learn_worth_h2')}</Text>
               <Text style={body}>
                 {profile.mistakes.length
-                  ? t('learn_mistakes_body', { n: profile.mistakes.length })
+                  ? profile.mistakes.length === 1
+                    ? 'One question to revisit.'
+                    : t('learn_mistakes_body', { n: profile.mistakes.length })
                   : t('learn_mistakes_empty')}
               </Text>
               {profile.mistakes.length > 0 && (
@@ -1005,7 +1154,6 @@ function Leoqo() {
           )}
           {!fatal && screen === 'tabs' && tab === 'settings' && (
             <View style={s.section}>
-              <Kicker>{t('settings_kicker')}</Kicker>
               <Text style={s.h1}>{t('settings_h1')}</Text>
               <View style={s.settingRow}>
                 <View style={{ flex: 1 }}>
@@ -1064,6 +1212,20 @@ function Leoqo() {
                     onValueChange={(on) => {
                       void toggleReminder(on);
                     }}
+                    trackColor={{ true: C.green, false: C.line }}
+                  />
+                </View>
+              )}
+              {Platform.OS !== 'web' && (
+                <View style={s.settingRow}>
+                  <View style={{ flex: 1 }}>
+                    <Text style={s.modeTitle}>Haptic feedback</Text>
+                    <Text style={s.small}>Feel a tap when you answer.</Text>
+                  </View>
+                  <Switch
+                    accessibilityLabel="Haptic feedback"
+                    value={profile.haptics !== false}
+                    onValueChange={(haptics) => void commit({ ...profileRef.current, haptics })}
                     trackColor={{ true: C.green, false: C.line }}
                   />
                 </View>
@@ -1200,60 +1362,12 @@ function Leoqo() {
           )}
 
           {!fatal && screen === 'quiz' && session && q && (
-            <View
-              style={[s.quizWrap, wide && { maxWidth: 750, alignSelf: 'center', width: '100%' }]}
-            >
-              <View style={s.sectionHead}>
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={t('quiz_save_leave_label')}
-                  onPress={() => home()}
-                  style={s.back}
-                >
-                  <Icon name="arrow-back" size={20} />
-                  <Text style={s.linkText}>{t('quiz_save_leave')}</Text>
-                </Pressable>
-                <Text style={s.small}>
-                  {ticking
-                    ? t('quiz_seconds_left', { s: Math.max(left, 0) })
-                    : session.daily
-                      ? t('quiz_daily')
-                      : session.family
-                        ? t('quiz_family_turn', { n: (session.index % 2) + 1 })
-                        : session.challenge
-                          ? t('challenge_tag')
-                          : t('quiz_take_time')}
-                </Text>
-              </View>
-              <View
-                accessibilityRole="progressbar"
-                accessibilityLabel="Round progress"
-                accessibilityValue={{
-                  min: 0,
-                  max: session.questionIds.length,
-                  now: session.answers.length,
-                }}
-                style={s.quizProgress}
-              >
-                <View
-                  style={[
-                    s.quizProgressFill,
-                    { width: `${(session.answers.length / session.questionIds.length) * 100}%` },
-                  ]}
-                />
-              </View>
-              <View style={[s.sectionHead, { marginTop: 18 }]}>
-                <Kicker>
-                  {t('quiz_progress', { n: session.index + 1, total: session.questionIds.length })}
-                </Kicker>
-                <Text style={s.small}>
-                  {t('quiz_correct_count', { n: session.answers.filter((a) => a.correct).length })}
-                </Text>
-              </View>
+            <View style={s.quizWrap} testID={'round-question-' + (session.index + 1)}>
+              <RoundMeter session={session} ticking={ticking} left={left} />
               {q.clubTopic && q.clubTopic !== 'players' && q.squadCode && (
                 <ClubStoryHeader code={q.squadCode} />
               )}
-              {!q.squadClue && !q.visual && !q.clubTopic && <Text style={s.era}>{q.era}</Text>}
+
               {q.squadClue && (
                 <SquadClue {...q.squadClue} identity={q.id} largeText={profile.largeText} />
               )}
@@ -1261,19 +1375,30 @@ function Leoqo() {
               {q.visual && (
                 <VisualQuestion question={q} answered={!!answer} correct={!!answer?.correct} />
               )}
-              <Text
-                accessibilityRole="header"
-                style={[
-                  s.question,
-                  { fontSize: profile.largeText ? 30 : wide ? 30 : 25 },
-                  (q.visual || q.clubConnections || q.squadClue) &&
-                    !profile.largeText && { fontSize: 20, lineHeight: 27, marginBottom: 14 },
-                ]}
-              >
-                {q.prompt}
-              </Text>
-              {q.category === 'portraits' && letters && !typed && !answer ? (
-                <View style={{ gap: 12 }}>
+              <TopicPrompt q={q} large={profile.largeText} wide={wide} answered={!!answer} />
+              {q.clues && !answer && (
+                <ClueBoard
+                  question={q}
+                  count={session.revealed ?? 1}
+                  busy={busy}
+                  onReveal={() => void commit(revealNextClue(profileRef.current, q))}
+                />
+              )}
+              {q.category === 'portraits' &&
+              session.mode === 'portraits' &&
+              letters &&
+              !typed &&
+              !answer ? (
+                <View style={{ gap: 8 }}>
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Use answer choices"
+                    onPress={() => setLetters(false)}
+                    style={[s.textLink, { alignSelf: 'center', minHeight: 44 }]}
+                  >
+                    <Icon name="list" color={C.lime} size={18} />
+                    <Text style={s.linkText}>Use answer choices</Text>
+                  </Pressable>
                   <LetterBoard
                     key={q.id}
                     answer={q.answer}
@@ -1283,14 +1408,6 @@ function Leoqo() {
                       void choose(value);
                     }}
                   />
-                  <Pressable
-                    accessibilityRole="button"
-                    accessibilityLabel="Use answer choices"
-                    onPress={() => setLetters(false)}
-                    style={s.textLink}
-                  >
-                    <Text style={s.linkText}>Use answer choices</Text>
-                  </Pressable>
                 </View>
               ) : typed && !answer ? (
                 <View style={{ gap: 14 }}>
@@ -1327,9 +1444,11 @@ function Leoqo() {
               ) : (
                 <View
                   style={{
-                    gap: 12,
-                    flexDirection: !profile.largeText ? 'row' : 'column',
-                    flexWrap: 'wrap',
+                    gap: 9,
+                    flexDirection: wide && !profile.largeText ? 'row' : 'column',
+                    flexWrap: wide && !profile.largeText ? 'wrap' : 'nowrap',
+                    alignItems: 'stretch',
+                    width: '100%',
                   }}
                 >
                   {shuffled(q.options, session.seed + q.id).map((option, i) => {
@@ -1337,6 +1456,7 @@ function Leoqo() {
                       chosen =
                         !!answer &&
                         correctAnswer({ ...q, answer: option, aliases: [] }, answer.value);
+                    if (answer && !isRight && !chosen) return null;
                     return (
                       <Pressable
                         key={option}
@@ -1344,27 +1464,30 @@ function Leoqo() {
                         accessibilityRole="button"
                         accessibilityLabel={`${option}${isRight ? t('quiz_option_correct_suffix') : ''}`}
                         accessibilityState={{ disabled: !!answer || busy, selected: chosen }}
+                        testID={'option-' + i}
                         onPress={() => {
                           void choose(option);
                         }}
                         style={({ pressed }) => [
                           s.option,
-                          !profile.largeText && {
-                            flexBasis: '45%',
-                            flexGrow: 1,
-                            flexShrink: 1,
-                            minHeight: 104,
-                            padding: 12,
-                            gap: 6,
-                          },
+                          wide &&
+                            !profile.largeText && { flexBasis: '45%', flexGrow: 1, flexShrink: 1 },
                           pressed && { backgroundColor: C.pale },
                           isRight && s.correct,
                           chosen && !answer?.correct && s.incorrect,
                         ]}
                       >
-                        <View style={[s.optionLetter, isRight && { backgroundColor: '#115B36' }]}>
+                        <View
+                          style={[
+                            s.optionLetter,
+                            isRight && { backgroundColor: '#166047' },
+                            chosen && !answer?.correct && { backgroundColor: '#863A43' },
+                          ]}
+                        >
                           {isRight ? (
                             <Icon name="checkmark" color="white" size={18} />
+                          ) : chosen && !answer?.correct ? (
+                            <Icon name="close" size={19} />
                           ) : (
                             <Text style={s.optionLetterText}>{String.fromCharCode(65 + i)}</Text>
                           )}
@@ -1378,35 +1501,35 @@ function Leoqo() {
                         >
                           {option}
                         </Text>
-                        {chosen && !answer?.correct && (
-                          <Icon name="close-circle-outline" color={C.white} />
-                        )}
                       </Pressable>
                     );
                   })}
                 </View>
               )}
               {!answer && (
-                <View style={{ gap: 14, marginTop: 18 }}>
+                <View style={{ gap: 6, marginTop: 9 }}>
                   <View style={s.quizActions}>
-                    <Pressable
-                      accessibilityRole="button"
-                      onPress={() => setHint(true)}
-                      style={s.textLink}
-                    >
-                      <Icon name="bulb-outline" size={19} />
-                      <Text style={s.linkText}>{t('quiz_hint')}</Text>
-                    </Pressable>
+                    {!q.clues && (
+                      <Pressable
+                        accessibilityRole="button"
+                        onPress={() => setHint(!hint)}
+                        style={s.textLink}
+                      >
+                        <Icon name="bulb-outline" color={C.gold} size={19} />
+                        <Text style={s.linkText}>{hint ? 'Hide hint' : t('quiz_hint')}</Text>
+                      </Pressable>
+                    )}
                     <Pressable
                       accessibilityRole="button"
                       accessibilityLabel={t('quiz_skip_label')}
+                      testID="skip-question"
                       onPress={() => {
                         void choose('__skipped__');
                       }}
                       style={s.textLink}
                     >
-                      <Text style={s.linkText}>{t('quiz_skip')}</Text>
-                      <Icon name="play-skip-forward-outline" size={18} />
+                      <Text style={[s.linkText, { color: C.muted }]}>{t('quiz_skip')}</Text>
+                      <Icon name="play-skip-forward-outline" color={C.muted} size={18} />
                     </Pressable>
                   </View>
                   {hint && (
@@ -1418,6 +1541,7 @@ function Leoqo() {
                     <Pressable
                       accessibilityRole="button"
                       onPress={() => {
+                        if (typed) setLetters(false);
                         setTyped(!typed);
                         setAnswerHelp('');
                       }}
@@ -1432,7 +1556,7 @@ function Leoqo() {
                 </View>
               )}
               {!!answer && (
-                <View accessibilityLiveRegion="polite" style={s.feedback}>
+                <View testID="answer-feedback" accessibilityLiveRegion="polite" style={s.feedback}>
                   <View style={s.textLink}>
                     <Icon
                       name={answer.correct ? 'checkmark-circle-outline' : 'book-outline'}
@@ -1446,7 +1570,18 @@ function Leoqo() {
                           : t('quiz_feedback_incorrect')}
                     </Text>
                   </View>
-                  <Text style={[s.modeTitle, { fontSize: 22 }]}>{q.answer}</Text>
+                  {answer.cluesUsed && answer.correct ? (
+                    <Text style={s.kicker}>{4 - answer.cluesUsed} / 3 STARS</Text>
+                  ) : null}
+                  {q.clues && (
+                    <View style={{ gap: 6 }}>
+                      {q.clues.map((c) => (
+                        <Text key={c} style={s.small}>
+                          {c}
+                        </Text>
+                      ))}
+                    </View>
+                  )}
                   <Text style={body}>{q.explanation}</Text>
                   <Pressable
                     accessibilityRole="button"
@@ -1463,18 +1598,6 @@ function Leoqo() {
                     <Text style={s.linkText}>{t('quiz_read_source')}</Text>
                     <Icon name="open-outline" size={17} />
                   </Pressable>
-                  <Button
-                    title={
-                      session.index === session.questionIds.length - 1
-                        ? t('quiz_see_result')
-                        : t('quiz_next')
-                    }
-                    disabled={busy}
-                    icon="arrow-forward"
-                    onPress={() => {
-                      void next();
-                    }}
-                  />
                 </View>
               )}
               <Pressable
@@ -1508,22 +1631,43 @@ function Leoqo() {
           )}
 
           {!fatal && screen === 'result' && session && (
-            <View style={s.result}>
-              <GoalCelebration perfect={session.answers.every((a) => a.correct)} />
-              <Kicker>{t('result_kicker')}</Kicker>
-              <Text style={s.resultScore}>
-                {session.answers.filter((a) => a.correct).length}
+            <View testID="round-result" style={s.result}>
+              <GoalCelebration
+                perfect={mine === session.questionIds.length}
+                title={
+                  session.daily
+                    ? 'Daily Five'
+                    : session.family
+                      ? 'Pass & play'
+                      : session.challenge
+                        ? 'Friend challenge'
+                        : (modes.find((m) => m.id === session.mode)?.name ?? 'Mixed quiz')
+                }
+              />
+              <Kicker>
+                {t(
+                  mine === session.questionIds.length
+                    ? 'result_perfect'
+                    : mine
+                      ? 'result_kicker'
+                      : 'result_encourage',
+                )}
+              </Kicker>
+              <Text
+                accessibilityLabel={mine + ' of ' + session.questionIds.length + ' correct'}
+                style={s.resultScore}
+              >
+                {mine}
                 <Text style={{ fontSize: 36, color: C.muted }}>
                   {' '}
                   / {session.questionIds.length}
                 </Text>
               </Text>
-              <Text style={[s.h1, { textAlign: 'center' }]}>
-                {session.answers.every((a) => a.correct)
-                  ? t('result_perfect')
-                  : t('result_encourage')}
-              </Text>
-              <Text style={[body, { textAlign: 'center' }]}>{t('result_body')}</Text>
+              <RoundRecap
+                session={session}
+                bank={bank}
+                onRetry={(revision) => void start('mixed', { revision })}
+              />
               {session.family && (
                 <View style={s.statRow}>
                   {[0, 1].map((player) => (
@@ -1622,7 +1766,7 @@ function Leoqo() {
                           score: session.answers.filter((a) => a.correct).length,
                           total: session.questionIds.length,
                           daily: session.daily
-                            ? t('share_score_daily_suffix', { date: today })
+                            ? t('share_score_daily_suffix', { date: session.seed.slice(6) })
                             : '',
                         }),
                         'leoqo-score',
@@ -1657,7 +1801,10 @@ function Leoqo() {
               onSave={(lineupProgress) => commit({ ...profileRef.current, lineupProgress })}
               onBack={() => home()}
               onShare={(text) => {
-                void shareText(text, 'leoqo-lineup');
+                adultStep(() => {
+                  setScreen('lineups');
+                  void shareText(text, 'leoqo-lineup');
+                });
               }}
             />
           )}
@@ -1849,34 +1996,28 @@ function Leoqo() {
             </Text>
           )}
         </ScrollView>
-        {screen === 'tabs' && !fatal && (
-          <View style={s.nav}>
-            {(
-              [
-                { id: 'play', label: t('nav_play'), icon: 'football-outline' },
-                { id: 'explore', label: t('nav_explore'), icon: 'compass-outline' },
-                { id: 'learn', label: t('nav_learn'), icon: 'book-outline' },
-                { id: 'settings', label: t('nav_settings'), icon: 'options-outline' },
-              ] as const
-            ).map((item) => (
-              <Pressable
-                key={item.id}
-                accessibilityRole="tab"
-                accessibilityState={{ selected: tab === item.id }}
-                accessibilityLabel={item.label}
-                onPress={() => home(item.id)}
-                style={[s.navItem, tab === item.id && s.navActive]}
-              >
-                <Icon name={item.icon} color={tab === item.id ? C.green : C.muted} size={23} />
-                <Text
-                  style={[s.navLabel, tab === item.id && { color: C.green, fontWeight: '800' }]}
-                >
-                  {item.label}
-                </Text>
-              </Pressable>
-            ))}
+        {screen === 'quiz' && session && answer && !fatal && (
+          <View
+            style={{
+              alignSelf: 'center',
+              width: '100%',
+              maxWidth: 652,
+              paddingHorizontal: 16,
+              paddingVertical: 10,
+              backgroundColor: C.bg,
+            }}
+          >
+            <Button
+              title={t(
+                session.index === session.questionIds.length - 1 ? 'quiz_see_result' : 'quiz_next',
+              )}
+              disabled={busy}
+              icon="arrow-forward"
+              onPress={() => void next()}
+            />
           </View>
         )}
+        {!wide && navigation}
       </View>
     </SafeAreaView>
   );

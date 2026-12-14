@@ -1,5 +1,7 @@
 import { createServer } from 'node:http';
-import { readFile } from 'node:fs/promises';
+import { createReadStream } from 'node:fs';
+import { readFile, stat } from 'node:fs/promises';
+import { pipeline } from 'node:stream/promises';
 import { resolve, sep, extname } from 'node:path';
 
 const root = resolve('dist');
@@ -33,14 +35,20 @@ const server = createServer(async (request, response) => {
       response.writeHead(403).end();
       return;
     }
-    const body = await readFile(file);
+    const info = await stat(file);
+    if (!info.isFile()) {
+      response.writeHead(404).end();
+      return;
+    }
     response.writeHead(200, {
       'Content-Type': types[extname(file)] ?? 'application/octet-stream',
+      'Content-Length': info.size,
       'Cache-Control': 'no-store',
     });
-    response.end(body);
+    await pipeline(createReadStream(file), response);
   } catch {
-    response.writeHead(404).end();
+    if (!response.headersSent) response.writeHead(404).end();
+    else response.destroy();
   }
 });
 server.listen(Number(process.env.PORT ?? 8081), '127.0.0.1');

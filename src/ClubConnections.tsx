@@ -23,21 +23,21 @@ export function ClubConnections({ clubs, identity }: { clubs: string[]; identity
   );
 }
 const styles = StyleSheet.create({
-  board: { backgroundColor: '#103C65', padding: 16, borderRadius: 18, gap: 6, marginBottom: 14 },
-  label: { fontSize: 10, fontWeight: '800', letterSpacing: 1.3, color: '#F4CF55', marginBottom: 4 },
+  board: { backgroundColor: '#172630', padding: 16, borderRadius: 18, gap: 6, marginBottom: 14 },
+  label: { fontSize: 10, fontWeight: '800', letterSpacing: 1.3, color: '#CAFA54', marginBottom: 4 },
   stop: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 12,
     paddingVertical: 7,
     borderBottomWidth: 1,
-    borderBottomColor: '#48799E',
+    borderBottomColor: '#344956',
   },
   number: {
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: '#F4CF55',
+    backgroundColor: '#CAFA54',
     alignItems: 'center',
     justifyContent: 'center',
   },

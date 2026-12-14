@@ -55,7 +55,8 @@ test('player images load, text alternatives work, and the complete visual round 
       .getByRole('button', { name: i === 9 ? 'See my result' : 'Next question', exact: true })
       .click();
   }
-  await expect(page.getByText('TOP BINS.', { exact: true })).toBeVisible();
+  await expect(page.getByText('PERFECT SCORE!', { exact: true })).toBeVisible();
+  await expect(page.getByLabel('10 of 10 correct', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Leoqo home', exact: true }).click();
   await expect(
     page.getByRole('button', { name: `Player album, 10 of ${portraitCount} solved`, exact: true }),
@@ -74,7 +75,7 @@ test('player images load, text alternatives work, and the complete visual round 
 });
 
 test('badge and stadium rounds open and survive a reload', async ({ page }, testInfo) => {
-  for (const label of ['Guess the badge, 6 club puzzles', 'Stadium tour, 9 visual questions']) {
+  for (const label of ['Guess the badge, 24 club puzzles', 'Stadium tour, 9 visual questions']) {
     await page.goto('/');
     await page.getByRole('button', { name: label, exact: true }).click();
     await expect(page.getByTestId('visual-question')).toBeVisible();
@@ -95,8 +96,23 @@ test('visual home and answer grid fit a small phone with reduced motion', async 
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.setViewportSize({ width: 320, height: 780 });
   await page.goto('/');
+  const preview = page.getByTestId('player-preview');
+  await expect(preview).toBeInViewport({ ratio: 1 });
+  await expect(preview.locator('img')).toHaveCount(2);
+  await expect
+    .poll(() =>
+      preview
+        .locator('img')
+        .evaluateAll((images) =>
+          images.every((img) => (img as HTMLImageElement).naturalWidth > 100),
+        ),
+    )
+    .toBe(true);
+  await expect(page.getByText(portraitCount + ' photos', { exact: true })).toBeInViewport({
+    ratio: 1,
+  });
   await expect(
-    page.getByRole('button', { name: 'Guess the badge, 6 club puzzles', exact: true }),
+    page.getByRole('button', { name: 'Guess the badge, 24 club puzzles', exact: true }),
   ).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page
@@ -106,4 +122,27 @@ test('visual home and answer grid fit a small phone with reduced motion', async 
     })
     .click();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('portrait cards and Daily Five art stay inside the intended framing at each breakpoint', async ({
+  page,
+}) => {
+  await page.goto('/');
+  for (const width of [320, 390, 768, 1024, 1280]) {
+    await page.setViewportSize({ width, height: 950 });
+    const photos = page.getByTestId('player-preview').locator('img');
+    await expect(photos).toHaveCount(2);
+    for (const image of await photos.all()) {
+      const box = await image.boundingBox();
+      expect(box!.width).toBeGreaterThan(30);
+      expect(box!.width).toBeLessThan(box!.height);
+    }
+    const banner = page.getByTestId('daily-play');
+    const frame = await banner.boundingBox();
+    const image = await banner.locator('img').first().boundingBox();
+    expect(image!.width).toBeGreaterThanOrEqual(frame!.width - 1);
+    expect(image!.width).toBeLessThan(frame!.width * 1.23);
+    expect(Math.abs(image!.height - frame!.height)).toBeLessThan(2);
+    expect(Math.abs(image!.x + image!.width - frame!.x - frame!.width)).toBeLessThan(2);
+  }
 });

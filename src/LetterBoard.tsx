@@ -123,7 +123,7 @@ export function LetterBoard({
   );
 }
 const styles = StyleSheet.create({
-  board: { gap: 14 },
+  board: { gap: 10 },
   instruction: { color: C.muted, fontSize: 13, textAlign: 'center' },
   words: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 9 },
   word: {
@@ -135,23 +135,23 @@ const styles = StyleSheet.create({
     flexShrink: 1,
   },
   slot: {
-    width: 30,
-    minHeight: 42,
+    width: 29,
+    minHeight: 44,
     borderWidth: 2,
     borderBottomWidth: 4,
-    borderColor: '#8ECEDF',
-    borderBottomColor: '#052E4D',
-    backgroundColor: '#286484',
+    borderColor: '#536975',
+    borderBottomColor: '#344956',
+    backgroundColor: '#213641',
     alignItems: 'center',
     justifyContent: 'center',
     borderRadius: 9,
   },
-  filled: { backgroundColor: '#FFF7DF' },
+  filled: { backgroundColor: '#E7FAEC' },
   letter: { fontSize: 22, fontWeight: '900', color: C.navy },
   progress: { fontSize: 11, color: C.muted, textAlign: 'center' },
   pool: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 7 },
   tile: {
-    minWidth: 43,
+    minWidth: 44,
     minHeight: 48,
     alignItems: 'center',
     justifyContent: 'center',
@@ -160,9 +160,9 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderBottomWidth: 4,
     borderColor: '#FFFFFF',
-    borderBottomColor: '#8AAEBE',
+    borderBottomColor: '#AABDC7',
   },
-  used: { backgroundColor: '#194E68', borderColor: '#316882', borderBottomWidth: 1 },
+  used: { backgroundColor: '#172630', borderColor: '#344956', borderBottomWidth: 1 },
   actions: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-around', gap: 8 },
   action: {
     minHeight: 44,
@@ -171,7 +171,7 @@ const styles = StyleSheet.create({
     gap: 6,
     paddingHorizontal: 10,
     borderRadius: 10,
-    backgroundColor: '#174C70',
+    backgroundColor: '#213641',
   },
   actionText: { fontSize: 12, fontWeight: '800', color: C.white },
 });

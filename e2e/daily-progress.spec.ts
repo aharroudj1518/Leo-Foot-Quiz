@@ -30,7 +30,8 @@ test('retained daily result and three-day streak survive reload beside an unfini
       .screenshot({ path: '.expo/daily-challenge-phone.png' });
   await page.reload();
   await page.getByRole('button', { name: 'See today’s result', exact: true }).click();
-  await expect(page.getByText('TOP BINS.', { exact: true })).toBeVisible();
+  await expect(page.getByText('PERFECT SCORE!', { exact: true })).toBeVisible();
+  await expect(page.getByLabel('5 of 5 correct', { exact: true })).toBeVisible();
   expect(
     await page.evaluate(() => JSON.parse(localStorage.getItem('leoqo.profile.v1')!).session.id),
   ).toBe('unfinished-practice');

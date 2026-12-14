@@ -11,7 +11,7 @@ function PitchMarkings({ mini = false }: { mini?: boolean }) {
   return (
     <View pointerEvents="none" accessible={false} style={StyleSheet.absoluteFill}>
       {Array.from({ length: 10 }, (_, i) => (
-        <View key={i} style={{ flex: 1, backgroundColor: i % 2 ? '#0B9248' : '#2FAB51' }} />
+        <View key={i} style={{ flex: 1, backgroundColor: i % 2 ? '#18794D' : '#167455' }} />
       ))}
       <View
         style={{
@@ -362,14 +362,14 @@ const l = StyleSheet.create({
     padding: 8,
     borderWidth: 1,
     borderBottomWidth: 4,
-    borderColor: '#8AC6D1',
-    borderBottomColor: '#043D56',
+    borderColor: '#435A65',
+    borderBottomColor: '#101D24',
     borderRadius: 14,
-    backgroundColor: '#11656D',
+    backgroundColor: '#25544C',
     gap: 9,
   },
   miniPitch: {
-    backgroundColor: '#0C9047',
+    backgroundColor: '#0D6546',
     borderRadius: 7,
     padding: 10,
     gap: 12,
@@ -378,7 +378,7 @@ const l = StyleSheet.create({
   miniRow: { flexDirection: 'row', justifyContent: 'space-around' },
   dot: { width: 7, height: 7, borderRadius: 4, backgroundColor: C.lime },
   pitch: {
-    backgroundColor: '#088B48',
+    backgroundColor: '#126949',
     borderRadius: 16,
     paddingHorizontal: 12,
     paddingVertical: 26,
@@ -395,7 +395,7 @@ const l = StyleSheet.create({
     left: 0,
     right: 0,
     height: 1,
-    backgroundColor: '#7BCDC4',
+    backgroundColor: '#479376',
   },
   circle: {
     position: 'absolute',
@@ -404,7 +404,7 @@ const l = StyleSheet.create({
     width: '30%',
     aspectRatio: 1,
     borderWidth: 1,
-    borderColor: '#7BCDC4',
+    borderColor: '#479376',
     borderRadius: 100,
   },
   row: { flexDirection: 'row', justifyContent: 'space-around', gap: 4 },

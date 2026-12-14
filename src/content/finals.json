@@ -1,0 +1,294 @@
+{
+  "world-1930": {
+    "prompt": "The hosts fell 2–1 behind in the first men’s World Cup final. Which country came back to lift the trophy?",
+    "explanation": "Uruguay scored three times after half-time to beat Argentina 4–2 in Montevideo."
+  },
+  "world-1934": {
+    "prompt": "Which hosts needed extra time to beat Czechoslovakia in the 1934 World Cup final?",
+    "explanation": "Italy were behind until the 81st minute. Angelo Schiavio made it 2–1 in extra time."
+  },
+  "world-1938": {
+    "prompt": "Who defended their World Cup title by beating Hungary in Paris in 1938?",
+    "explanation": "Gino Colaussi and Silvio Piola scored two each in Italy’s 4–2 win."
+  },
+  "world-1950": {
+    "prompt": "Brazil needed just a draw at the Maracanã in 1950. Who stunned the home crowd instead?",
+    "explanation": "Uruguay won 2–1. The last match of a four-team group decided the title."
+  },
+  "world-1954": {
+    "prompt": "Two down after eight minutes in the 1954 World Cup final. Who fought back to beat Hungary?",
+    "explanation": "Helmut Rahn scored twice, including the winner, as West Germany won 3–2 in Bern."
+  },
+  "world-1958": {
+    "prompt": "A 17-year-old scored twice in the 1958 World Cup final. Who took home the trophy?",
+    "explanation": "The teenager was Pelé. Brazil beat hosts Sweden 5–2 for their first world title."
+  },
+  "world-1962": {
+    "prompt": "Which team kept the World Cup in 1962 after going a goal down to Czechoslovakia?",
+    "explanation": "Brazil were level within two minutes. Zito and Vavá then sealed a 3–1 win."
+  },
+  "world-1966": {
+    "prompt": "Who scored twice in extra time to win the World Cup at Wembley in 1966?",
+    "explanation": "Geoff Hurst scored both for England, completing a hat-trick in the 4–2 win."
+  },
+  "world-1970": {
+    "prompt": "Captain Carlos Alberto finished a sweeping team move in the 1970 final. Who were the champions?",
+    "explanation": "Brazil beat Italy 4–1. Pelé set up the captain for the last goal."
+  },
+  "world-1974": {
+    "prompt": "The Netherlands scored a penalty in the second minute of the 1974 final. Which hosts still won?",
+    "explanation": "Paul Breitner and Gerd Müller turned the game around before half-time for West Germany."
+  },
+  "world-1978": {
+    "prompt": "In 1978, a late Dutch header forced extra time. Which team went on to win its first World Cup?",
+    "explanation": "Mario Kempes scored twice as Argentina beat the Netherlands 3–1 in Buenos Aires."
+  },
+  "world-1982": {
+    "prompt": "Which country did Marco Tardelli play for when he scored and sprinted away screaming in the 1982 final?",
+    "explanation": "Tardelli scored the second of Italy’s three goals. They beat West Germany 3–1."
+  },
+  "world-1986": {
+    "prompt": "A two-goal lead vanished in seven minutes. Who hit back to win the 1986 World Cup final 3–2?",
+    "explanation": "Jorge Burruchaga ran through to score Argentina’s winner against West Germany in the 84th minute."
+  },
+  "world-1990": {
+    "prompt": "The 1990 World Cup final stayed goalless for 84 minutes. Which side won it from the penalty spot?",
+    "explanation": "Andreas Brehme beat the keeper with a low shot. West Germany got their revenge for the 1986 final."
+  },
+  "world-1994": {
+    "prompt": "The first men’s World Cup final decided by penalties ended with Roberto Baggio shooting over. Who won?",
+    "explanation": "Brazil beat Italy 3–2 in the shootout after 120 minutes without a goal."
+  },
+  "world-1998": {
+    "prompt": "Two headers from corners and a late breakaway. Which hosts won the 1998 World Cup final 3–0?",
+    "explanation": "Zinedine Zidane headed in both corners. Emmanuel Petit added the third for France against Brazil."
+  },
+  "world-2002": {
+    "prompt": "Which team did Ronaldo fire to a fifth world title with two goals in Yokohama?",
+    "explanation": "Brazil won 2–0 against Germany in 2002. Ronaldo ended the tournament with eight goals."
+  },
+  "world-2006": {
+    "prompt": "A chipped penalty put France ahead in Berlin. Which side came back and won the 2006 World Cup on penalties?",
+    "explanation": "Marco Materazzi headed Italy level. Fabio Grosso scored the decisive kick in the shootout."
+  },
+  "world-2010": {
+    "prompt": "The clock showed 116 minutes when Andrés Iniesta struck. Which country won its first World Cup that night?",
+    "explanation": "Spain beat the Netherlands 1–0 in Johannesburg. There were only four minutes of extra time left."
+  },
+  "world-2014": {
+    "prompt": "Which side won the 2014 World Cup with a substitute’s chest control and volley?",
+    "explanation": "Mario Götze controlled a cross and finished with his left foot. Germany beat Argentina 1–0."
+  },
+  "world-2018": {
+    "prompt": "A teenager scored his team’s fourth goal in the 2018 final against Croatia. Which team was it?",
+    "explanation": "Kylian Mbappé was 19 when he scored in France’s 4–2 win in Moscow."
+  },
+  "world-2022": {
+    "prompt": "Which team still won the World Cup after conceding a hat-trick to Kylian Mbappé in the final?",
+    "explanation": "Argentina and France finished 3–3. Gonzalo Montiel scored the winning penalty."
+  },
+  "women-1991": {
+    "prompt": "Michelle Akers scored both goals for the first Women’s World Cup champions. Who were they?",
+    "explanation": "The United States beat Norway 2–1. Akers scored the winner with just two minutes left."
+  },
+  "women-1995": {
+    "prompt": "Which team lost the first Women’s World Cup final, then came back to lift the trophy in 1995?",
+    "explanation": "Norway beat Germany 2–0 in Sweden. Both goals came just before half-time."
+  },
+  "women-1999": {
+    "prompt": "A packed Rose Bowl watched Brandi Chastain take the last penalty in 1999. Which team celebrated?",
+    "explanation": "The United States beat China 5–4 on penalties. Neither team scored in open play."
+  },
+  "women-2003": {
+    "prompt": "A header ended the 2003 Women’s World Cup final instantly. Who won with that golden goal?",
+    "explanation": "Nia Künzer made it 2–1 to Germany against Sweden. Under the golden goal rule the first goal in extra time ended the game."
+  },
+  "women-2007": {
+    "prompt": "Six games, six clean sheets. Which team kept every opponent out at the 2007 Women’s World Cup?",
+    "explanation": "Germany beat Brazil 2–0 in the final. Keeper Nadine Angerer even saved a Marta penalty."
+  },
+  "women-2011": {
+    "prompt": "Twice behind, twice level. Who beat the United States on penalties in the 2011 Women’s World Cup final?",
+    "explanation": "Homare Sawa flicked in the late equaliser for Japan. They won the shootout 3–1."
+  },
+  "women-2015": {
+    "prompt": "Carli Lloyd scored a hat-trick in the first 16 minutes of the 2015 final. Who lifted the trophy?",
+    "explanation": "The United States beat Japan 5–2. Lloyd’s third goal came from near the halfway line."
+  },
+  "women-2019": {
+    "prompt": "A penalty and a long solo run settled the 2019 Women’s World Cup final. Who beat the Netherlands?",
+    "explanation": "Megan Rapinoe scored from the spot and Rose Lavelle made it 2–0 for the United States."
+  },
+  "women-2023": {
+    "prompt": "Captain Olga Carmona scored the only goal in Sydney in 2023. Who won their first Women’s World Cup?",
+    "explanation": "Spain beat England 1–0. Carmona had also scored the winner in the semi-final against Sweden."
+  },
+  "euro-1960": {
+    "prompt": "Which team beat Yugoslavia in extra time to win the very first men’s European Championship?",
+    "explanation": "Viktor Ponedelnik headed the Soviet Union to a 2–1 win in Paris in 1960."
+  },
+  "euro-1964": {
+    "prompt": "The defending champions lost the 1964 EURO final in Madrid. Who took their crown?",
+    "explanation": "Marcelino’s late header gave Spain a 2–1 victory over the Soviet Union."
+  },
+  "euro-1968": {
+    "prompt": "A 1–1 draw, then another final two days later. Who won the EURO 1968 replay?",
+    "explanation": "Italy beat Yugoslavia 2–0 in Rome. Both goals came in the first half."
+  },
+  "euro-1972": {
+    "prompt": "Gerd Müller scored twice in the EURO 1972 final. Which team won 3–0?",
+    "explanation": "West Germany beat the Soviet Union in Brussels. Müller scored four of their five goals at the finals."
+  },
+  "euro-1976": {
+    "prompt": "A cheeky chip down the middle decided EURO 1976. Who did Antonín Panenka win it for?",
+    "explanation": "Czechoslovakia beat West Germany on penalties. Players still call that kind of chip a Panenka."
+  },
+  "euro-1980": {
+    "prompt": "Who won EURO 1980 with an 88th-minute header against Belgium?",
+    "explanation": "Horst Hrubesch scored both goals in West Germany’s 2–1 win in Rome."
+  },
+  "euro-1984": {
+    "prompt": "Which hosts did Michel Platini lead to the EURO title with nine goals in five games?",
+    "explanation": "Platini opened the scoring in the final as France beat Spain 2–0 in Paris."
+  },
+  "euro-1988": {
+    "prompt": "Marco van Basten volleyed in from an almost impossible angle in 1988. Which team won the title?",
+    "explanation": "The Netherlands beat the Soviet Union 2–0. Ruud Gullit scored the opener."
+  },
+  "euro-1992": {
+    "prompt": "They were called in to replace Yugoslavia and ended up champions. Which team stunned Europe in 1992?",
+    "explanation": "Denmark beat Germany 2–0 in Gothenburg. They had less than two weeks to prepare."
+  },
+  "euro-1996": {
+    "prompt": "A substitute scored twice at Wembley, including a golden goal. Which country won EURO 1996?",
+    "explanation": "Oliver Bierhoff came off the bench to give Germany a 2–1 win over the Czech Republic."
+  },
+  "euro-2000": {
+    "prompt": "Italy were seconds from glory in 2000. Who equalised in stoppage time and won with a golden goal?",
+    "explanation": "Sylvain Wiltord rescued France and David Trezeguet volleyed in the winner in extra time."
+  },
+  "euro-2004": {
+    "prompt": "Portugal lost to the same opponent in the opening match and the final of EURO 2004. Which team beat them twice?",
+    "explanation": "Angelos Charisteas headed Greece to a 1–0 victory in Lisbon. It was their first European title."
+  },
+  "euro-2008": {
+    "prompt": "Fernando Torres raced past the defence and lifted the ball over Jens Lehmann. Who won EURO 2008?",
+    "explanation": "Torres scored the only goal for Spain against Germany in Vienna."
+  },
+  "euro-2012": {
+    "prompt": "Which country became the first to retain the men’s EURO title, scoring four in the 2012 final?",
+    "explanation": "Spain beat Italy 4–0. David Silva, Jordi Alba, Fernando Torres and Juan Mata all scored."
+  },
+  "euro-2016": {
+    "prompt": "Their captain went off injured early in the final. Which team still beat hosts France in 2016?",
+    "explanation": "Éder fired in from outside the box in extra time. Portugal won their first EURO title."
+  },
+  "euro-2020": {
+    "prompt": "England scored inside two minutes at Wembley. Which country came back to win EURO 2020?",
+    "explanation": "Leonardo Bonucci equalised for Italy. The final was played in 2021 and ended in a shootout."
+  },
+  "euro-2024": {
+    "prompt": "Mikel Oyarzabal slid in to finish a low cross in the 86th minute. Which team won EURO 2024?",
+    "explanation": "Spain beat England 2–1 in Berlin. Nico Williams had scored the opener."
+  },
+  "clubs-2000": {
+    "prompt": "Who beat Valencia in the first Champions League final between two Spanish sides?",
+    "explanation": "Real Madrid won 3–0 in Paris. Raúl ran from inside his own half for the last goal."
+  },
+  "clubs-2001": {
+    "prompt": "Which club won the 2001 Champions League after Oliver Kahn saved three penalties in the shootout?",
+    "explanation": "Bayern Munich beat Valencia. All the goals in the match and the shootout came from penalties."
+  },
+  "clubs-2002": {
+    "prompt": "A high cross dropped onto Zidane’s left boot in Glasgow. Which club won the Champions League with his volley?",
+    "explanation": "Real Madrid beat Bayer Leverkusen 2–1. Roberto Carlos supplied the looping cross."
+  },
+  "clubs-2003": {
+    "prompt": "The first all-Italian Champions League final ended 0–0. Who beat Juventus on penalties at Old Trafford?",
+    "explanation": "Andriy Shevchenko calmly rolled in the decisive kick for AC Milan in 2003."
+  },
+  "clubs-2004": {
+    "prompt": "Which team did José Mourinho lead to a 3–0 win over Monaco in the 2004 final?",
+    "explanation": "Porto followed their 2003 UEFA Cup win with the Champions League a year later."
+  },
+  "clubs-2005": {
+    "prompt": "Three down at half-time in Istanbul. Which club scored three in six minutes and won on penalties?",
+    "explanation": "Steven Gerrard started Liverpool’s comeback against AC Milan. Jerzy Dudek saved the last penalty."
+  },
+  "clubs-2006": {
+    "prompt": "Arsenal held the lead with ten men in Paris. Who scored twice near the end to win the 2006 final?",
+    "explanation": "Samuel Eto’o levelled for Barcelona. Juliano Belletti scored the winner four minutes later."
+  },
+  "clubs-2007": {
+    "prompt": "Who got revenge for Istanbul by beating Liverpool in Athens two years later?",
+    "explanation": "Filippo Inzaghi scored both goals in AC Milan’s 2–1 win in 2007."
+  },
+  "clubs-2008": {
+    "prompt": "A rainy night in Moscow. Which side beat Chelsea in the first all-English Champions League final?",
+    "explanation": "Manchester United won the shootout 6–5 after Edwin van der Sar stopped Nicolas Anelka’s kick."
+  },
+  "clubs-2009": {
+    "prompt": "A rare Messi header helped which team complete a treble in Rome in 2009?",
+    "explanation": "Samuel Eto’o scored first and Messi headed in the second for Barcelona against Manchester United."
+  },
+  "clubs-2010": {
+    "prompt": "Diego Milito scored both goals in the 2010 final. Which club completed an Italian treble that night?",
+    "explanation": "Inter Milan beat Bayern Munich 2–0 after winning Serie A and the Coppa Italia."
+  },
+  "clubs-2011": {
+    "prompt": "Pedro, Messi and David Villa all scored at Wembley. Who beat Manchester United in 2011?",
+    "explanation": "Barcelona won 3–1. Wayne Rooney had briefly brought United level."
+  },
+  "clubs-2012": {
+    "prompt": "Which side beat Bayern in their own stadium to lift the Champions League for the first time?",
+    "explanation": "Didier Drogba headed Chelsea level in the 88th minute, then scored the winning penalty."
+  },
+  "clubs-2013": {
+    "prompt": "A late Arjen Robben finish settled an all-German final at Wembley. Which team lifted the cup?",
+    "explanation": "Bayern Munich beat Borussia Dortmund 2–1 in 2013. Robben had also set up the first goal."
+  },
+  "clubs-2014": {
+    "prompt": "Which team were seconds from defeat before Sergio Ramos headed them back into the 2014 final?",
+    "explanation": "Real Madrid equalised in stoppage time against Atlético and scored three more in extra time."
+  },
+  "clubs-2015": {
+    "prompt": "Which team beat Juventus in Berlin thanks to goals from Rakitić, Suárez and Neymar?",
+    "explanation": "Barcelona won 3–1 in 2015. Neymar scored with the last kick of the match."
+  },
+  "clubs-2016": {
+    "prompt": "Which team won a derby on penalties at San Siro to take the 2016 European title?",
+    "explanation": "Real Madrid beat Atlético Madrid. Cristiano Ronaldo took the final kick of the shootout."
+  },
+  "clubs-2017": {
+    "prompt": "Which club beat Juventus in Cardiff to become the first to retain the trophy in the Champions League era?",
+    "explanation": "Real Madrid won 4–1 in 2017. Cristiano Ronaldo scored twice."
+  },
+  "clubs-2018": {
+    "prompt": "Gareth Bale came off the bench to score a bicycle kick in Kyiv. Which club beat Liverpool that night?",
+    "explanation": "Bale scored twice as Real Madrid won 3–1 for their third European title in a row."
+  },
+  "clubs-2019": {
+    "prompt": "Who scored in the second and 87th minutes to beat Tottenham in Madrid in 2019?",
+    "explanation": "Liverpool scored through Mohamed Salah from the spot and Divock Origi late on."
+  },
+  "clubs-2020": {
+    "prompt": "Kingsley Coman headed the winner against his former club PSG. Who took the trophy in Lisbon?",
+    "explanation": "Bayern Munich won the 2020 final 1–0. Coman met a cross from Joshua Kimmich."
+  },
+  "clubs-2021": {
+    "prompt": "Kai Havertz rounded the keeper to score the only goal in Porto. Which team beat Manchester City?",
+    "explanation": "Chelsea won the 2021 final after Mason Mount’s through ball sent Havertz clear."
+  },
+  "clubs-2022": {
+    "prompt": "Thibaut Courtois kept Liverpool out in Paris. Who won the 2022 final thanks to a Vinícius Júnior finish?",
+    "explanation": "Real Madrid won 1–0. Vinícius Júnior arrived at the far post to meet Federico Valverde’s ball."
+  },
+  "clubs-2023": {
+    "prompt": "Rodri found the net in Istanbul to seal a treble. Which club became European champions for the first time?",
+    "explanation": "Manchester City beat Inter Milan 1–0 in 2023, adding to their Premier League and FA Cup wins."
+  },
+  "clubs-2024": {
+    "prompt": "Which team won its 15th European Cup after a goalless first half against Dortmund at Wembley?",
+    "explanation": "Dani Carvajal headed Real Madrid ahead in 2024. Vinícius Júnior added the second."
+  }
+}
