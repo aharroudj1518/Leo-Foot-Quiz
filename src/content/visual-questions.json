@@ -352,7 +352,8 @@
     ],
     "aliases": [
       "Bonmatí"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-putellas",
@@ -381,7 +382,8 @@
     ],
     "aliases": [
       "Putellas"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-kerr",
@@ -410,7 +412,8 @@
     ],
     "aliases": [
       "Kerr"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-hegerberg",
@@ -439,7 +442,8 @@
     ],
     "aliases": [
       "Hegerberg"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-renard",
@@ -468,7 +472,8 @@
     ],
     "aliases": [
       "Renard"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-bronze",
@@ -497,7 +502,8 @@
     ],
     "aliases": [
       "Bronze"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-marta",
@@ -524,7 +530,8 @@
     "assetIds": [
       "marta"
     ],
-    "aliases": []
+    "aliases": [],
+    "retired": true
   },
   {
     "id": "visual-ronaldinho",
@@ -1189,7 +1196,8 @@
     ],
     "aliases": [
       "Mead"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-williamson",
@@ -1218,7 +1226,8 @@
     ],
     "aliases": [
       "Williamson"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-rapinoe",
@@ -1247,7 +1256,8 @@
     ],
     "aliases": [
       "Rapinoe"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-morgan",
@@ -1276,7 +1286,8 @@
     ],
     "aliases": [
       "Morgan"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-lavelle",
@@ -1305,7 +1316,8 @@
     ],
     "aliases": [
       "Lavelle"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-pele",
@@ -1710,7 +1722,8 @@
     ],
     "aliases": [
       "James"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-chloe-kelly",
@@ -1739,7 +1752,8 @@
     ],
     "aliases": [
       "Kelly"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-alessia-russo",
@@ -1768,7 +1782,8 @@
     ],
     "aliases": [
       "Russo"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-paralluelo",
@@ -1797,7 +1812,8 @@
     ],
     "aliases": [
       "Paralluelo"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-caicedo",
@@ -1826,7 +1842,8 @@
     ],
     "aliases": [
       "Caicedo"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-graham-hansen",
@@ -1856,7 +1873,8 @@
     "aliases": [
       "Graham Hansen",
       "Hansen"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-pirlo",
@@ -2289,7 +2307,8 @@
     ],
     "aliases": [
       "Earps"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-hampton",
@@ -2318,7 +2337,8 @@
     ],
     "aliases": [
       "Hampton"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-hemp",
@@ -2347,7 +2367,8 @@
     ],
     "aliases": [
       "Hemp"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-stanway",
@@ -2376,7 +2397,8 @@
     ],
     "aliases": [
       "Stanway"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-walsh",
@@ -2405,7 +2427,8 @@
     ],
     "aliases": [
       "Walsh"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-miedema",
@@ -2434,7 +2457,8 @@
     ],
     "aliases": [
       "Miedema"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-harder",
@@ -2463,7 +2487,8 @@
     ],
     "aliases": [
       "Harder"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-shaw",
@@ -2493,7 +2518,8 @@
     "aliases": [
       "Shaw",
       "Bunny Shaw"
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "visual-arsenal",

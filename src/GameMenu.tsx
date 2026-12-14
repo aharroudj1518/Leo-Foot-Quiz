@@ -11,7 +11,8 @@ import visuals from './content/visual-questions.json';
 import connections from './content/connection-questions.json';
 import { t } from './i18n';
 
-const count = (category: Mode) => visuals.filter((q) => q.category === category).length;
+const count = (category: Mode) =>
+  visuals.filter((q) => q.category === category && !q.retired).length;
 export const art = {
   shirt: require('../assets/brand/shirt.png'),
   shields: require('../assets/brand/badges.png'),

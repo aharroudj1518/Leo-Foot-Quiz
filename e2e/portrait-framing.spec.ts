@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import questions from '../src/content/visual-questions.json';
 import { initialProfile, makeSession, type Question } from '../src/core/quiz';
 
-for (const id of ['rivaldo', 'caicedo'])
+for (const id of ['rivaldo'])
   test(`portrait ${id} keeps the full source frame on a narrow phone`, async ({ page }, info) => {
     await page.setViewportSize({ width: 320, height: 780 });
     await page.emulateMedia({ reducedMotion: 'reduce' });

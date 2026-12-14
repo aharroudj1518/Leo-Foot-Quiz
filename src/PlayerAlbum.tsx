@@ -13,12 +13,6 @@ export const playerChapters = [
     cover: 'bellingham',
   },
   {
-    id: 'women',
-    title: 'Game changers',
-    subtitle: 'The stars of women’s football',
-    cover: 'bonmati',
-  },
-  {
     id: 'legends',
     title: 'The greats',
     subtitle: 'Players who defined an era',

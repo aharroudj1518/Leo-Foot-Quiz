@@ -29,7 +29,7 @@ export function CollectionProgress({
       </Text>
       <View style={{ flexDirection: compact ? 'row' : 'column', flexWrap: 'wrap', gap: 12 }}>
         {collections.map(([mode, title]) => {
-          const items = bank.filter((q) => q.category === mode && !q.premium),
+          const items = bank.filter((q) => q.category === mode && !q.premium && !q.retired),
             count = items.filter((q) => solved.has(q.id)).length;
           const complete = items.length > 0 && count === items.length;
           return (

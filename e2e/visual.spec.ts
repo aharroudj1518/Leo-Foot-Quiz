@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import bank from '../src/content/questions.json';
-const portraitCount = bank.filter((q) => q.category === 'portraits').length;
+const portraitCount = bank.filter((q) => q.category === 'portraits' && !q.retired).length;
 
 test('player images load, text alternatives work, and the complete visual round persists', async ({
   page,
