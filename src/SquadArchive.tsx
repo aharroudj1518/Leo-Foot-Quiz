@@ -21,66 +21,48 @@ const competitionScenes = {
 };
 export function CompetitionHome({ onOpen }: { onOpen: (id: CompetitionId) => void }) {
   return (
-    <View style={{ gap: 12 }}>
-      <Text style={s.h2}>Your club. Your competition.</Text>
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel="Explore Champions League 2026/27"
-        onPress={() => onOpen('champions-league')}
-        style={({ pressed }) => [a.hero, pressed && { opacity: 0.86 }]}
-      >
-        <Image
-          source={require('../assets/stadiums/san-siro.jpg')}
-          accessible={false}
-          resizeMode="cover"
-          style={[StyleSheet.absoluteFill, { opacity: 0.22, width: '100%', height: '100%' }]}
-        />
-        <View style={a.top}>
-          <Text style={a.season}>SEASON 2026/27</Text>
-          <Icon name="trophy-outline" color="#E0F3EF" size={34} />
-        </View>
-        <Text style={a.heroTitle}>Champions League</Text>
-        <Text style={a.heroBody}>36 clubs. Great players. Unforgettable stories.</Text>
-        <View style={a.top}>
-          <Text style={a.heroSmall}>
-            {competitionCount('champions-league')} history & player questions
-          </Text>
-          <View style={a.heroAction}>
-            <Text style={{ fontWeight: '800', color: C.lime }}>Choose your club</Text>
-            <Icon name="arrow-forward" color={C.lime} size={18} />
-          </View>
-        </View>
-      </Pressable>
-      <ScrollView
-        horizontal
-        accessibilityLabel="European leagues"
-        showsHorizontalScrollIndicator={true}
-        contentContainerStyle={a.leagueGrid}
-        style={{ flexGrow: 0 }}
-      >
-        {competitions.slice(1).map((c) => (
+    <View style={{ gap: 12, marginTop: 28 }}>
+      <View style={[s.sectionHead, { marginBottom: 0 }]}>
+        <Text accessibilityRole="header" style={s.h2}>
+          Club quizzes
+        </Text>
+        <Text style={s.small}>2026/27</Text>
+      </View>
+      <View style={{ gap: 10, flexDirection: 'row', flexWrap: 'wrap' }}>
+        {competitions.map((c) => (
           <Pressable
             key={c.id}
             accessibilityRole="button"
-            accessibilityLabel={`Explore ${c.name} 2026/27`}
+            accessibilityLabel={'Explore ' + c.name + ' 2026/27'}
             onPress={() => onOpen(c.id)}
-            style={({ pressed }) => [
-              a.leagueCard,
-              { backgroundColor: pressed ? c.accent : C.panel, borderTopColor: c.color },
-            ]}
+            style={({ pressed }) => [a.leagueCard, { backgroundColor: pressed ? C.pale : C.panel }]}
           >
-            <Text style={[a.code, { color: c.color }]}>{c.short} / 26–27</Text>
-            <Text style={a.leagueName}>{c.name}</Text>
-            <Text style={s.tiny}>
-              {competitionChapters(c.id).length} clubs ·{' '}
-              {c.id === 'premier-league' || c.id === 'bundesliga'
-                ? 'Players & grounds'
-                : 'Club quizzes'}
-            </Text>
-            <Icon name="arrow-forward" color={c.color} size={20} />
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+              <View
+                style={{
+                  width: 36,
+                  height: 36,
+                  backgroundColor: c.accent,
+                  borderRadius: 11,
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                }}
+              >
+                {c.id === 'champions-league' ? (
+                  <Icon name="trophy" color={c.color} size={21} />
+                ) : (
+                  <Text style={{ fontSize: 13, fontWeight: '800', color: c.color }}>{c.short}</Text>
+                )}
+              </View>
+              <View style={{ flex: 1, gap: 3 }}>
+                <Text style={s.modeTitle}>{c.name}</Text>
+                <Text style={s.small}>{competitionChapters(c.id).length} clubs</Text>
+              </View>
+              <Icon name="chevron-forward" size={17} color={C.muted} />
+            </View>
           </Pressable>
         ))}
-      </ScrollView>
+      </View>
     </View>
   );
 }
@@ -145,7 +127,7 @@ export function SquadArchive({
               setSearch('');
               setUnfinished(false);
             }}
-            style={[a.tab, { backgroundColor: selected === c.id ? '#216B91' : C.panel }]}
+            style={[a.tab, { backgroundColor: selected === c.id ? '#355247' : C.panel }]}
           >
             <Text style={{ fontWeight: '700', color: selected === c.id ? 'white' : C.ink }}>
               {c.name}
@@ -293,8 +275,8 @@ const a = StyleSheet.create({
   competitionScene: {
     minHeight: 175,
     borderRadius: 20,
-    borderWidth: 2,
-    borderColor: C.gold,
+    borderWidth: 1,
+    borderColor: C.line,
     overflow: 'hidden',
     padding: 18,
     justifyContent: 'space-between',
@@ -327,28 +309,17 @@ const a = StyleSheet.create({
     paddingVertical: 12,
     borderRadius: 8,
     justifyContent: 'center',
-    backgroundColor: '#194E70',
+    backgroundColor: '#1B2B36',
   },
-  filterSelected: { backgroundColor: '#237599', borderWidth: 1, borderColor: '#97D9E8' },
+  filterSelected: { backgroundColor: '#274C42', borderWidth: 1, borderColor: '#74E8BA' },
   clubTrack: {
     height: 10,
     backgroundColor: C.navy,
     borderWidth: 1,
-    borderColor: '#5388AD',
+    borderColor: '#344956',
     borderRadius: 7,
     overflow: 'hidden',
     marginTop: 6,
-  },
-  hero: {
-    backgroundColor: '#115588',
-    padding: 20,
-    borderWidth: 2,
-    borderBottomWidth: 5,
-    borderColor: '#6BABD1',
-    borderBottomColor: C.navy,
-    borderRadius: 20,
-    gap: 15,
-    overflow: 'hidden',
   },
   top: {
     flexDirection: 'row',
@@ -357,34 +328,14 @@ const a = StyleSheet.create({
     flexWrap: 'wrap',
     gap: 14,
   },
-  season: { color: '#E0F3EF', fontSize: 11, fontWeight: '800', letterSpacing: 2 },
-  heroTitle: { color: C.white, fontSize: 30, fontWeight: '900', lineHeight: 35 },
-  heroBody: { color: '#E0F3EF', fontSize: 16, lineHeight: 23 },
-  heroSmall: { color: '#E0F3EF', fontSize: 12 },
-  heroAction: {
-    backgroundColor: C.navy,
-    padding: 12,
-    borderWidth: 1,
-    borderColor: C.gold,
-    borderRadius: 10,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 8,
-  },
-  leagueGrid: { flexDirection: 'row', gap: 10, paddingBottom: 8 },
   leagueCard: {
-    width: 156,
-    padding: 15,
-    borderRadius: 15,
-    borderWidth: 1,
-    borderBottomWidth: 4,
-    borderColor: C.line,
-    borderBottomColor: C.navy,
-    borderTopWidth: 3,
-    gap: 9,
+    flexBasis: 200,
+    flexGrow: 1,
+    minHeight: 77,
+    padding: 13,
+    borderRadius: 16,
+    justifyContent: 'center',
   },
-  code: { fontSize: 10, fontWeight: '900', letterSpacing: 1.5 },
-  leagueName: { fontSize: 19, fontWeight: '800', color: C.ink },
   tabs: { flexDirection: 'row', gap: 8, paddingRight: 18 },
   tab: {
     minHeight: 46,
@@ -399,17 +350,17 @@ const a = StyleSheet.create({
   track: {
     height: 14,
     backgroundColor: C.navy,
-    borderWidth: 2,
-    borderColor: '#9ACADD',
+    borderWidth: 1,
+    borderColor: '#344956',
     borderRadius: 9,
     overflow: 'hidden',
   },
   club: {
     padding: 16,
     borderRadius: 17,
-    borderWidth: 2,
-    borderBottomWidth: 5,
-    borderColor: '#73A6CC',
+    borderWidth: 1,
+
+    borderColor: '#344956',
     borderBottomColor: C.navy,
     flexDirection: 'row',
     alignItems: 'center',
@@ -418,8 +369,8 @@ const a = StyleSheet.create({
   monogram: {
     width: 64,
     height: 70,
-    borderWidth: 3,
-    borderColor: C.gold,
+    borderWidth: 1,
+    borderColor: C.line,
     borderTopLeftRadius: 12,
     borderTopRightRadius: 12,
     borderBottomLeftRadius: 24,
@@ -438,14 +389,14 @@ export function ClubStoryHeader({ code }: { code: string }) {
       style={{
         alignItems: 'center',
         gap: 10,
-        padding: 18,
-        marginBottom: 20,
-        borderWidth: 3,
-        borderColor: C.gold,
+        padding: 11,
+        marginBottom: 14,
+        borderWidth: 1,
+        borderColor: C.line,
         borderTopLeftRadius: 22,
         borderTopRightRadius: 22,
-        borderBottomLeftRadius: 42,
-        borderBottomRightRadius: 42,
+        borderBottomLeftRadius: 20,
+        borderBottomRightRadius: 20,
         backgroundColor: C.navy,
         overflow: 'hidden',
       }}
@@ -462,7 +413,7 @@ export function ClubStoryHeader({ code }: { code: string }) {
       <Image
         source={clubCrests[club.name]}
         resizeMode="contain"
-        style={{ width: 82, height: 86 }}
+        style={{ width: 68, height: 70 }}
         accessibilityLabel={club.name + ' crest'}
       />
       <Text

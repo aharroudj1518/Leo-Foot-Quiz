@@ -99,7 +99,7 @@ export function PlayerAlbum({
               style={{
                 height: 8,
                 width: `${(done / items.length) * 100}%`,
-                backgroundColor: '#876611',
+                backgroundColor: '#735225',
               }}
             />
           </View>
@@ -121,7 +121,7 @@ export function PlayerAlbum({
                 resizeMode="contain"
                 accessible={false}
               />
-              <View style={[a.number, earned && { backgroundColor: '#876611' }]}>
+              <View style={[a.number, earned && { backgroundColor: '#735225' }]}>
                 <Text style={{ fontSize: 11, fontWeight: '800', color: C.ink }}>
                   {earned ? '✓' : String(i + 1).padStart(2, '0')}
                 </Text>
@@ -152,9 +152,9 @@ const a = StyleSheet.create({
     justifyContent: 'center',
     borderRadius: 8,
     padding: 6,
-    backgroundColor: '#16486E',
+    backgroundColor: '#172630',
   },
-  activeTab: { backgroundColor: '#167C9C', borderWidth: 1, borderColor: '#9DDAEB' },
+  activeTab: { backgroundColor: '#235342', borderWidth: 1, borderColor: '#4A716B' },
   tabText: { fontSize: 12, fontWeight: '800', textAlign: 'center', color: C.ink },
   chapter: {
     flexDirection: 'row',
@@ -169,11 +169,11 @@ const a = StyleSheet.create({
   cover: { width: 82, height: 112, borderRadius: 7 },
   chapterTitle: { fontSize: 22, fontWeight: '800', color: 'white' },
   subtitle: { fontSize: 12, lineHeight: 18, color: '#D8E4DF' },
-  count: { fontSize: 12, fontWeight: '700', color: '#F4CF55', fontVariant: ['tabular-nums'] },
+  count: { fontSize: 12, fontWeight: '700', color: '#CAFA54', fontVariant: ['tabular-nums'] },
   track: {
     height: 10,
     borderWidth: 1,
-    borderColor: '#9AC9E3',
+    borderColor: '#344956',
     borderRadius: 7,
     backgroundColor: C.navy,
     overflow: 'hidden',
@@ -188,7 +188,7 @@ const a = StyleSheet.create({
     borderBottomLeftRadius: 28,
     borderBottomRightRadius: 28,
     borderWidth: 3,
-    borderColor: '#E6C46B',
+    borderColor: '#FFC260',
     overflow: 'hidden',
     backgroundColor: C.navy,
   },
@@ -201,7 +201,7 @@ const a = StyleSheet.create({
     borderRadius: 5,
     backgroundColor: C.navy,
   },
-  caption: { padding: 7, minHeight: 51, justifyContent: 'center', backgroundColor: '#E6C46B' },
+  caption: { padding: 7, minHeight: 51, justifyContent: 'center', backgroundColor: '#FFC260' },
   name: { fontSize: 11, lineHeight: 15, fontWeight: '900', textAlign: 'center', color: C.navy },
   complete: { fontSize: 16, fontWeight: '800', color: C.green, textAlign: 'center', padding: 12 },
 });

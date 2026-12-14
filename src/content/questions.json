@@ -1,7 +1,7 @@
 [
   {
     "id": "world-1930",
-    "prompt": "Who won the 1930 men’s World Cup?",
+    "prompt": "The hosts fell 2–1 behind in the first men’s World Cup final. Which country came back to lift the trophy?",
     "answer": "Uruguay",
     "options": [
       "Uruguay",
@@ -9,18 +9,18 @@
       "Argentina",
       "France"
     ],
-    "explanation": "Uruguay won the men’s World Cup in 1930. This question refers to that edition, not the current champions.",
+    "explanation": "Uruguay scored three times after half-time to beat Argentina 4–2 in Montevideo.",
     "hint": "A South American country whose capital is Montevideo.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_final",
     "era": "1930",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1934",
-    "prompt": "Who won the 1934 men’s World Cup?",
+    "prompt": "Which hosts needed extra time to beat Czechoslovakia in the 1934 World Cup final?",
     "answer": "Italy",
     "options": [
       "Italy",
@@ -28,18 +28,18 @@
       "France",
       "Germany"
     ],
-    "explanation": "Italy won the men’s World Cup in 1934. This question refers to that edition, not the current champions.",
+    "explanation": "Italy were behind until the 81st minute. Angelo Schiavio made it 2–1 in extra time.",
     "hint": "Its capital is Rome.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_final",
     "era": "1934",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1938",
-    "prompt": "Who won the 1938 men’s World Cup?",
+    "prompt": "Who defended their World Cup title by beating Hungary in Paris in 1938?",
     "answer": "Italy",
     "options": [
       "Italy",
@@ -47,18 +47,18 @@
       "Germany",
       "Spain"
     ],
-    "explanation": "Italy won the men’s World Cup in 1938. This question refers to that edition, not the current champions.",
+    "explanation": "Gino Colaussi and Silvio Piola scored two each in Italy’s 4–2 win.",
     "hint": "Its capital is Rome.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_final",
     "era": "1938",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1950",
-    "prompt": "Who won the 1950 men’s World Cup?",
+    "prompt": "Brazil needed just a draw at the Maracanã in 1950. Who stunned the home crowd instead?",
     "answer": "Uruguay",
     "options": [
       "Uruguay",
@@ -66,18 +66,18 @@
       "Germany",
       "Spain"
     ],
-    "explanation": "Uruguay won the men’s World Cup in 1950. This question refers to that edition, not the current champions.",
+    "explanation": "Uruguay won 2–1. The last match of a four-team group decided the title.",
     "hint": "A South American country whose capital is Montevideo.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup)",
     "era": "1950",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1954",
-    "prompt": "Who won the 1954 men’s World Cup?",
+    "prompt": "Two down after eight minutes in the 1954 World Cup final. Who fought back to beat Hungary?",
     "answer": "West Germany",
     "options": [
       "West Germany",
@@ -85,18 +85,18 @@
       "England",
       "Uruguay"
     ],
-    "explanation": "West Germany won the men’s World Cup in 1954. This question refers to that edition, not the current champions.",
+    "explanation": "Helmut Rahn scored twice, including the winner, as West Germany won 3–2 in Bern.",
     "hint": "The team represented the western German state.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final",
     "era": "1954",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1958",
-    "prompt": "Who won the 1958 men’s World Cup?",
+    "prompt": "A 17-year-old scored twice in the 1958 World Cup final. Who took home the trophy?",
     "answer": "Brazil",
     "options": [
       "Brazil",
@@ -104,18 +104,18 @@
       "Uruguay",
       "Netherlands"
     ],
-    "explanation": "Brazil won the men’s World Cup in 1958. This question refers to that edition, not the current champions.",
+    "explanation": "The teenager was Pelé. Brazil beat hosts Sweden 5–2 for their first world title.",
     "hint": "A South American country whose capital is Brasilia.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final",
     "era": "1958",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1962",
-    "prompt": "Who won the 1962 men’s World Cup?",
+    "prompt": "Which team kept the World Cup in 1962 after going a goal down to Czechoslovakia?",
     "answer": "Brazil",
     "options": [
       "Brazil",
@@ -123,18 +123,18 @@
       "Netherlands",
       "Portugal"
     ],
-    "explanation": "Brazil won the men’s World Cup in 1962. This question refers to that edition, not the current champions.",
+    "explanation": "Brazil were level within two minutes. Zito and Vavá then sealed a 3–1 win.",
     "hint": "A South American country whose capital is Brasilia.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_final",
     "era": "1962",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1966",
-    "prompt": "Who won the 1966 men’s World Cup?",
+    "prompt": "Who scored twice in extra time to win the World Cup at Wembley in 1966?",
     "answer": "England",
     "options": [
       "England",
@@ -142,18 +142,18 @@
       "Portugal",
       "Sweden"
     ],
-    "explanation": "England won the men’s World Cup in 1966. This question refers to that edition, not the current champions.",
+    "explanation": "Geoff Hurst scored both for England, completing a hat-trick in the 4–2 win.",
     "hint": "Wembley is its national stadium.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_final",
     "era": "1966",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1970",
-    "prompt": "Who won the 1970 men’s World Cup?",
+    "prompt": "Captain Carlos Alberto finished a sweeping team move in the 1970 final. Who were the champions?",
     "answer": "Brazil",
     "options": [
       "Brazil",
@@ -161,18 +161,18 @@
       "Sweden",
       "Japan"
     ],
-    "explanation": "Brazil won the men’s World Cup in 1970. This question refers to that edition, not the current champions.",
+    "explanation": "Brazil beat Italy 4–1. Pelé set up the captain for the last goal.",
     "hint": "A South American country whose capital is Brasilia.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_final",
     "era": "1970",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1974",
-    "prompt": "Who won the 1974 men’s World Cup?",
+    "prompt": "The Netherlands scored a penalty in the second minute of the 1974 final. Which hosts still won?",
     "answer": "West Germany",
     "options": [
       "West Germany",
@@ -180,18 +180,18 @@
       "Japan",
       "Norway"
     ],
-    "explanation": "West Germany won the men’s World Cup in 1974. This question refers to that edition, not the current champions.",
+    "explanation": "Paul Breitner and Gerd Müller turned the game around before half-time for West Germany.",
     "hint": "The team represented the western German state.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_final",
     "era": "1974",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1978",
-    "prompt": "Who won the 1978 men’s World Cup?",
+    "prompt": "In 1978, a late Dutch header forced extra time. Which team went on to win its first World Cup?",
     "answer": "Argentina",
     "options": [
       "Argentina",
@@ -199,18 +199,18 @@
       "Norway",
       "United States"
     ],
-    "explanation": "Argentina won the men’s World Cup in 1978. This question refers to that edition, not the current champions.",
+    "explanation": "Mario Kempes scored twice as Argentina beat the Netherlands 3–1 in Buenos Aires.",
     "hint": "A South American country whose capital is Buenos Aires.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_final",
     "era": "1978",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1982",
-    "prompt": "Who won the 1982 men’s World Cup?",
+    "prompt": "Which country did Marco Tardelli play for when he scored and sprinted away screaming in the 1982 final?",
     "answer": "Italy",
     "options": [
       "Italy",
@@ -218,18 +218,18 @@
       "United States",
       "Brazil"
     ],
-    "explanation": "Italy won the men’s World Cup in 1982. This question refers to that edition, not the current champions.",
+    "explanation": "Tardelli scored the second of Italy’s three goals. They beat West Germany 3–1.",
     "hint": "Its capital is Rome.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_final",
     "era": "1982",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1986",
-    "prompt": "Who won the 1986 men’s World Cup?",
+    "prompt": "A two-goal lead vanished in seven minutes. Who hit back to win the 1986 World Cup final 3–2?",
     "answer": "Argentina",
     "options": [
       "Argentina",
@@ -237,18 +237,18 @@
       "Brazil",
       "France"
     ],
-    "explanation": "Argentina won the men’s World Cup in 1986. This question refers to that edition, not the current champions.",
+    "explanation": "Jorge Burruchaga ran through to score Argentina’s winner against West Germany in the 84th minute.",
     "hint": "A South American country whose capital is Buenos Aires.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final",
     "era": "1986",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1990",
-    "prompt": "Who won the 1990 men’s World Cup?",
+    "prompt": "The 1990 World Cup final stayed goalless for 84 minutes. Which side won it from the penalty spot?",
     "answer": "West Germany",
     "options": [
       "West Germany",
@@ -256,18 +256,18 @@
       "Argentina",
       "France"
     ],
-    "explanation": "West Germany won the men’s World Cup in 1990. This question refers to that edition, not the current champions.",
+    "explanation": "Andreas Brehme beat the keeper with a low shot. West Germany got their revenge for the 1986 final.",
     "hint": "The team represented the western German state.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_final",
     "era": "1990",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1994",
-    "prompt": "Who won the 1994 men’s World Cup?",
+    "prompt": "The first men’s World Cup final decided by penalties ended with Roberto Baggio shooting over. Who won?",
     "answer": "Brazil",
     "options": [
       "Brazil",
@@ -275,18 +275,18 @@
       "Italy",
       "Germany"
     ],
-    "explanation": "Brazil won the men’s World Cup in 1994. This question refers to that edition, not the current champions.",
+    "explanation": "Brazil beat Italy 3–2 in the shootout after 120 minutes without a goal.",
     "hint": "A South American country whose capital is Brasilia.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final",
     "era": "1994",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-1998",
-    "prompt": "Who won the 1998 men’s World Cup?",
+    "prompt": "Two headers from corners and a late breakaway. Which hosts won the 1998 World Cup final 3–0?",
     "answer": "France",
     "options": [
       "France",
@@ -294,18 +294,18 @@
       "Germany",
       "Spain"
     ],
-    "explanation": "France won the men’s World Cup in 1998. This question refers to that edition, not the current champions.",
+    "explanation": "Zinedine Zidane headed in both corners. Emmanuel Petit added the third for France against Brazil.",
     "hint": "Its capital is Paris.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_final",
     "era": "1998",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-2002",
-    "prompt": "Who won the 2002 men’s World Cup?",
+    "prompt": "Which team did Ronaldo fire to a fifth world title with two goals in Yokohama?",
     "answer": "Brazil",
     "options": [
       "Brazil",
@@ -313,18 +313,18 @@
       "Spain",
       "England"
     ],
-    "explanation": "Brazil won the men’s World Cup in 2002. This question refers to that edition, not the current champions.",
+    "explanation": "Brazil won 2–0 against Germany in 2002. Ronaldo ended the tournament with eight goals.",
     "hint": "A South American country whose capital is Brasilia.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_final",
     "era": "2002",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-2006",
-    "prompt": "Who won the 2006 men’s World Cup?",
+    "prompt": "A chipped penalty put France ahead in Berlin. Which side came back and won the 2006 World Cup on penalties?",
     "answer": "Italy",
     "options": [
       "Italy",
@@ -332,18 +332,18 @@
       "England",
       "Uruguay"
     ],
-    "explanation": "Italy won the men’s World Cup in 2006. This question refers to that edition, not the current champions.",
+    "explanation": "Marco Materazzi headed Italy level. Fabio Grosso scored the decisive kick in the shootout.",
     "hint": "Its capital is Rome.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_final",
     "era": "2006",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-2010",
-    "prompt": "Who won the 2010 men’s World Cup?",
+    "prompt": "The clock showed 116 minutes when Andrés Iniesta struck. Which country won its first World Cup that night?",
     "answer": "Spain",
     "options": [
       "Spain",
@@ -351,18 +351,18 @@
       "Uruguay",
       "Netherlands"
     ],
-    "explanation": "Spain won the men’s World Cup in 2010. This question refers to that edition, not the current champions.",
+    "explanation": "Spain beat the Netherlands 1–0 in Johannesburg. There were only four minutes of extra time left.",
     "hint": "Its capital is Madrid.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_final",
     "era": "2010",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-2014",
-    "prompt": "Who won the 2014 men’s World Cup?",
+    "prompt": "Which side won the 2014 World Cup with a substitute’s chest control and volley?",
     "answer": "Germany",
     "options": [
       "Germany",
@@ -370,18 +370,18 @@
       "Netherlands",
       "Portugal"
     ],
-    "explanation": "Germany won the men’s World Cup in 2014. This question refers to that edition, not the current champions.",
+    "explanation": "Mario Götze controlled a cross and finished with his left foot. Germany beat Argentina 1–0.",
     "hint": "Its capital is Berlin.",
     "category": "world",
     "difficulty": "starter",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_final",
     "era": "2014",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-2018",
-    "prompt": "Who won the 2018 men’s World Cup?",
+    "prompt": "A teenager scored his team’s fourth goal in the 2018 final against Croatia. Which team was it?",
     "answer": "France",
     "options": [
       "France",
@@ -389,18 +389,18 @@
       "Portugal",
       "Sweden"
     ],
-    "explanation": "France won the men’s World Cup in 2018. This question refers to that edition, not the current champions.",
+    "explanation": "Kylian Mbappé was 19 when he scored in France’s 4–2 win in Moscow.",
     "hint": "Its capital is Paris.",
     "category": "world",
     "difficulty": "starter",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_final",
     "era": "2018",
     "premium": false,
     "aliases": []
   },
   {
     "id": "world-2022",
-    "prompt": "Who won the 2022 men’s World Cup?",
+    "prompt": "Which team still won the World Cup after conceding a hat-trick to Kylian Mbappé in the final?",
     "answer": "Argentina",
     "options": [
       "Argentina",
@@ -408,18 +408,18 @@
       "Sweden",
       "Japan"
     ],
-    "explanation": "Argentina won the men’s World Cup in 2022. This question refers to that edition, not the current champions.",
+    "explanation": "Argentina and France finished 3–3. Gonzalo Montiel scored the winning penalty.",
     "hint": "A South American country whose capital is Buenos Aires.",
     "category": "world",
     "difficulty": "starter",
-    "source": "https://www.archives.fifa.com/fifa_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
     "era": "2022",
     "premium": false,
     "aliases": []
   },
   {
     "id": "women-1991",
-    "prompt": "Which country won the 1991 Women’s World Cup?",
+    "prompt": "Michelle Akers scored both goals for the first Women’s World Cup champions. Who were they?",
     "answer": "United States",
     "options": [
       "United States",
@@ -427,18 +427,18 @@
       "Germany",
       "Japan"
     ],
-    "explanation": "United States became Women’s World Cup champions in 1991.",
+    "explanation": "The United States beat Norway 2–1. Akers scored the winner with just two minutes left.",
     "hint": "Its national flag features stars and stripes.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_womens_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1991_FIFA_Women%27s_World_Cup_final",
     "era": "1991",
     "premium": false,
     "aliases": []
   },
   {
     "id": "women-1995",
-    "prompt": "Which country won the 1995 Women’s World Cup?",
+    "prompt": "Which team lost the first Women’s World Cup final, then came back to lift the trophy in 1995?",
     "answer": "Norway",
     "options": [
       "Norway",
@@ -446,18 +446,18 @@
       "Japan",
       "Spain"
     ],
-    "explanation": "Norway became Women’s World Cup champions in 1995.",
+    "explanation": "Norway beat Germany 2–0 in Sweden. Both goals came just before half-time.",
     "hint": "Its capital is Oslo.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_womens_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1995_FIFA_Women%27s_World_Cup_final",
     "era": "1995",
     "premium": false,
     "aliases": []
   },
   {
     "id": "women-1999",
-    "prompt": "Which country won the 1999 Women’s World Cup?",
+    "prompt": "A packed Rose Bowl watched Brandi Chastain take the last penalty in 1999. Which team celebrated?",
     "answer": "United States",
     "options": [
       "United States",
@@ -465,18 +465,18 @@
       "Spain",
       "England"
     ],
-    "explanation": "United States became Women’s World Cup champions in 1999.",
+    "explanation": "The United States beat China 5–4 on penalties. Neither team scored in open play.",
     "hint": "Its national flag features stars and stripes.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_womens_world_cup",
+    "source": "https://en.wikipedia.org/wiki/1999_FIFA_Women%27s_World_Cup_final",
     "era": "1999",
     "premium": false,
     "aliases": []
   },
   {
     "id": "women-2003",
-    "prompt": "Which country won the 2003 Women’s World Cup?",
+    "prompt": "A header ended the 2003 Women’s World Cup final instantly. Who won with that golden goal?",
     "answer": "Germany",
     "options": [
       "Germany",
@@ -484,18 +484,18 @@
       "England",
       "Sweden"
     ],
-    "explanation": "Germany became Women’s World Cup champions in 2003.",
+    "explanation": "Nia Künzer made it 2–1 to Germany against Sweden. Under the golden goal rule the first goal in extra time ended the game.",
     "hint": "Its capital is Berlin.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_womens_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2003_FIFA_Women%27s_World_Cup_final",
     "era": "2003",
     "premium": false,
     "aliases": []
   },
   {
     "id": "women-2007",
-    "prompt": "Which country won the 2007 Women’s World Cup?",
+    "prompt": "Six games, six clean sheets. Which team kept every opponent out at the 2007 Women’s World Cup?",
     "answer": "Germany",
     "options": [
       "Germany",
@@ -503,18 +503,18 @@
       "Sweden",
       "Brazil"
     ],
-    "explanation": "Germany became Women’s World Cup champions in 2007.",
+    "explanation": "Germany beat Brazil 2–0 in the final. Keeper Nadine Angerer even saved a Marta penalty.",
     "hint": "Its capital is Berlin.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_womens_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2007_FIFA_Women%27s_World_Cup_final",
     "era": "2007",
     "premium": false,
     "aliases": []
   },
   {
     "id": "women-2011",
-    "prompt": "Which country won the 2011 Women’s World Cup?",
+    "prompt": "Twice behind, twice level. Who beat the United States on penalties in the 2011 Women’s World Cup final?",
     "answer": "Japan",
     "options": [
       "Japan",
@@ -522,18 +522,18 @@
       "Brazil",
       "United States"
     ],
-    "explanation": "Japan became Women’s World Cup champions in 2011.",
+    "explanation": "Homare Sawa flicked in the late equaliser for Japan. They won the shootout 3–1.",
     "hint": "Its capital is Tokyo.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.archives.fifa.com/fifa_womens_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2011_FIFA_Women%27s_World_Cup_final",
     "era": "2011",
     "premium": false,
     "aliases": []
   },
   {
     "id": "women-2015",
-    "prompt": "Which country won the 2015 Women’s World Cup?",
+    "prompt": "Carli Lloyd scored a hat-trick in the first 16 minutes of the 2015 final. Who lifted the trophy?",
     "answer": "United States",
     "options": [
       "United States",
@@ -541,18 +541,18 @@
       "Norway",
       "Germany"
     ],
-    "explanation": "United States became Women’s World Cup champions in 2015.",
+    "explanation": "The United States beat Japan 5–2. Lloyd’s third goal came from near the halfway line.",
     "hint": "Its national flag features stars and stripes.",
     "category": "world",
     "difficulty": "starter",
-    "source": "https://www.archives.fifa.com/fifa_womens_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2015_FIFA_Women%27s_World_Cup_final",
     "era": "2015",
     "premium": false,
     "aliases": []
   },
   {
     "id": "women-2019",
-    "prompt": "Which country won the 2019 Women’s World Cup?",
+    "prompt": "A penalty and a long solo run settled the 2019 Women’s World Cup final. Who beat the Netherlands?",
     "answer": "United States",
     "options": [
       "United States",
@@ -560,18 +560,18 @@
       "Germany",
       "Japan"
     ],
-    "explanation": "United States became Women’s World Cup champions in 2019.",
+    "explanation": "Megan Rapinoe scored from the spot and Rose Lavelle made it 2–0 for the United States.",
     "hint": "Its national flag features stars and stripes.",
     "category": "world",
     "difficulty": "starter",
-    "source": "https://www.archives.fifa.com/fifa_womens_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2019_FIFA_Women%27s_World_Cup_final",
     "era": "2019",
     "premium": false,
     "aliases": []
   },
   {
     "id": "women-2023",
-    "prompt": "Which country won the 2023 Women’s World Cup?",
+    "prompt": "Captain Olga Carmona scored the only goal in Sydney in 2023. Who won their first Women’s World Cup?",
     "answer": "Spain",
     "options": [
       "Spain",
@@ -579,18 +579,18 @@
       "Germany",
       "Japan"
     ],
-    "explanation": "Spain became Women’s World Cup champions in 2023.",
+    "explanation": "Spain beat England 1–0. Carmona had also scored the winner in the semi-final against Sweden.",
     "hint": "Its capital is Madrid.",
     "category": "world",
     "difficulty": "starter",
-    "source": "https://www.archives.fifa.com/fifa_womens_world_cup",
+    "source": "https://en.wikipedia.org/wiki/2023_FIFA_Women%27s_World_Cup_final",
     "era": "2023",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-1960",
-    "prompt": "Who won the men’s EURO 1960 tournament?",
+    "prompt": "Which team beat Yugoslavia in extra time to win the very first men’s European Championship?",
     "answer": "Soviet Union",
     "options": [
       "Soviet Union",
@@ -598,18 +598,18 @@
       "Italy",
       "France"
     ],
-    "explanation": "Soviet Union won EURO 1960.",
+    "explanation": "Viktor Ponedelnik headed the Soviet Union to a 2–1 win in Paris in 1960.",
     "hint": "A former federation whose capital was Moscow.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/1960/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1960_final",
     "era": "EURO 1960",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-1964",
-    "prompt": "Who won the men’s EURO 1964 tournament?",
+    "prompt": "The defending champions lost the 1964 EURO final in Madrid. Who took their crown?",
     "answer": "Spain",
     "options": [
       "Spain",
@@ -617,18 +617,18 @@
       "Netherlands",
       "Denmark"
     ],
-    "explanation": "Spain won EURO 1964.",
+    "explanation": "Marcelino’s late header gave Spain a 2–1 victory over the Soviet Union.",
     "hint": "Its capital is Madrid.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/1964/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1964_final",
     "era": "EURO 1964",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-1968",
-    "prompt": "Who won the men’s EURO 1968 tournament?",
+    "prompt": "A 1–1 draw, then another final two days later. Who won the EURO 1968 replay?",
     "answer": "Italy",
     "options": [
       "Italy",
@@ -636,18 +636,18 @@
       "Denmark",
       "Germany"
     ],
-    "explanation": "Italy won EURO 1968.",
+    "explanation": "Italy beat Yugoslavia 2–0 in Rome. Both goals came in the first half.",
     "hint": "Its capital is Rome.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/1968/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1968_final",
     "era": "EURO 1968",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-1972",
-    "prompt": "Who won the men’s EURO 1972 tournament?",
+    "prompt": "Gerd Müller scored twice in the EURO 1972 final. Which team won 3–0?",
     "answer": "West Germany",
     "options": [
       "West Germany",
@@ -655,18 +655,18 @@
       "Denmark",
       "Greece"
     ],
-    "explanation": "West Germany won EURO 1972.",
+    "explanation": "West Germany beat the Soviet Union in Brussels. Müller scored four of their five goals at the finals.",
     "hint": "The team represented the western German state.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/1972/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1972_final",
     "era": "EURO 1972",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-1976",
-    "prompt": "Who won the men’s EURO 1976 tournament?",
+    "prompt": "A cheeky chip down the middle decided EURO 1976. Who did Antonín Panenka win it for?",
     "answer": "Czechoslovakia",
     "options": [
       "Czechoslovakia",
@@ -674,18 +674,18 @@
       "Germany",
       "Greece"
     ],
-    "explanation": "Czechoslovakia won EURO 1976.",
+    "explanation": "Czechoslovakia beat West Germany on penalties. Players still call that kind of chip a Panenka.",
     "hint": "A former country that included today’s Czechia and Slovakia.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/1976/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1976_final",
     "era": "EURO 1976",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-1980",
-    "prompt": "Who won the men’s EURO 1980 tournament?",
+    "prompt": "Who won EURO 1980 with an 88th-minute header against Belgium?",
     "answer": "West Germany",
     "options": [
       "West Germany",
@@ -693,18 +693,18 @@
       "Portugal",
       "Spain"
     ],
-    "explanation": "West Germany won EURO 1980.",
+    "explanation": "Horst Hrubesch scored both goals in West Germany’s 2–1 win in Rome.",
     "hint": "The team represented the western German state.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/1980/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1980_final",
     "era": "EURO 1980",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-1984",
-    "prompt": "Who won the men’s EURO 1984 tournament?",
+    "prompt": "Which hosts did Michel Platini lead to the EURO title with nine goals in five games?",
     "answer": "France",
     "options": [
       "France",
@@ -712,18 +712,18 @@
       "Spain",
       "Italy"
     ],
-    "explanation": "France won EURO 1984.",
+    "explanation": "Platini opened the scoring in the final as France beat Spain 2–0 in Paris.",
     "hint": "Its capital is Paris.",
     "category": "world",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/1984/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1984_final",
     "era": "EURO 1984",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-1988",
-    "prompt": "Who won the men’s EURO 1988 tournament?",
+    "prompt": "Marco van Basten volleyed in from an almost impossible angle in 1988. Which team won the title?",
     "answer": "Netherlands",
     "options": [
       "Netherlands",
@@ -731,18 +731,18 @@
       "Italy",
       "France"
     ],
-    "explanation": "Netherlands won EURO 1988.",
+    "explanation": "The Netherlands beat the Soviet Union 2–0. Ruud Gullit scored the opener.",
     "hint": "Its fans are famous for wearing orange.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/1988/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1988_final",
     "era": "EURO 1988",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-1992",
-    "prompt": "Who won the men’s EURO 1992 tournament?",
+    "prompt": "They were called in to replace Yugoslavia and ended up champions. Which team stunned Europe in 1992?",
     "answer": "Denmark",
     "options": [
       "Denmark",
@@ -750,18 +750,18 @@
       "France",
       "Netherlands"
     ],
-    "explanation": "Denmark won EURO 1992.",
+    "explanation": "Denmark beat Germany 2–0 in Gothenburg. They had less than two weeks to prepare.",
     "hint": "Its capital is Copenhagen.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/1992/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1992_final",
     "era": "EURO 1992",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-1996",
-    "prompt": "Who won the men’s EURO 1996 tournament?",
+    "prompt": "A substitute scored twice at Wembley, including a golden goal. Which country won EURO 1996?",
     "answer": "Germany",
     "options": [
       "Germany",
@@ -769,18 +769,18 @@
       "Netherlands",
       "Denmark"
     ],
-    "explanation": "Germany won EURO 1996.",
+    "explanation": "Oliver Bierhoff came off the bench to give Germany a 2–1 win over the Czech Republic.",
     "hint": "Its capital is Berlin.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/1996/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1996_final",
     "era": "EURO 1996",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-2000",
-    "prompt": "Who won the men’s EURO 2000 tournament?",
+    "prompt": "Italy were seconds from glory in 2000. Who equalised in stoppage time and won with a golden goal?",
     "answer": "France",
     "options": [
       "France",
@@ -788,18 +788,18 @@
       "Germany",
       "Greece"
     ],
-    "explanation": "France won EURO 2000.",
+    "explanation": "Sylvain Wiltord rescued France and David Trezeguet volleyed in the winner in extra time.",
     "hint": "Its capital is Paris.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/2000/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2000_final",
     "era": "EURO 2000",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-2004",
-    "prompt": "Who won the men’s EURO 2004 tournament?",
+    "prompt": "Portugal lost to the same opponent in the opening match and the final of EURO 2004. Which team beat them twice?",
     "answer": "Greece",
     "options": [
       "Greece",
@@ -807,18 +807,18 @@
       "Germany",
       "Portugal"
     ],
-    "explanation": "Greece won EURO 2004.",
+    "explanation": "Angelos Charisteas headed Greece to a 1–0 victory in Lisbon. It was their first European title.",
     "hint": "Its capital is Athens.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/2004/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final",
     "era": "EURO 2004",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-2008",
-    "prompt": "Who won the men’s EURO 2008 tournament?",
+    "prompt": "Fernando Torres raced past the defence and lifted the ball over Jens Lehmann. Who won EURO 2008?",
     "answer": "Spain",
     "options": [
       "Spain",
@@ -826,18 +826,18 @@
       "Portugal",
       "Italy"
     ],
-    "explanation": "Spain won EURO 2008.",
+    "explanation": "Torres scored the only goal for Spain against Germany in Vienna.",
     "hint": "Its capital is Madrid.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/2008/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_final",
     "era": "EURO 2008",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-2012",
-    "prompt": "Who won the men’s EURO 2012 tournament?",
+    "prompt": "Which country became the first to retain the men’s EURO title, scoring four in the 2012 final?",
     "answer": "Spain",
     "options": [
       "Spain",
@@ -845,18 +845,18 @@
       "Italy",
       "France"
     ],
-    "explanation": "Spain won EURO 2012.",
+    "explanation": "Spain beat Italy 4–0. David Silva, Jordi Alba, Fernando Torres and Juan Mata all scored.",
     "hint": "Its capital is Madrid.",
     "category": "world",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/2012/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2012_final",
     "era": "EURO 2012",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-2016",
-    "prompt": "Who won the men’s EURO 2016 tournament?",
+    "prompt": "Their captain went off injured early in the final. Which team still beat hosts France in 2016?",
     "answer": "Portugal",
     "options": [
       "Portugal",
@@ -864,18 +864,18 @@
       "Italy",
       "France"
     ],
-    "explanation": "Portugal won EURO 2016.",
+    "explanation": "Éder fired in from outside the box in extra time. Portugal won their first EURO title.",
     "hint": "Its capital is Lisbon.",
     "category": "world",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/2016/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2016_final",
     "era": "EURO 2016",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-2020",
-    "prompt": "Who won the men’s EURO 2020 tournament?",
+    "prompt": "England scored inside two minutes at Wembley. Which country came back to win EURO 2020?",
     "answer": "Italy",
     "options": [
       "Italy",
@@ -883,18 +883,18 @@
       "Netherlands",
       "Denmark"
     ],
-    "explanation": "Italy won EURO 2020. The 2020 edition was played in 2021.",
+    "explanation": "Leonardo Bonucci equalised for Italy. The final was played in 2021 and ended in a shootout.",
     "hint": "Its capital is Rome.",
     "category": "world",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/2020/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2020_final",
     "era": "EURO 2020",
     "premium": false,
     "aliases": []
   },
   {
     "id": "euro-2024",
-    "prompt": "Who won the men’s EURO 2024 tournament?",
+    "prompt": "Mikel Oyarzabal slid in to finish a low cross in the 86th minute. Which team won EURO 2024?",
     "answer": "Spain",
     "options": [
       "Spain",
@@ -902,18 +902,18 @@
       "Denmark",
       "Germany"
     ],
-    "explanation": "Spain won EURO 2024.",
+    "explanation": "Spain beat England 2–1 in Berlin. Nico Williams had scored the opener.",
     "hint": "Its capital is Madrid.",
     "category": "world",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefaeuro/history/seasons/2024/",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_final",
     "era": "EURO 2024",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2000",
-    "prompt": "Which club won the men’s Champions League final in 2000?",
+    "prompt": "Who beat Valencia in the first Champions League final between two Spanish sides?",
     "answer": "Real Madrid",
     "options": [
       "Real Madrid",
@@ -921,18 +921,18 @@
       "Bayern Munich",
       "Liverpool"
     ],
-    "explanation": "Real Madrid won the 2000 final, at the end of the 1999/00 season.",
+    "explanation": "Real Madrid won 3–0 in Paris. Raúl ran from inside his own half for the last goal.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/1999/",
+    "source": "https://en.wikipedia.org/wiki/2000_UEFA_Champions_League_final",
     "era": "1999/00",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2001",
-    "prompt": "Which club won the men’s Champions League final in 2001?",
+    "prompt": "Which club won the 2001 Champions League after Oliver Kahn saved three penalties in the shootout?",
     "answer": "Bayern Munich",
     "options": [
       "Bayern Munich",
@@ -940,18 +940,18 @@
       "Liverpool",
       "Barcelona"
     ],
-    "explanation": "Bayern Munich won the 2001 final, at the end of the 2000/01 season.",
+    "explanation": "Bayern Munich beat Valencia. All the goals in the match and the shootout came from penalties.",
     "hint": "This club is based in Germany.",
     "category": "clubs",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2000/",
+    "source": "https://en.wikipedia.org/wiki/2001_UEFA_Champions_League_final",
     "era": "2000/01",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2002",
-    "prompt": "Which club won the men’s Champions League final in 2002?",
+    "prompt": "A high cross dropped onto Zidane’s left boot in Glasgow. Which club won the Champions League with his volley?",
     "answer": "Real Madrid",
     "options": [
       "Real Madrid",
@@ -959,18 +959,18 @@
       "Barcelona",
       "Manchester United"
     ],
-    "explanation": "Real Madrid won the 2002 final, at the end of the 2001/02 season.",
+    "explanation": "Real Madrid beat Bayer Leverkusen 2–1. Roberto Carlos supplied the looping cross.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2001/",
+    "source": "https://en.wikipedia.org/wiki/2002_UEFA_Champions_League_final",
     "era": "2001/02",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2003",
-    "prompt": "Which club won the men’s Champions League final in 2003?",
+    "prompt": "The first all-Italian Champions League final ended 0–0. Who beat Juventus on penalties at Old Trafford?",
     "answer": "AC Milan",
     "options": [
       "AC Milan",
@@ -978,18 +978,18 @@
       "Manchester United",
       "Chelsea"
     ],
-    "explanation": "AC Milan won the 2003 final, at the end of the 2002/03 season.",
+    "explanation": "Andriy Shevchenko calmly rolled in the decisive kick for AC Milan in 2003.",
     "hint": "This club is based in Italy.",
     "category": "clubs",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2002/",
+    "source": "https://en.wikipedia.org/wiki/2003_UEFA_Champions_League_final",
     "era": "2002/03",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2004",
-    "prompt": "Which club won the men’s Champions League final in 2004?",
+    "prompt": "Which team did José Mourinho lead to a 3–0 win over Monaco in the 2004 final?",
     "answer": "Porto",
     "options": [
       "Porto",
@@ -997,18 +997,18 @@
       "Manchester United",
       "Chelsea"
     ],
-    "explanation": "Porto won the 2004 final, at the end of the 2003/04 season.",
+    "explanation": "Porto followed their 2003 UEFA Cup win with the Champions League a year later.",
     "hint": "This club is based in Portugal.",
     "category": "clubs",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2003/",
+    "source": "https://en.wikipedia.org/wiki/2004_UEFA_Champions_League_final",
     "era": "2003/04",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2005",
-    "prompt": "Which club won the men’s Champions League final in 2005?",
+    "prompt": "Three down at half-time in Istanbul. Which club scored three in six minutes and won on penalties?",
     "answer": "Liverpool",
     "options": [
       "Liverpool",
@@ -1016,18 +1016,18 @@
       "Inter Milan",
       "Porto"
     ],
-    "explanation": "Liverpool won the 2005 final, at the end of the 2004/05 season.",
+    "explanation": "Steven Gerrard started Liverpool’s comeback against AC Milan. Jerzy Dudek saved the last penalty.",
     "hint": "This club is based in England.",
     "category": "clubs",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2004/",
+    "source": "https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final",
     "era": "2004/05",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2006",
-    "prompt": "Which club won the men’s Champions League final in 2006?",
+    "prompt": "Arsenal held the lead with ten men in Paris. Who scored twice near the end to win the 2006 final?",
     "answer": "Barcelona",
     "options": [
       "Barcelona",
@@ -1035,18 +1035,18 @@
       "Porto",
       "Ajax"
     ],
-    "explanation": "Barcelona won the 2006 final, at the end of the 2005/06 season.",
+    "explanation": "Samuel Eto’o levelled for Barcelona. Juliano Belletti scored the winner four minutes later.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2005/",
+    "source": "https://en.wikipedia.org/wiki/2006_UEFA_Champions_League_final",
     "era": "2005/06",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2007",
-    "prompt": "Which club won the men’s Champions League final in 2007?",
+    "prompt": "Who got revenge for Istanbul by beating Liverpool in Athens two years later?",
     "answer": "AC Milan",
     "options": [
       "AC Milan",
@@ -1054,18 +1054,18 @@
       "Ajax",
       "Juventus"
     ],
-    "explanation": "AC Milan won the 2007 final, at the end of the 2006/07 season.",
+    "explanation": "Filippo Inzaghi scored both goals in AC Milan’s 2–1 win in 2007.",
     "hint": "This club is based in Italy.",
     "category": "clubs",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2006/",
+    "source": "https://en.wikipedia.org/wiki/2007_UEFA_Champions_League_final",
     "era": "2006/07",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2008",
-    "prompt": "Which club won the men’s Champions League final in 2008?",
+    "prompt": "A rainy night in Moscow. Which side beat Chelsea in the first all-English Champions League final?",
     "answer": "Manchester United",
     "options": [
       "Manchester United",
@@ -1073,11 +1073,11 @@
       "Juventus",
       "Borussia Dortmund"
     ],
-    "explanation": "Manchester United won the 2008 final, at the end of the 2007/08 season.",
+    "explanation": "Manchester United won the shootout 6–5 after Edwin van der Sar stopped Nicolas Anelka’s kick.",
     "hint": "This club is based in England.",
     "category": "clubs",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2007/",
+    "source": "https://en.wikipedia.org/wiki/2008_UEFA_Champions_League_final",
     "era": "2007/08",
     "premium": false,
     "aliases": [
@@ -1087,7 +1087,7 @@
   },
   {
     "id": "clubs-2009",
-    "prompt": "Which club won the men’s Champions League final in 2009?",
+    "prompt": "A rare Messi header helped which team complete a treble in Rome in 2009?",
     "answer": "Barcelona",
     "options": [
       "Barcelona",
@@ -1095,18 +1095,18 @@
       "Borussia Dortmund",
       "Manchester City"
     ],
-    "explanation": "Barcelona won the 2009 final, at the end of the 2008/09 season.",
+    "explanation": "Samuel Eto’o scored first and Messi headed in the second for Barcelona against Manchester United.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2008/",
+    "source": "https://en.wikipedia.org/wiki/2009_UEFA_Champions_League_final",
     "era": "2008/09",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2010",
-    "prompt": "Which club won the men’s Champions League final in 2010?",
+    "prompt": "Diego Milito scored both goals in the 2010 final. Which club completed an Italian treble that night?",
     "answer": "Inter Milan",
     "options": [
       "Inter Milan",
@@ -1114,18 +1114,18 @@
       "Manchester City",
       "Real Madrid"
     ],
-    "explanation": "Inter Milan won the 2010 final, at the end of the 2009/10 season.",
+    "explanation": "Inter Milan beat Bayern Munich 2–0 after winning Serie A and the Coppa Italia.",
     "hint": "This club is based in Italy.",
     "category": "clubs",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2009/",
+    "source": "https://en.wikipedia.org/wiki/2010_UEFA_Champions_League_final",
     "era": "2009/10",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2011",
-    "prompt": "Which club won the men’s Champions League final in 2011?",
+    "prompt": "Pedro, Messi and David Villa all scored at Wembley. Who beat Manchester United in 2011?",
     "answer": "Barcelona",
     "options": [
       "Barcelona",
@@ -1133,18 +1133,18 @@
       "Real Madrid",
       "AC Milan"
     ],
-    "explanation": "Barcelona won the 2011 final, at the end of the 2010/11 season.",
+    "explanation": "Barcelona won 3–1. Wayne Rooney had briefly brought United level.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2010/",
+    "source": "https://en.wikipedia.org/wiki/2011_UEFA_Champions_League_final",
     "era": "2010/11",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2012",
-    "prompt": "Which club won the men’s Champions League final in 2012?",
+    "prompt": "Which side beat Bayern in their own stadium to lift the Champions League for the first time?",
     "answer": "Chelsea",
     "options": [
       "Chelsea",
@@ -1152,18 +1152,18 @@
       "AC Milan",
       "Bayern Munich"
     ],
-    "explanation": "Chelsea won the 2012 final, at the end of the 2011/12 season.",
+    "explanation": "Didier Drogba headed Chelsea level in the 88th minute, then scored the winning penalty.",
     "hint": "This club is based in England.",
     "category": "clubs",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2011/",
+    "source": "https://en.wikipedia.org/wiki/2012_UEFA_Champions_League_final",
     "era": "2011/12",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2013",
-    "prompt": "Which club won the men’s Champions League final in 2013?",
+    "prompt": "A late Arjen Robben finish settled an all-German final at Wembley. Which team lifted the cup?",
     "answer": "Bayern Munich",
     "options": [
       "Bayern Munich",
@@ -1171,18 +1171,18 @@
       "Liverpool",
       "Barcelona"
     ],
-    "explanation": "Bayern Munich won the 2013 final, at the end of the 2012/13 season.",
+    "explanation": "Bayern Munich beat Borussia Dortmund 2–1 in 2013. Robben had also set up the first goal.",
     "hint": "This club is based in Germany.",
     "category": "clubs",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2012/",
+    "source": "https://en.wikipedia.org/wiki/2013_UEFA_Champions_League_final",
     "era": "2012/13",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2014",
-    "prompt": "Which club won the men’s Champions League final in 2014?",
+    "prompt": "Which team were seconds from defeat before Sergio Ramos headed them back into the 2014 final?",
     "answer": "Real Madrid",
     "options": [
       "Real Madrid",
@@ -1190,18 +1190,18 @@
       "Barcelona",
       "Manchester United"
     ],
-    "explanation": "Real Madrid won the 2014 final, at the end of the 2013/14 season.",
+    "explanation": "Real Madrid equalised in stoppage time against Atlético and scored three more in extra time.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2013/",
+    "source": "https://en.wikipedia.org/wiki/2014_UEFA_Champions_League_final",
     "era": "2013/14",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2015",
-    "prompt": "Which club won the men’s Champions League final in 2015?",
+    "prompt": "Which team beat Juventus in Berlin thanks to goals from Rakitić, Suárez and Neymar?",
     "answer": "Barcelona",
     "options": [
       "Barcelona",
@@ -1209,18 +1209,18 @@
       "Manchester United",
       "Chelsea"
     ],
-    "explanation": "Barcelona won the 2015 final, at the end of the 2014/15 season.",
+    "explanation": "Barcelona won 3–1 in 2015. Neymar scored with the last kick of the match.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "fan",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2014/",
+    "source": "https://en.wikipedia.org/wiki/2015_UEFA_Champions_League_final",
     "era": "2014/15",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2016",
-    "prompt": "Which club won the men’s Champions League final in 2016?",
+    "prompt": "Which team won a derby on penalties at San Siro to take the 2016 European title?",
     "answer": "Real Madrid",
     "options": [
       "Real Madrid",
@@ -1228,18 +1228,18 @@
       "Chelsea",
       "Inter Milan"
     ],
-    "explanation": "Real Madrid won the 2016 final, at the end of the 2015/16 season.",
+    "explanation": "Real Madrid beat Atlético Madrid. Cristiano Ronaldo took the final kick of the shootout.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2015/",
+    "source": "https://en.wikipedia.org/wiki/2016_UEFA_Champions_League_final",
     "era": "2015/16",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2017",
-    "prompt": "Which club won the men’s Champions League final in 2017?",
+    "prompt": "Which club beat Juventus in Cardiff to become the first to retain the trophy in the Champions League era?",
     "answer": "Real Madrid",
     "options": [
       "Real Madrid",
@@ -1247,18 +1247,18 @@
       "Inter Milan",
       "Porto"
     ],
-    "explanation": "Real Madrid won the 2017 final, at the end of the 2016/17 season.",
+    "explanation": "Real Madrid won 4–1 in 2017. Cristiano Ronaldo scored twice.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2016/",
+    "source": "https://en.wikipedia.org/wiki/2017_UEFA_Champions_League_final",
     "era": "2016/17",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2018",
-    "prompt": "Which club won the men’s Champions League final in 2018?",
+    "prompt": "Gareth Bale came off the bench to score a bicycle kick in Kyiv. Which club beat Liverpool that night?",
     "answer": "Real Madrid",
     "options": [
       "Real Madrid",
@@ -1266,18 +1266,18 @@
       "Porto",
       "Ajax"
     ],
-    "explanation": "Real Madrid won the 2018 final, at the end of the 2017/18 season.",
+    "explanation": "Bale scored twice as Real Madrid won 3–1 for their third European title in a row.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2017/",
+    "source": "https://en.wikipedia.org/wiki/2018_UEFA_Champions_League_final",
     "era": "2017/18",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2019",
-    "prompt": "Which club won the men’s Champions League final in 2019?",
+    "prompt": "Who scored in the second and 87th minutes to beat Tottenham in Madrid in 2019?",
     "answer": "Liverpool",
     "options": [
       "Liverpool",
@@ -1285,18 +1285,18 @@
       "Ajax",
       "Juventus"
     ],
-    "explanation": "Liverpool won the 2019 final, at the end of the 2018/19 season.",
+    "explanation": "Liverpool scored through Mohamed Salah from the spot and Divock Origi late on.",
     "hint": "This club is based in England.",
     "category": "clubs",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2018/",
+    "source": "https://en.wikipedia.org/wiki/2019_UEFA_Champions_League_final",
     "era": "2018/19",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2020",
-    "prompt": "Which club won the men’s Champions League final in 2020?",
+    "prompt": "Kingsley Coman headed the winner against his former club PSG. Who took the trophy in Lisbon?",
     "answer": "Bayern Munich",
     "options": [
       "Bayern Munich",
@@ -1304,18 +1304,18 @@
       "Juventus",
       "Borussia Dortmund"
     ],
-    "explanation": "Bayern Munich won the 2020 final, at the end of the 2019/20 season.",
+    "explanation": "Bayern Munich won the 2020 final 1–0. Coman met a cross from Joshua Kimmich.",
     "hint": "This club is based in Germany.",
     "category": "clubs",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2019/",
+    "source": "https://en.wikipedia.org/wiki/2020_UEFA_Champions_League_final",
     "era": "2019/20",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2021",
-    "prompt": "Which club won the men’s Champions League final in 2021?",
+    "prompt": "Kai Havertz rounded the keeper to score the only goal in Porto. Which team beat Manchester City?",
     "answer": "Chelsea",
     "options": [
       "Chelsea",
@@ -1323,18 +1323,18 @@
       "Borussia Dortmund",
       "Manchester City"
     ],
-    "explanation": "Chelsea won the 2021 final, at the end of the 2020/21 season.",
+    "explanation": "Chelsea won the 2021 final after Mason Mount’s through ball sent Havertz clear.",
     "hint": "This club is based in England.",
     "category": "clubs",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2020/",
+    "source": "https://en.wikipedia.org/wiki/2021_UEFA_Champions_League_final",
     "era": "2020/21",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2022",
-    "prompt": "Which club won the men’s Champions League final in 2022?",
+    "prompt": "Thibaut Courtois kept Liverpool out in Paris. Who won the 2022 final thanks to a Vinícius Júnior finish?",
     "answer": "Real Madrid",
     "options": [
       "Real Madrid",
@@ -1342,18 +1342,18 @@
       "Manchester City",
       "AC Milan"
     ],
-    "explanation": "Real Madrid won the 2022 final, at the end of the 2021/22 season.",
+    "explanation": "Real Madrid won 1–0. Vinícius Júnior arrived at the far post to meet Federico Valverde’s ball.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2021/",
+    "source": "https://en.wikipedia.org/wiki/2022_UEFA_Champions_League_final",
     "era": "2021/22",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2023",
-    "prompt": "Which club won the men’s Champions League final in 2023?",
+    "prompt": "Rodri found the net in Istanbul to seal a treble. Which club became European champions for the first time?",
     "answer": "Manchester City",
     "options": [
       "Manchester City",
@@ -1361,18 +1361,18 @@
       "Real Madrid",
       "AC Milan"
     ],
-    "explanation": "Manchester City won the 2023 final, at the end of the 2022/23 season.",
+    "explanation": "Manchester City beat Inter Milan 1–0 in 2023, adding to their Premier League and FA Cup wins.",
     "hint": "This club is based in England.",
     "category": "clubs",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2022/",
+    "source": "https://en.wikipedia.org/wiki/2023_UEFA_Champions_League_final",
     "era": "2022/23",
     "premium": false,
     "aliases": []
   },
   {
     "id": "clubs-2024",
-    "prompt": "Which club won the men’s Champions League final in 2024?",
+    "prompt": "Which team won its 15th European Cup after a goalless first half against Dortmund at Wembley?",
     "answer": "Real Madrid",
     "options": [
       "Real Madrid",
@@ -1380,11 +1380,11 @@
       "Bayern Munich",
       "Liverpool"
     ],
-    "explanation": "Real Madrid won the 2024 final, at the end of the 2023/24 season.",
+    "explanation": "Dani Carvajal headed Real Madrid ahead in 2024. Vinícius Júnior added the second.",
     "hint": "This club is based in Spain.",
     "category": "clubs",
     "difficulty": "starter",
-    "source": "https://www.uefa.com/uefachampionsleague/history/seasons/2023/",
+    "source": "https://en.wikipedia.org/wiki/2024_UEFA_Champions_League_final",
     "era": "2023/24",
     "premium": false,
     "aliases": []
@@ -1627,11 +1627,11 @@
       "Thierry Henry",
       "Zinedine Zidane"
     ],
-    "explanation": "Lionel Messi represents Argentina. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "His two goals in the final helped Argentina lift the trophy after a 36-year wait.",
     "hint": "This player represents Argentina.",
     "category": "players",
     "difficulty": "starter",
-    "source": "https://www.intermiamicf.com/players/lionel-messi/",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Messi",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1648,11 +1648,11 @@
       "Zinedine Zidane",
       "David Beckham"
     ],
-    "explanation": "Cristiano Ronaldo represents Portugal. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "His header in Moscow was the first of four goals he scored in Champions League finals.",
     "hint": "This player represents Portugal.",
     "category": "players",
     "difficulty": "starter",
-    "source": "https://www.realmadrid.com/en-US/the-club/history/football-legends/cristiano-ronaldo-dos-santos-aveiro",
+    "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1669,11 +1669,11 @@
       "David Beckham",
       "Luka Modrić"
     ],
-    "explanation": "Thierry Henry represents France. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "Arsenal won 26 and drew 12 of their league games in the 2003/04 Invincibles season.",
     "hint": "This player represents France.",
     "category": "players",
     "difficulty": "starter",
-    "source": "https://www.arsenal.com/historic/players/thierry-henry",
+    "source": "https://en.wikipedia.org/wiki/Thierry_Henry",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1690,11 +1690,11 @@
       "Luka Modrić",
       "Didier Drogba"
     ],
-    "explanation": "Zinedine Zidane represents France. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "His two headers helped France beat Brazil. Four years later his volley won the Champions League in Glasgow.",
     "hint": "This player represents France.",
     "category": "players",
     "difficulty": "fan",
-    "source": "https://www.realmadrid.com/en-US/the-club/history/football-legends/zinedine-zidane",
+    "source": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1711,7 +1711,7 @@
       "Didier Drogba",
       "Fernando Torres"
     ],
-    "explanation": "David Beckham represents England. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "David Beckham represented England.",
     "hint": "This player represents England.",
     "category": "players",
     "difficulty": "starter",
@@ -1732,11 +1732,11 @@
       "Fernando Torres",
       "Luis Suárez"
     ],
-    "explanation": "Luka Modrić represents Croatia. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "He won the Ballon d’Or that year too, ending a run of ten awards shared by Messi and Cristiano Ronaldo.",
     "hint": "This player represents Croatia.",
     "category": "players",
     "difficulty": "expert",
-    "source": "https://www.realmadrid.com/en-US/the-club/history/football-legends/luka-modric",
+    "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1753,11 +1753,11 @@
       "Luis Suárez",
       "Mohamed Salah"
     ],
-    "explanation": "Didier Drogba represents Ivory Coast. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "He headed in an 88th-minute corner before slotting the decisive kick past Manuel Neuer.",
     "hint": "This player represents Ivory Coast.",
     "category": "players",
     "difficulty": "fan",
-    "source": "https://www.chelseafc.com/en/didier-drogba",
+    "source": "https://en.wikipedia.org/wiki/Didier_Drogba",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1774,7 +1774,7 @@
       "Mohamed Salah",
       "Sadio Mané"
     ],
-    "explanation": "Fernando Torres represents Spain. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "Fernando Torres represented Spain.",
     "hint": "This player represents Spain.",
     "category": "players",
     "difficulty": "expert",
@@ -1795,7 +1795,7 @@
       "Sadio Mané",
       "Robert Lewandowski"
     ],
-    "explanation": "Luis Suárez represents Uruguay. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "Luis Suárez represented Uruguay.",
     "hint": "This player represents Uruguay.",
     "category": "players",
     "difficulty": "fan",
@@ -1816,11 +1816,11 @@
       "Robert Lewandowski",
       "Lionel Messi"
     ],
-    "explanation": "Mohamed Salah represents Egypt. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "He scored 32 Premier League goals in his first Liverpool season, then won the Champions League in 2019.",
     "hint": "This player represents Egypt.",
     "category": "players",
     "difficulty": "fan",
-    "source": "https://www.liverpoolfc.com/team/mens/player/mohamed-salah",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Salah",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1837,7 +1837,7 @@
       "Lionel Messi",
       "Cristiano Ronaldo"
     ],
-    "explanation": "Sadio Mané represents Senegal. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "Sadio Mané represented Senegal.",
     "hint": "This player represents Senegal.",
     "category": "players",
     "difficulty": "expert",
@@ -1858,11 +1858,11 @@
       "Cristiano Ronaldo",
       "Thierry Henry"
     ],
-    "explanation": "Robert Lewandowski represents Poland. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "His four goals for Dortmund in 2013 included a penalty. They beat Madrid 4–1 that night.",
     "hint": "This player represents Poland.",
     "category": "players",
     "difficulty": "fan",
-    "source": "https://www.fcbarcelona.com/en/football/first-team/players/5109/robert-lewandowski",
+    "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1879,11 +1879,11 @@
       "Aitana Bonmatí",
       "Alex Morgan"
     ],
-    "explanation": "Lucy Bronze represents England. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "She scored with a header in England’s 4–0 semi-final victory over Sweden.",
     "hint": "This player represents England.",
     "category": "players",
     "difficulty": "expert",
-    "source": "https://www.chelseafc.com/en/teams/profile/lucy-bronze",
+    "source": "https://en.wikipedia.org/wiki/Lucy_Bronze",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1900,11 +1900,11 @@
       "Lucy Bronze",
       "Megan Rapinoe"
     ],
-    "explanation": "Alex Morgan represents United States. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "Her winning goal against England in the World Cup semi-final came on her 30th birthday.",
     "hint": "This player represents United States.",
     "category": "players",
     "difficulty": "starter",
-    "source": "https://www.ussoccer.com/players/m/alex-morgan",
+    "source": "https://en.wikipedia.org/wiki/Alex_Morgan",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1921,11 +1921,11 @@
       "Alex Morgan",
       "Marta"
     ],
-    "explanation": "Megan Rapinoe represents United States. The clue describes this player’s historical achievement.",
+    "explanation": "Six goals and three assists helped her win the scoring award on minutes played.",
     "hint": "This player represents United States.",
     "category": "players",
     "difficulty": "expert",
-    "source": "https://www.ussoccer.com/players/r/megan-rapinoe",
+    "source": "https://en.wikipedia.org/wiki/Megan_Rapinoe",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1942,11 +1942,11 @@
       "Megan Rapinoe",
       "Sam Kerr"
     ],
-    "explanation": "Marta represents Brazil. The clue describes this player’s historical achievement.",
+    "explanation": "Her 17 World Cup goals include seven at the 2007 tournament alone.",
     "hint": "This player represents Brazil.",
     "category": "players",
     "difficulty": "starter",
-    "source": "https://www.orlandocitysc.com/pride/players/marta/",
+    "source": "https://en.wikipedia.org/wiki/Marta_(footballer)",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1963,11 +1963,11 @@
       "Marta",
       "Ada Hegerberg"
     ],
-    "explanation": "Sam Kerr represents Australia. These are selected stops in their club career, in order; the path is not a current-club claim.",
+    "explanation": "She scored from long range against England in the 2023 World Cup semi-final in Sydney.",
     "hint": "This player represents Australia.",
     "category": "players",
     "difficulty": "fan",
-    "source": "https://www.chelseafc.com/en/teams/profile/sam-kerr",
+    "source": "https://en.wikipedia.org/wiki/Sam_Kerr",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -1984,11 +1984,11 @@
       "Sam Kerr",
       "Alexia Putellas"
     ],
-    "explanation": "Ada Hegerberg represents Norway. The clue describes this player’s historical achievement.",
+    "explanation": "Her three goals came in just 16 minutes as Lyon beat Barcelona 4–1.",
     "hint": "This player represents Norway.",
     "category": "players",
     "difficulty": "expert",
-    "source": "https://www.uefa.com/womenschampionsleague/news/024c-0e1762cd438a-cf591c14c353-1000--hegerberg-wins-first-women-s-ballon-d-or/",
+    "source": "https://en.wikipedia.org/wiki/Ada_Hegerberg",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -2005,11 +2005,11 @@
       "Ada Hegerberg",
       "Aitana Bonmatí"
     ],
-    "explanation": "Alexia Putellas represents Spain. The clue describes this player’s historical achievement.",
+    "explanation": "She came on in the final minutes of Spain’s 1–0 win over England in Sydney.",
     "hint": "This player represents Spain.",
     "category": "players",
     "difficulty": "expert",
-    "source": "https://www.fcbarcelona.com/en/football/womens-football/players/711855/alexia-putellas",
+    "source": "https://en.wikipedia.org/wiki/Alexia_Putellas",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -2026,11 +2026,11 @@
       "Alexia Putellas",
       "Lucy Bronze"
     ],
-    "explanation": "Aitana Bonmatí represents Spain. The clue describes this player’s historical achievement.",
+    "explanation": "She won the Champions League with Barcelona and the World Cup with Spain in the same summer.",
     "hint": "This player represents Spain.",
     "category": "players",
     "difficulty": "fan",
-    "source": "https://www.fcbarcelona.com/en/football/womens-football/players/711860/aitana-bonmati",
+    "source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
     "era": "Career / achievements through 2024",
     "premium": false,
     "aliases": [
@@ -3092,11 +3092,11 @@
       "Kylian Mbappé",
       "Mohamed Salah"
     ],
-    "explanation": "Lionel Messi has represented Argentina. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His two goals in the final helped Argentina lift the trophy after a 36-year wait.",
     "hint": "International team: Argentina.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_20180626.jpg",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Messi",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3122,11 +3122,11 @@
       "Mohamed Salah",
       "Erling Haaland"
     ],
-    "explanation": "Cristiano Ronaldo has represented Portugal. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His header in Moscow was the first of four goals he scored in Champions League finals.",
     "hint": "International team: Portugal.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_2018.jpg",
+    "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3154,11 +3154,11 @@
       "Erling Haaland",
       "Harry Kane"
     ],
-    "explanation": "Kylian Mbappé has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He scored once in the 2018 final and three times in 2022. Only the first ended in a win.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg",
+    "source": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3183,11 +3183,11 @@
       "Harry Kane",
       "Kevin De Bruyne"
     ],
-    "explanation": "Mohamed Salah has represented Egypt. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He scored 32 Premier League goals in his first Liverpool season, then won the Champions League in 2019.",
     "hint": "International team: Egypt.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_2018.jpg",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Salah",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3213,11 +3213,11 @@
       "Kevin De Bruyne",
       "Luka Modrić"
     ],
-    "explanation": "Erling Haaland has represented Norway. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Norway beat Honduras 12–0 that day. Those nine goals won him the tournament’s Golden Boot.",
     "hint": "International team: Norway.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_2023_(cropped_square).jpg",
+    "source": "https://en.wikipedia.org/wiki/Erling_Haaland",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3242,11 +3242,11 @@
       "Luka Modrić",
       "Robert Lewandowski"
     ],
-    "explanation": "Harry Kane has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Three of his six goals at the 2018 World Cup came in one match against Panama.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Harry_Kane",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3271,11 +3271,11 @@
       "Robert Lewandowski",
       "Vinícius Júnior"
     ],
-    "explanation": "Kevin De Bruyne has represented Belgium. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He reached 20 assists on the last day of the 2019/20 season against Norwich.",
     "hint": "International team: Belgium.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3300,11 +3300,11 @@
       "Vinícius Júnior",
       "Jude Bellingham"
     ],
-    "explanation": "Luka Modrić has represented Croatia. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He won the Ballon d’Or that year too, ending a run of ten awards shared by Messi and Cristiano Ronaldo.",
     "hint": "International team: Croatia.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg",
+    "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3329,11 +3329,11 @@
       "Jude Bellingham",
       "Neymar"
     ],
-    "explanation": "Robert Lewandowski has represented Poland. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His four goals for Dortmund in 2013 included a penalty. They beat Madrid 4–1 that night.",
     "hint": "International team: Poland.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:2019147183134_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0228_-_B70I8527_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3358,7 +3358,7 @@
       "Neymar",
       "Luis Suárez"
     ],
-    "explanation": "Vinícius Júnior has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Vinícius Júnior has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3389,11 +3389,11 @@
       "Luis Suárez",
       "Antoine Griezmann"
     ],
-    "explanation": "Jude Bellingham has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His equaliser came in the fifth minute of stoppage time. Harry Kane won it in extra time.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Jude_Bellingham",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3418,11 +3418,11 @@
       "Chloe Kelly",
       "Alessia Russo"
     ],
-    "explanation": "Aitana Bonmatí has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She won the Champions League with Barcelona and the World Cup with Spain in the same summer.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_240422_214032.jpg",
+    "source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3447,11 +3447,11 @@
       "Alessia Russo",
       "Salma Paralluelo"
     ],
-    "explanation": "Alexia Putellas has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She came on in the final minutes of Spain’s 1–0 win over England in Sydney.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:UWCL_2025-26_Final_C16.jpg",
+    "source": "https://en.wikipedia.org/wiki/Alexia_Putellas",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3476,11 +3476,11 @@
       "Salma Paralluelo",
       "Linda Caicedo"
     ],
-    "explanation": "Sam Kerr has represented Australia. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She scored from long range against England in the 2023 World Cup semi-final in Sydney.",
     "hint": "International team: Australia.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Sam_Kerr_(Women_World_Cup_France_2019).jpg",
+    "source": "https://en.wikipedia.org/wiki/Sam_Kerr",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3505,11 +3505,11 @@
       "Linda Caicedo",
       "Caroline Graham Hansen"
     ],
-    "explanation": "Ada Hegerberg has represented Norway. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Her three goals came in just 16 minutes as Lyon beat Barcelona 4–1.",
     "hint": "International team: Norway.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:AHegerberg.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ada_Hegerberg",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3534,7 +3534,7 @@
       "Caroline Graham Hansen",
       "Mary Earps"
     ],
-    "explanation": "Wendie Renard has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Wendie Renard has represented France.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3563,11 +3563,11 @@
       "Mary Earps",
       "Hannah Hampton"
     ],
-    "explanation": "Lucy Bronze has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She scored with a header in England’s 4–0 semi-final victory over Sweden.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:20250510-Lucy_Bronze_(cropped_-_portrait).jpg",
+    "source": "https://en.wikipedia.org/wiki/Lucy_Bronze",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3592,11 +3592,11 @@
       "Hannah Hampton",
       "Lauren Hemp"
     ],
-    "explanation": "Marta has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Her 17 World Cup goals include seven at the 2007 tournament alone.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:NC_Courage_vs_Orlando_Pride_(Jun_2024)_073_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Marta_(footballer)",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3619,7 +3619,7 @@
       "Petr Čech",
       "Peter Schmeichel"
     ],
-    "explanation": "Ronaldinho has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Ronaldinho has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3646,11 +3646,11 @@
       "Peter Schmeichel",
       "Edwin van der Sar"
     ],
-    "explanation": "Zinedine Zidane has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His two headers helped France beat Brazil. Four years later his volley won the Champions League in Glasgow.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg",
+    "source": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3675,11 +3675,11 @@
       "Edwin van der Sar",
       "Ronaldinho"
     ],
-    "explanation": "Thierry Henry has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Arsenal won 26 and drew 12 of their league games in the 2003/04 Invincibles season.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Thierry_Henry",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3704,11 +3704,11 @@
       "Ronaldinho",
       "Zinedine Zidane"
     ],
-    "explanation": "Didier Drogba has represented Ivory Coast. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He headed in an 88th-minute corner before slotting the decisive kick past Manuel Neuer.",
     "hint": "International team: Ivory Coast.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Didier_Drogba_(2019)_(cropped2).jpg",
+    "source": "https://en.wikipedia.org/wiki/Didier_Drogba",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3733,7 +3733,7 @@
       "Zinedine Zidane",
       "Thierry Henry"
     ],
-    "explanation": "Andrés Iniesta has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Andrés Iniesta has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3762,7 +3762,7 @@
       "Thierry Henry",
       "Didier Drogba"
     ],
-    "explanation": "Gianluigi Buffon has represented Italy. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Gianluigi Buffon has represented Italy.",
     "hint": "International team: Italy.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3791,7 +3791,7 @@
       "Didier Drogba",
       "Andrés Iniesta"
     ],
-    "explanation": "Kaká has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Kaká has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3818,7 +3818,7 @@
       "Toni Kroos",
       "Manuel Neuer"
     ],
-    "explanation": "Neymar has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Neymar has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3848,7 +3848,7 @@
       "Manuel Neuer",
       "Thibaut Courtois"
     ],
-    "explanation": "Luis Suárez has represented Uruguay. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Luis Suárez has represented Uruguay.",
     "hint": "International team: Uruguay.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3877,7 +3877,7 @@
       "Thibaut Courtois",
       "Alisson Becker"
     ],
-    "explanation": "Antoine Griezmann has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Antoine Griezmann has represented France.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3906,7 +3906,7 @@
       "Alisson Becker",
       "Pedri"
     ],
-    "explanation": "Bukayo Saka has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Bukayo Saka has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3935,7 +3935,7 @@
       "Pedri",
       "Jamal Musiala"
     ],
-    "explanation": "Phil Foden has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Phil Foden has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -3964,11 +3964,11 @@
       "Jamal Musiala",
       "Lamine Yamal"
     ],
-    "explanation": "Son Heung-min has represented South Korea. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He and Mohamed Salah finished on 23 league goals each. None of his were penalties.",
     "hint": "International team: South Korea.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:BFA_2023_-2_Heung-Min_Son_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Son_Heung-min",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -3995,7 +3995,7 @@
       "Lamine Yamal",
       "Sergio Ramos"
     ],
-    "explanation": "Sadio Mané has represented Senegal. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Sadio Mané has represented Senegal.",
     "hint": "International team: Senegal.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4024,7 +4024,7 @@
       "Sergio Ramos",
       "Jan Oblak"
     ],
-    "explanation": "Victor Osimhen has represented Nigeria. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Victor Osimhen has represented Nigeria.",
     "hint": "International team: Nigeria.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4053,11 +4053,11 @@
       "Jan Oblak",
       "Florian Wirtz"
     ],
-    "explanation": "Rodri has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His first-time finish against Inter completed a treble for Manchester City.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-187_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Rodri_(footballer,_born_1996)",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -4080,7 +4080,7 @@
       "Florian Wirtz",
       "Lionel Messi"
     ],
-    "explanation": "Declan Rice has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Declan Rice has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4109,7 +4109,7 @@
       "Lionel Messi",
       "Cristiano Ronaldo"
     ],
-    "explanation": "Cole Palmer has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Cole Palmer has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4138,7 +4138,7 @@
       "Cristiano Ronaldo",
       "Kylian Mbappé"
     ],
-    "explanation": "Ousmane Dembélé has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Ousmane Dembélé has represented France.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4167,7 +4167,7 @@
       "Kylian Mbappé",
       "Mohamed Salah"
     ],
-    "explanation": "Lautaro Martínez has represented Argentina. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Lautaro Martínez has represented Argentina.",
     "hint": "International team: Argentina.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4197,7 +4197,7 @@
       "Mohamed Salah",
       "Erling Haaland"
     ],
-    "explanation": "Bruno Fernandes has represented Portugal. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Bruno Fernandes has represented Portugal.",
     "hint": "International team: Portugal.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4226,7 +4226,7 @@
       "Erling Haaland",
       "Harry Kane"
     ],
-    "explanation": "Virgil van Dijk has represented Netherlands. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Virgil van Dijk has represented Netherlands.",
     "hint": "International team: Netherlands.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4255,11 +4255,11 @@
       "Caroline Graham Hansen",
       "Mary Earps"
     ],
-    "explanation": "Beth Mead has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She finished level on goals with Alexandra Popp. More assists put her first.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Eng_Women_0_Czech_Rep_0_11_10_2022-225_(52426070932)_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Beth_Mead",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -4284,7 +4284,7 @@
       "Mary Earps",
       "Hannah Hampton"
     ],
-    "explanation": "Leah Williamson has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Leah Williamson has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4313,11 +4313,11 @@
       "Hannah Hampton",
       "Lauren Hemp"
     ],
-    "explanation": "Megan Rapinoe has represented United States. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Six goals and three assists helped her win the scoring award on minutes played.",
     "hint": "International team: United States.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(48675274817)_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Megan_Rapinoe",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -4342,11 +4342,11 @@
       "Lauren Hemp",
       "Georgia Stanway"
     ],
-    "explanation": "Alex Morgan has represented United States. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Her winning goal against England in the World Cup semi-final came on her 30th birthday.",
     "hint": "International team: United States.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Alex_Morgan_May19.jpg",
+    "source": "https://en.wikipedia.org/wiki/Alex_Morgan",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -4371,7 +4371,7 @@
       "Georgia Stanway",
       "Keira Walsh"
     ],
-    "explanation": "Rose Lavelle has represented United States. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Rose Lavelle has represented United States.",
     "hint": "International team: United States.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4400,11 +4400,11 @@
       "Thierry Henry",
       "Didier Drogba"
     ],
-    "explanation": "Pelé has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He was only 17 in 1958. He also won in 1962 and 1970.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -4427,7 +4427,7 @@
       "Didier Drogba",
       "Andrés Iniesta"
     ],
-    "explanation": "Diego Maradona has represented Argentina. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Diego Maradona has represented Argentina.",
     "hint": "International team: Argentina.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4456,11 +4456,11 @@
       "Andrés Iniesta",
       "Gianluigi Buffon"
     ],
-    "explanation": "Ronaldo Nazário has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He scored twice in the second half in Yokohama, four years after losing a World Cup final to France.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_(cropped2).jpg",
+    "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -4488,7 +4488,7 @@
       "Gianluigi Buffon",
       "Kaká"
     ],
-    "explanation": "David Beckham has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "David Beckham has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4517,7 +4517,7 @@
       "Kaká",
       "Pelé"
     ],
-    "explanation": "Steven Gerrard has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Steven Gerrard has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -4542,11 +4542,11 @@
     "answer": "Arsenal",
     "options": [
       "Arsenal",
-      "Real Madrid",
-      "Manchester City",
-      "AC Milan"
+      "FC Barcelona",
+      "Manchester United",
+      "Sporting Clube de Portugal"
     ],
-    "explanation": "The cannon and red colours point to Arsenal, known as the Gunners. This is the club’s actual crest.",
+    "explanation": "The cannon and red colours point to Arsenal, known as the Gunners.",
     "hint": "North London · The Gunners",
     "category": "badges",
     "difficulty": "fan",
@@ -4568,11 +4568,11 @@
     "answer": "Real Madrid",
     "options": [
       "Real Madrid",
-      "Manchester City",
-      "AC Milan",
-      "Juventus"
+      "Aston Villa",
+      "SSC Napoli",
+      "VfB Stuttgart"
     ],
-    "explanation": "White, a crown and the Spanish capital point to Real Madrid. This is the club’s actual crest.",
+    "explanation": "White, a crown and the Spanish capital point to Real Madrid.",
     "hint": "Spanish capital · Los Blancos",
     "category": "badges",
     "difficulty": "fan",
@@ -4594,11 +4594,11 @@
     "answer": "Manchester City",
     "options": [
       "Manchester City",
-      "AC Milan",
-      "Juventus",
-      "FC Barcelona"
+      "Atlético de Madrid",
+      "Paris Saint-Germain",
+      "Villarreal CF"
     ],
-    "explanation": "The ship and sky-blue colours point to Manchester City. This is the club’s actual crest.",
+    "explanation": "The ship and sky-blue colours point to Manchester City.",
     "hint": "Manchester · The sky-blue side",
     "category": "badges",
     "difficulty": "fan",
@@ -4620,11 +4620,11 @@
     "answer": "AC Milan",
     "options": [
       "AC Milan",
-      "Juventus",
-      "FC Barcelona",
-      "Arsenal"
+      "Borussia Dortmund",
+      "FC Porto",
+      "FC Bayern München"
     ],
-    "explanation": "Red and black are the colours behind AC Milan’s Rossoneri nickname. This is the club’s actual crest.",
+    "explanation": "Red and black are the colours behind AC Milan’s Rossoneri nickname.",
     "hint": "Milan · The Rossoneri",
     "category": "badges",
     "difficulty": "fan",
@@ -4646,11 +4646,11 @@
     "answer": "Juventus",
     "options": [
       "Juventus",
-      "FC Barcelona",
-      "Arsenal",
-      "Real Madrid"
+      "Feyenoord",
+      "Real Betis Balompié",
+      "Galatasaray A.Ş."
     ],
-    "explanation": "Black and white and the city of Turin point to Juventus. This is the club’s actual crest.",
+    "explanation": "Black and white and the city of Turin point to Juventus.",
     "hint": "Turin · The Bianconeri",
     "category": "badges",
     "difficulty": "fan",
@@ -4672,11 +4672,11 @@
     "answer": "FC Barcelona",
     "options": [
       "FC Barcelona",
-      "Arsenal",
-      "Real Madrid",
-      "Manchester City"
+      "Liverpool FC",
+      "AS Roma",
+      "PSV Eindhoven"
     ],
-    "explanation": "Blue and garnet are the colours behind Barcelona’s Blaugrana nickname. This is the club’s actual crest.",
+    "explanation": "Blue and garnet are the colours behind Barcelona’s Blaugrana nickname.",
     "hint": "Catalonia · The Blaugrana",
     "category": "badges",
     "difficulty": "fan",
@@ -4780,7 +4780,7 @@
       "Stade de France",
       "Santiago Bernabéu Stadium"
     ],
-    "explanation": "San Siro is in Milan. This archive photograph does not claim to show its current condition.",
+    "explanation": "San Siro is in Milan.",
     "hint": "Location: Milan.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -4806,7 +4806,7 @@
       "Santiago Bernabéu Stadium",
       "Olympiastadion (Berlin)"
     ],
-    "explanation": "Camp Nou is in Barcelona. This archive photograph does not claim to show its current condition.",
+    "explanation": "Camp Nou is in Barcelona.",
     "hint": "Location: Barcelona.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -4832,7 +4832,7 @@
       "Olympiastadion (Berlin)",
       "Estádio da Luz"
     ],
-    "explanation": "Stade de France is in Saint-Denis. This archive photograph does not claim to show its current condition.",
+    "explanation": "Stade de France is in Saint-Denis.",
     "hint": "Location: Saint-Denis.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -5225,7 +5225,7 @@
       "Phil Foden",
       "Son Heung-min"
     ],
-    "explanation": "Karim Benzema has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Karim Benzema has represented France.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5254,7 +5254,7 @@
       "Son Heung-min",
       "Sadio Mané"
     ],
-    "explanation": "Toni Kroos has represented Germany. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Toni Kroos has represented Germany.",
     "hint": "International team: Germany.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5283,7 +5283,7 @@
       "Sadio Mané",
       "Victor Osimhen"
     ],
-    "explanation": "Manuel Neuer has represented Germany. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Manuel Neuer has represented Germany.",
     "hint": "International team: Germany.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5312,7 +5312,7 @@
       "Victor Osimhen",
       "Rodri"
     ],
-    "explanation": "Thibaut Courtois has represented Belgium. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Thibaut Courtois has represented Belgium.",
     "hint": "International team: Belgium.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5341,7 +5341,7 @@
       "Rodri",
       "Declan Rice"
     ],
-    "explanation": "Alisson Becker has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Alisson Becker has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5370,7 +5370,7 @@
       "Declan Rice",
       "Cole Palmer"
     ],
-    "explanation": "Pedri has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Pedri has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5397,7 +5397,7 @@
       "Cole Palmer",
       "Ousmane Dembélé"
     ],
-    "explanation": "Jamal Musiala has represented Germany. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Jamal Musiala has represented Germany.",
     "hint": "International team: Germany.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5426,7 +5426,7 @@
       "Ousmane Dembélé",
       "Lautaro Martínez"
     ],
-    "explanation": "Lamine Yamal has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Lamine Yamal has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5455,7 +5455,7 @@
       "Megan Rapinoe",
       "Alex Morgan"
     ],
-    "explanation": "Lauren James has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Lauren James has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5484,11 +5484,11 @@
       "Alex Morgan",
       "Rose Lavelle"
     ],
-    "explanation": "Chloe Kelly has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She followed up a loose ball at a corner and poked in the winner in the 110th minute.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:On_29.07.England_Lionesses_Bus_Celebration_-_The_Mall,_Lond2025_11_(cropped-J1).jpg",
+    "source": "https://en.wikipedia.org/wiki/Chloe_Kelly",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -5513,11 +5513,11 @@
       "Rose Lavelle",
       "Lauren James"
     ],
-    "explanation": "Alessia Russo has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Her backheel went between the goalkeeper’s legs in a 4–0 semi-final win.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Valerenga-Arsenal_WUCL_12-12-2024_CG3A4421_05_(cropped-J1).jpg",
+    "source": "https://en.wikipedia.org/wiki/Alessia_Russo",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -5542,7 +5542,7 @@
       "Lauren James",
       "Chloe Kelly"
     ],
-    "explanation": "Salma Paralluelo has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Salma Paralluelo has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5571,7 +5571,7 @@
       "Chloe Kelly",
       "Alessia Russo"
     ],
-    "explanation": "Linda Caicedo has represented Colombia. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Linda Caicedo has represented Colombia.",
     "hint": "International team: Colombia.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5600,7 +5600,7 @@
       "Alessia Russo",
       "Salma Paralluelo"
     ],
-    "explanation": "Caroline Graham Hansen has represented Norway. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Caroline Graham Hansen has represented Norway.",
     "hint": "International team: Norway.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5630,7 +5630,7 @@
       "Edwin van der Sar",
       "Ronaldinho"
     ],
-    "explanation": "Andrea Pirlo has represented Italy. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Andrea Pirlo has represented Italy.",
     "hint": "International team: Italy.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5659,7 +5659,7 @@
       "Ronaldinho",
       "Zinedine Zidane"
     ],
-    "explanation": "Francesco Totti has represented Italy. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Francesco Totti has represented Italy.",
     "hint": "International team: Italy.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5688,7 +5688,7 @@
       "Zinedine Zidane",
       "Thierry Henry"
     ],
-    "explanation": "Carles Puyol has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Carles Puyol has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5717,7 +5717,7 @@
       "Thierry Henry",
       "Didier Drogba"
     ],
-    "explanation": "Zlatan Ibrahimović has represented Sweden. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Zlatan Ibrahimović has represented Sweden.",
     "hint": "International team: Sweden.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5747,7 +5747,7 @@
       "Didier Drogba",
       "Andrés Iniesta"
     ],
-    "explanation": "Rivaldo has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Rivaldo has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5774,7 +5774,7 @@
       "Andrés Iniesta",
       "Gianluigi Buffon"
     ],
-    "explanation": "Roberto Carlos has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Roberto Carlos has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5801,7 +5801,7 @@
       "Estádio da Luz",
       "Wembley Stadium"
     ],
-    "explanation": "Santiago Bernabéu Stadium is in Madrid. This archive photograph does not claim to show its current condition.",
+    "explanation": "Santiago Bernabéu Stadium is in Madrid.",
     "hint": "Location: Madrid.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -5827,7 +5827,7 @@
       "Wembley Stadium",
       "Allianz Arena"
     ],
-    "explanation": "Olympiastadion (Berlin) is in Berlin. This archive photograph does not claim to show its current condition.",
+    "explanation": "Olympiastadion (Berlin) is in Berlin.",
     "hint": "Location: Berlin.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -5853,7 +5853,7 @@
       "Allianz Arena",
       "Maracanã"
     ],
-    "explanation": "Estádio da Luz is in Lisbon. This archive photograph does not claim to show its current condition.",
+    "explanation": "Estádio da Luz is in Lisbon.",
     "hint": "Location: Lisbon.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -5879,11 +5879,11 @@
       "Gianluigi Buffon",
       "Kaká"
     ],
-    "explanation": "Iker Casillas has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He kept clean sheets in all four knockout matches in South Africa. Spain won each one 1–0.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Iker-Casillas-SportsTrade-2021-cropped.jpg",
+    "source": "https://en.wikipedia.org/wiki/Iker_Casillas",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -5908,7 +5908,7 @@
       "Kaká",
       "Pelé"
     ],
-    "explanation": "Oliver Kahn has represented Germany. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Oliver Kahn has represented Germany.",
     "hint": "International team: Germany.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5937,7 +5937,7 @@
       "Pelé",
       "Diego Maradona"
     ],
-    "explanation": "Petr Čech has represented Czech Republic. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Petr Čech has represented Czech Republic.",
     "hint": "International team: Czech Republic.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5967,7 +5967,7 @@
       "Diego Maradona",
       "Ronaldo Nazário"
     ],
-    "explanation": "Peter Schmeichel has represented Denmark. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Peter Schmeichel has represented Denmark.",
     "hint": "International team: Denmark.",
     "category": "portraits",
     "difficulty": "fan",
@@ -5996,7 +5996,7 @@
       "Ronaldo Nazário",
       "David Beckham"
     ],
-    "explanation": "Edwin van der Sar has represented Netherlands. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Edwin van der Sar has represented Netherlands.",
     "hint": "International team: Netherlands.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6025,7 +6025,7 @@
       "Erling Haaland",
       "Harry Kane"
     ],
-    "explanation": "Sergio Ramos has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Sergio Ramos has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6054,7 +6054,7 @@
       "Harry Kane",
       "Kevin De Bruyne"
     ],
-    "explanation": "Jan Oblak has represented Slovenia. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Jan Oblak has represented Slovenia.",
     "hint": "International team: Slovenia.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6083,7 +6083,7 @@
       "Kevin De Bruyne",
       "Luka Modrić"
     ],
-    "explanation": "Florian Wirtz has represented Germany. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Florian Wirtz has represented Germany.",
     "hint": "International team: Germany.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6112,7 +6112,7 @@
       "Wendie Renard",
       "Lucy Bronze"
     ],
-    "explanation": "Mary Earps has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Mary Earps has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6141,7 +6141,7 @@
       "Lucy Bronze",
       "Marta"
     ],
-    "explanation": "Hannah Hampton has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Hannah Hampton has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6170,7 +6170,7 @@
       "Marta",
       "Beth Mead"
     ],
-    "explanation": "Lauren Hemp has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Lauren Hemp has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6199,7 +6199,7 @@
       "Beth Mead",
       "Leah Williamson"
     ],
-    "explanation": "Georgia Stanway has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Georgia Stanway has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6228,7 +6228,7 @@
       "Leah Williamson",
       "Megan Rapinoe"
     ],
-    "explanation": "Keira Walsh has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Keira Walsh has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6257,7 +6257,7 @@
       "Megan Rapinoe",
       "Alex Morgan"
     ],
-    "explanation": "Vivianne Miedema has represented Netherlands. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Vivianne Miedema has represented Netherlands.",
     "hint": "International team: Netherlands.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6286,7 +6286,7 @@
       "Alex Morgan",
       "Rose Lavelle"
     ],
-    "explanation": "Pernille Harder has represented Denmark. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Pernille Harder has represented Denmark.",
     "hint": "International team: Denmark.",
     "category": "portraits",
     "difficulty": "fan",
@@ -6315,7 +6315,7 @@
       "Rose Lavelle",
       "Lauren James"
     ],
-    "explanation": "Khadija Shaw has represented Jamaica. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Khadija Shaw has represented Jamaica.",
     "hint": "International team: Jamaica.",
     "category": "portraits",
     "difficulty": "fan",
@@ -66487,6 +66487,1258 @@
     "aliases": [
       "Shin pads",
       "Shinguards"
+    ]
+  },
+  {
+    "id": "mystery-messi",
+    "prompt": "Who am I?",
+    "clues": [
+      "I scored in every knockout round at the 2022 World Cup.",
+      "I moved from Barcelona to Paris and then Miami.",
+      "I captained Argentina in Qatar."
+    ],
+    "answer": "Lionel Messi",
+    "options": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Thierry Henry",
+      "Luka Modrić"
+    ],
+    "aliases": [
+      "Messi",
+      "Leo Messi"
+    ],
+    "explanation": "His two goals in the final helped Argentina lift the trophy after a 36-year wait.",
+    "hint": "I captained Argentina in Qatar.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Messi",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-cr7",
+    "prompt": "Who am I?",
+    "clues": [
+      "I scored for the winning team in the 2008 Champions League final.",
+      "I wore the number 7 for both Manchester United and Real Madrid.",
+      "Portugal won EURO 2016 with me as captain."
+    ],
+    "answer": "Cristiano Ronaldo",
+    "options": [
+      "Cristiano Ronaldo",
+      "Mohamed Salah",
+      "Thierry Henry",
+      "Harry Kane"
+    ],
+    "aliases": [
+      "CR7"
+    ],
+    "ambiguousAliases": [
+      "Ronaldo"
+    ],
+    "explanation": "His header in Moscow was the first of four goals he scored in Champions League finals.",
+    "hint": "Portugal won EURO 2016 with me as captain.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-mbappe",
+    "prompt": "Who am I?",
+    "clues": [
+      "I scored in a World Cup final as a teenager in 2018.",
+      "I played for Monaco and Paris Saint-Germain.",
+      "I scored a hat-trick for France in the 2022 final."
+    ],
+    "answer": "Kylian Mbappé",
+    "options": [
+      "Kylian Mbappé",
+      "Harry Kane",
+      "Luka Modrić",
+      "Robert Lewandowski"
+    ],
+    "aliases": [
+      "Mbappé"
+    ],
+    "explanation": "He scored once in the 2018 final and three times in 2022. Only the first ended in a win.",
+    "hint": "I scored a hat-trick for France in the 2022 final.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-haaland",
+    "prompt": "Who am I?",
+    "clues": [
+      "I scored nine times in a single game at the 2019 Under-20 World Cup.",
+      "I played for Salzburg and Borussia Dortmund.",
+      "I scored 36 league goals in my first season with Manchester City."
+    ],
+    "answer": "Erling Haaland",
+    "options": [
+      "Erling Haaland",
+      "Jude Bellingham",
+      "Son Heung-min",
+      "Thierry Henry"
+    ],
+    "aliases": [
+      "Haaland"
+    ],
+    "explanation": "Norway beat Honduras 12–0 that day. Those nine goals won him the tournament’s Golden Boot.",
+    "hint": "I scored 36 league goals in my first season with Manchester City.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Erling_Haaland",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-salah",
+    "prompt": "Who am I?",
+    "clues": [
+      "I played for Basel before moving to Chelsea.",
+      "I came back to England from Roma in 2017.",
+      "Liverpool fans call me the Egyptian King."
+    ],
+    "answer": "Mohamed Salah",
+    "options": [
+      "Mohamed Salah",
+      "Harry Kane",
+      "Kevin De Bruyne",
+      "Thierry Henry"
+    ],
+    "aliases": [
+      "Salah",
+      "Mo Salah"
+    ],
+    "explanation": "He scored 32 Premier League goals in his first Liverpool season, then won the Champions League in 2019.",
+    "hint": "Liverpool fans call me the Egyptian King.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Salah",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-kane",
+    "prompt": "Who am I?",
+    "clues": [
+      "I won the World Cup Golden Boot with six goals in Russia.",
+      "I left Tottenham for Bayern in 2023.",
+      "I captained England in two EURO finals."
+    ],
+    "answer": "Harry Kane",
+    "options": [
+      "Harry Kane",
+      "Kylian Mbappé",
+      "Mohamed Salah",
+      "Son Heung-min"
+    ],
+    "aliases": [
+      "Kane"
+    ],
+    "explanation": "Three of his six goals at the 2018 World Cup came in one match against Panama.",
+    "hint": "I captained England in two EURO finals.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Harry_Kane",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-marta",
+    "prompt": "Who am I?",
+    "clues": [
+      "I scored in five different Women’s World Cups.",
+      "I played club football in Sweden and for Orlando Pride.",
+      "Fans in Brazil call me the Queen of Football."
+    ],
+    "answer": "Marta",
+    "options": [
+      "Marta",
+      "Megan Rapinoe",
+      "Sam Kerr",
+      "Ada Hegerberg"
+    ],
+    "aliases": [],
+    "explanation": "Her 17 World Cup goals include seven at the 2007 tournament alone.",
+    "hint": "Fans in Brazil call me the Queen of Football.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Marta_(footballer)",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-russo",
+    "prompt": "Who am I?",
+    "clues": [
+      "I came off the bench to score four times at EURO 2022.",
+      "I moved from Manchester United to Arsenal in 2023.",
+      "I scored a backheel against Sweden for England."
+    ],
+    "answer": "Alessia Russo",
+    "options": [
+      "Alessia Russo",
+      "Beth Mead",
+      "Sam Kerr",
+      "Lucy Bronze"
+    ],
+    "aliases": [
+      "Russo"
+    ],
+    "explanation": "Her backheel went between the goalkeeper’s legs in a 4–0 semi-final win.",
+    "hint": "I scored a backheel against Sweden for England.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Alessia_Russo",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-mead",
+    "prompt": "Who am I?",
+    "clues": [
+      "Six goals won me the Golden Boot at EURO 2022.",
+      "I played for Sunderland before joining Arsenal.",
+      "I scored England’s first goal at EURO 2022 at Old Trafford."
+    ],
+    "answer": "Beth Mead",
+    "options": [
+      "Beth Mead",
+      "Chloe Kelly",
+      "Alessia Russo",
+      "Alexia Putellas"
+    ],
+    "aliases": [
+      "Mead"
+    ],
+    "explanation": "She finished level on goals with Alexandra Popp. More assists put her first.",
+    "hint": "I scored England’s first goal at EURO 2022 at Old Trafford.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Beth_Mead",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-kelly",
+    "prompt": "Who am I?",
+    "clues": [
+      "I played for Everton before moving to Manchester City.",
+      "I came on as a substitute in the EURO 2022 final.",
+      "I scored England’s winner against Germany at Wembley."
+    ],
+    "answer": "Chloe Kelly",
+    "options": [
+      "Chloe Kelly",
+      "Alessia Russo",
+      "Lucy Bronze",
+      "Beth Mead"
+    ],
+    "aliases": [
+      "Kelly"
+    ],
+    "explanation": "She followed up a loose ball at a corner and poked in the winner in the 110th minute.",
+    "hint": "I scored England’s winner against Germany at Wembley.",
+    "category": "players",
+    "difficulty": "starter",
+    "source": "https://en.wikipedia.org/wiki/Chloe_Kelly",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-henry",
+    "prompt": "Who am I?",
+    "clues": [
+      "I moved from Juventus to London in 1999.",
+      "I went unbeaten in a Premier League season.",
+      "I wore number 14 and became Arsenal’s record goalscorer."
+    ],
+    "answer": "Thierry Henry",
+    "options": [
+      "Thierry Henry",
+      "Didier Drogba",
+      "Zinedine Zidane",
+      "Harry Kane"
+    ],
+    "aliases": [
+      "Henry"
+    ],
+    "explanation": "Arsenal won 26 and drew 12 of their league games in the 2003/04 Invincibles season.",
+    "hint": "I wore number 14 and became Arsenal’s record goalscorer.",
+    "category": "players",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/Thierry_Henry",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-modric",
+    "prompt": "Who am I?",
+    "clues": [
+      "I played for Dinamo Zagreb before moving to London.",
+      "I swapped Tottenham for Real Madrid.",
+      "I won the Golden Ball as Croatia’s captain at the 2018 World Cup."
+    ],
+    "answer": "Luka Modrić",
+    "options": [
+      "Luka Modrić",
+      "Jude Bellingham",
+      "Thierry Henry",
+      "Rodri"
+    ],
+    "aliases": [
+      "Modrić"
+    ],
+    "explanation": "He won the Ballon d’Or that year too, ending a run of ten awards shared by Messi and Cristiano Ronaldo.",
+    "hint": "I won the Golden Ball as Croatia’s captain at the 2018 World Cup.",
+    "category": "players",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-rodri",
+    "prompt": "Who am I?",
+    "clues": [
+      "I played for Villarreal and Atlético Madrid.",
+      "My goal won the 2023 Champions League final in Istanbul.",
+      "I won the 2024 Ballon d’Or as a Manchester City midfielder."
+    ],
+    "answer": "Rodri",
+    "options": [
+      "Rodri",
+      "Luka Modrić",
+      "Son Heung-min",
+      "Kevin De Bruyne"
+    ],
+    "aliases": [],
+    "explanation": "His first-time finish against Inter completed a treble for Manchester City.",
+    "hint": "I won the 2024 Ballon d’Or as a Manchester City midfielder.",
+    "category": "players",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/Rodri_(footballer,_born_1996)",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-son",
+    "prompt": "Who am I?",
+    "clues": [
+      "I shared the Premier League Golden Boot in 2022.",
+      "I moved from Bayer Leverkusen to Tottenham.",
+      "I captained South Korea at the 2022 World Cup."
+    ],
+    "answer": "Son Heung-min",
+    "options": [
+      "Son Heung-min",
+      "Erling Haaland",
+      "Thierry Henry",
+      "Luka Modrić"
+    ],
+    "aliases": [
+      "Son",
+      "Heung-min Son",
+      "Son Heungmin"
+    ],
+    "explanation": "He and Mohamed Salah finished on 23 league goals each. None of his were penalties.",
+    "hint": "I captained South Korea at the 2022 World Cup.",
+    "category": "players",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/Son_Heung-min",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-bellingham",
+    "prompt": "Who am I?",
+    "clues": [
+      "My first club retired my number 22 shirt when I was 17.",
+      "I went from Birmingham to Dortmund to Madrid.",
+      "My overhead kick saved England against Slovakia at EURO 2024."
+    ],
+    "answer": "Jude Bellingham",
+    "options": [
+      "Jude Bellingham",
+      "Kevin De Bruyne",
+      "Luka Modrić",
+      "Harry Kane"
+    ],
+    "aliases": [
+      "Bellingham"
+    ],
+    "explanation": "His equaliser came in the fifth minute of stoppage time. Harry Kane won it in extra time.",
+    "hint": "My overhead kick saved England against Slovakia at EURO 2024.",
+    "category": "players",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/Jude_Bellingham",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-debruyne",
+    "prompt": "Who am I?",
+    "clues": [
+      "I played for Wolfsburg before moving to Manchester in 2015.",
+      "I matched Thierry Henry’s record of 20 assists in a Premier League season.",
+      "I wore Manchester City’s number 17 and played for Belgium."
+    ],
+    "answer": "Kevin De Bruyne",
+    "options": [
+      "Kevin De Bruyne",
+      "Harry Kane",
+      "Son Heung-min",
+      "Mohamed Salah"
+    ],
+    "aliases": [
+      "De Bruyne"
+    ],
+    "explanation": "He reached 20 assists on the last day of the 2019/20 season against Norwich.",
+    "hint": "I wore Manchester City’s number 17 and played for Belgium.",
+    "category": "players",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-aitana",
+    "prompt": "Who am I?",
+    "clues": [
+      "I won the Golden Ball at the 2023 Women’s World Cup.",
+      "I play in midfield and came through Barcelona’s academy.",
+      "I won my first Ballon d’Or in 2023, the year Spain became world champions."
+    ],
+    "answer": "Aitana Bonmatí",
+    "options": [
+      "Aitana Bonmatí",
+      "Alexia Putellas",
+      "Beth Mead",
+      "Lucy Bronze"
+    ],
+    "aliases": [
+      "Bonmatí"
+    ],
+    "explanation": "She won the Champions League with Barcelona and the World Cup with Spain in the same summer.",
+    "hint": "I won my first Ballon d’Or in 2023, the year Spain became world champions.",
+    "category": "players",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-bronze",
+    "prompt": "Who am I?",
+    "clues": [
+      "I won three Champions League titles in a row with Lyon.",
+      "I later won the same competition twice with Barcelona.",
+      "I played right-back for England in the EURO 2022 final."
+    ],
+    "answer": "Lucy Bronze",
+    "options": [
+      "Lucy Bronze",
+      "Alex Morgan",
+      "Beth Mead",
+      "Sam Kerr"
+    ],
+    "aliases": [
+      "Bronze"
+    ],
+    "explanation": "She scored with a header in England’s 4–0 semi-final victory over Sweden.",
+    "hint": "I played right-back for England in the EURO 2022 final.",
+    "category": "players",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/Lucy_Bronze",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-kerr",
+    "prompt": "Who am I?",
+    "clues": [
+      "I won top scorer awards in Australia, the United States and England.",
+      "I scored for Chelsea in three straight FA Cup finals from 2021 to 2023.",
+      "I captained Australia’s Matildas at a home World Cup."
+    ],
+    "answer": "Sam Kerr",
+    "options": [
+      "Sam Kerr",
+      "Chloe Kelly",
+      "Alexia Putellas",
+      "Alex Morgan"
+    ],
+    "aliases": [
+      "Kerr"
+    ],
+    "explanation": "She scored from long range against England in the 2023 World Cup semi-final in Sydney.",
+    "hint": "I captained Australia’s Matildas at a home World Cup.",
+    "category": "players",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/Sam_Kerr",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-rapinoe",
+    "prompt": "Who am I?",
+    "clues": [
+      "I won both the Golden Ball and Golden Boot at the 2019 World Cup.",
+      "I opened the scoring from the spot against the Netherlands in the final.",
+      "I wore number 15 for the United States and had pink hair in France."
+    ],
+    "answer": "Megan Rapinoe",
+    "options": [
+      "Megan Rapinoe",
+      "Marta",
+      "Beth Mead",
+      "Sam Kerr"
+    ],
+    "aliases": [
+      "Rapinoe"
+    ],
+    "explanation": "Six goals and three assists helped her win the scoring award on minutes played.",
+    "hint": "I wore number 15 for the United States and had pink hair in France.",
+    "category": "players",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/Megan_Rapinoe",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-pele",
+    "prompt": "Who am I?",
+    "clues": [
+      "I scored twice in a World Cup final in Sweden.",
+      "I played for Santos and the New York Cosmos.",
+      "I won three World Cups with Brazil."
+    ],
+    "answer": "Pelé",
+    "options": [
+      "Pelé",
+      "Ronaldo Nazário",
+      "Zinedine Zidane",
+      "Lionel Messi"
+    ],
+    "aliases": [],
+    "explanation": "He was only 17 in 1958. He also won in 1962 and 1970.",
+    "hint": "I won three World Cups with Brazil.",
+    "category": "players",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-zidane",
+    "prompt": "Who am I?",
+    "clues": [
+      "I wore number 5 for Real Madrid.",
+      "I scored twice from corners in the 1998 World Cup final.",
+      "I won three Champions Leagues in a row as Madrid’s coach."
+    ],
+    "answer": "Zinedine Zidane",
+    "options": [
+      "Zinedine Zidane",
+      "Didier Deschamps",
+      "Didier Drogba",
+      "Thierry Henry"
+    ],
+    "aliases": [
+      "Zidane"
+    ],
+    "explanation": "His two headers helped France beat Brazil. Four years later his volley won the Champions League in Glasgow.",
+    "hint": "I won three Champions Leagues in a row as Madrid’s coach.",
+    "category": "players",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-drogba",
+    "prompt": "Who am I?",
+    "clues": [
+      "I joined an English club from Marseille in 2004.",
+      "I equalised with a late header in the 2012 Champions League final.",
+      "I took the penalty that won Chelsea their first Champions League."
+    ],
+    "answer": "Didier Drogba",
+    "options": [
+      "Didier Drogba",
+      "Thierry Henry",
+      "Robert Lewandowski",
+      "Ronaldo Nazário"
+    ],
+    "aliases": [
+      "Drogba"
+    ],
+    "explanation": "He headed in an 88th-minute corner before slotting the decisive kick past Manuel Neuer.",
+    "hint": "I took the penalty that won Chelsea their first Champions League.",
+    "category": "players",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/Didier_Drogba",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-lewandowski",
+    "prompt": "Who am I?",
+    "clues": [
+      "I scored four against Real Madrid in a Champions League semi-final.",
+      "I scored five goals in nine minutes after coming off the bench against Wolfsburg.",
+      "I captained Poland and led the line for Bayern Munich."
+    ],
+    "answer": "Robert Lewandowski",
+    "options": [
+      "Robert Lewandowski",
+      "Didier Drogba",
+      "Harry Kane",
+      "Cristiano Ronaldo"
+    ],
+    "aliases": [
+      "Lewandowski"
+    ],
+    "explanation": "His four goals for Dortmund in 2013 included a penalty. They beat Madrid 4–1 that night.",
+    "hint": "I captained Poland and led the line for Bayern Munich.",
+    "category": "players",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-r9",
+    "prompt": "Who am I?",
+    "clues": [
+      "I played for both Milan clubs and both sides of El Clásico.",
+      "I scored eight times at the 2002 World Cup.",
+      "I scored both of Brazil’s goals in the 2002 final. Fans call me R9."
+    ],
+    "answer": "Ronaldo Nazário",
+    "options": [
+      "Ronaldo Nazário",
+      "Pelé",
+      "Thierry Henry",
+      "Lionel Messi"
+    ],
+    "aliases": [
+      "R9"
+    ],
+    "ambiguousAliases": [
+      "Ronaldo"
+    ],
+    "explanation": "He scored twice in the second half in Yokohama, four years after losing a World Cup final to France.",
+    "hint": "I scored both of Brazil’s goals in the 2002 final. Fans call me R9.",
+    "category": "players",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-casillas",
+    "prompt": "Who am I?",
+    "clues": [
+      "I was 19 when I kept a clean sheet in the 2000 Champions League final.",
+      "I played for Real Madrid and later Porto.",
+      "I lifted the 2010 World Cup wearing Spain’s goalkeeping gloves."
+    ],
+    "answer": "Iker Casillas",
+    "options": [
+      "Iker Casillas",
+      "Gianluigi Buffon",
+      "Oliver Kahn",
+      "Peter Schmeichel"
+    ],
+    "aliases": [
+      "Casillas"
+    ],
+    "explanation": "He kept clean sheets in all four knockout matches in South Africa. Spain won each one 1–0.",
+    "hint": "I lifted the 2010 World Cup wearing Spain’s goalkeeping gloves.",
+    "category": "players",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/Iker_Casillas",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-morgan",
+    "prompt": "Who am I?",
+    "clues": [
+      "I scored the winner in the 123rd minute of an Olympic semi-final.",
+      "I wore number 13 for the United States.",
+      "I celebrated a header against England in 2019 by pretending to sip tea."
+    ],
+    "answer": "Alex Morgan",
+    "options": [
+      "Alex Morgan",
+      "Megan Rapinoe",
+      "Sam Kerr",
+      "Lucy Bronze"
+    ],
+    "aliases": [
+      "Morgan"
+    ],
+    "explanation": "Her winning goal against England in the World Cup semi-final came on her 30th birthday.",
+    "hint": "I celebrated a header against England in 2019 by pretending to sip tea.",
+    "category": "players",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/Alex_Morgan",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-hegerberg",
+    "prompt": "Who am I?",
+    "clues": [
+      "I scored a first-half hat-trick in the 2019 Champions League final.",
+      "I made my name up front for Lyon.",
+      "I’m the Norwegian who won the first women’s Ballon d’Or."
+    ],
+    "answer": "Ada Hegerberg",
+    "options": [
+      "Ada Hegerberg",
+      "Marta",
+      "Aitana Bonmatí",
+      "Sam Kerr"
+    ],
+    "aliases": [
+      "Hegerberg"
+    ],
+    "explanation": "Her three goals came in just 16 minutes as Lyon beat Barcelona 4–1.",
+    "hint": "I’m the Norwegian who won the first women’s Ballon d’Or.",
+    "category": "players",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/Ada_Hegerberg",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-putellas",
+    "prompt": "Who am I?",
+    "clues": [
+      "I won back-to-back Ballons d’Or in 2021 and 2022.",
+      "A knee injury ruled me out of EURO 2022.",
+      "I returned to win the World Cup with Spain in 2023 and wore 11 for Barcelona."
+    ],
+    "answer": "Alexia Putellas",
+    "options": [
+      "Alexia Putellas",
+      "Aitana Bonmatí",
+      "Ada Hegerberg",
+      "Alex Morgan"
+    ],
+    "aliases": [
+      "Putellas"
+    ],
+    "explanation": "She came on in the final minutes of Spain’s 1–0 win over England in Sydney.",
+    "hint": "I returned to win the World Cup with Spain in 2023 and wore 11 for Barcelona.",
+    "category": "players",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/Alexia_Putellas",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "mystery-deschamps",
+    "prompt": "Who am I?",
+    "clues": [
+      "I lifted the European Cup with Marseille in 1993.",
+      "I captained the hosts to the 1998 World Cup.",
+      "Twenty years later I coached France to another world title."
+    ],
+    "answer": "Didier Deschamps",
+    "options": [
+      "Didier Deschamps",
+      "Zinedine Zidane",
+      "Pelé",
+      "Thierry Henry"
+    ],
+    "aliases": [
+      "Deschamps"
+    ],
+    "explanation": "He joined Mário Zagallo and Franz Beckenbauer in winning the men’s World Cup as both a player and a coach.",
+    "hint": "Twenty years later I coached France to another world title.",
+    "category": "players",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/Didier_Deschamps",
+    "era": "Career highlights through 2024",
+    "premium": false
+  },
+  {
+    "id": "visual-crest-ucl27-52683",
+    "prompt": "Which club uses this crest?",
+    "answer": "Aston Villa",
+    "options": [
+      "Aston Villa",
+      "Manchester United",
+      "Sporting Clube de Portugal",
+      "FC Shakhtar Donetsk"
+    ],
+    "explanation": "The lion sits above 1874, the year Aston Villa was founded.",
+    "hint": "This club plays in Birmingham.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52683.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52683",
+      "description": "A gold lion on sky blue with a claret edge."
+    },
+    "assetIds": [
+      "crest-ucl27-52683"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50124",
+    "prompt": "Which club uses this crest?",
+    "answer": "Atlético de Madrid",
+    "options": [
+      "Atlético de Madrid",
+      "SSC Napoli",
+      "VfB Stuttgart",
+      "Arsenal"
+    ],
+    "explanation": "The bear and tree are symbols of Madrid. The red and white stripes belong to Atlético.",
+    "hint": "Look for a team in the Spanish capital.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50124.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50124",
+      "description": "A small bear reaching for a tree, seven stars and stripes."
+    },
+    "assetIds": [
+      "crest-ucl27-50124"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52758",
+    "prompt": "Which club uses this crest?",
+    "answer": "Borussia Dortmund",
+    "options": [
+      "Borussia Dortmund",
+      "Paris Saint-Germain",
+      "Villarreal CF",
+      "Real Madrid"
+    ],
+    "explanation": "The 09 on Borussia Dortmund’s crest stands for 1909.",
+    "hint": "The home supporters are known for their Yellow Wall.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52758.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52758",
+      "description": "A yellow circle with heavy black lettering above the number 09."
+    },
+    "assetIds": [
+      "crest-ucl27-52758"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52749",
+    "prompt": "Which club uses this crest?",
+    "answer": "Feyenoord",
+    "options": [
+      "Feyenoord",
+      "FC Porto",
+      "FC Bayern München",
+      "Manchester City"
+    ],
+    "explanation": "Feyenoord put a gold F over their two shirt colours, red and white.",
+    "hint": "This Dutch club plays at De Kuip.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52749.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52749",
+      "description": "A gold letter on a circle split between red and white."
+    },
+    "assetIds": [
+      "crest-ucl27-52749"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-7889",
+    "prompt": "Which club uses this crest?",
+    "answer": "Liverpool FC",
+    "options": [
+      "Liverpool FC",
+      "Real Betis Balompié",
+      "Galatasaray A.Ş.",
+      "AC Milan"
+    ],
+    "explanation": "The Liver bird is a symbol of Liverpool and also appears on the city’s waterfront.",
+    "hint": "Think of Anfield.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/7889.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-7889",
+      "description": "A red bird holding a sprig in its beak."
+    },
+    "assetIds": [
+      "crest-ucl27-7889"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52682",
+    "prompt": "Which club uses this crest?",
+    "answer": "Manchester United",
+    "options": [
+      "Manchester United",
+      "AS Roma",
+      "PSV Eindhoven",
+      "Juventus"
+    ],
+    "explanation": "The little devil gives Manchester United’s badge a link to their nickname, the Red Devils.",
+    "hint": "The players call Old Trafford home.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52682.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52682",
+      "description": "A red figure with a three-pronged fork and a ship above it."
+    },
+    "assetIds": [
+      "crest-ucl27-52682"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50136",
+    "prompt": "Which club uses this crest?",
+    "answer": "SSC Napoli",
+    "options": [
+      "SSC Napoli",
+      "Sporting Clube de Portugal",
+      "FC Shakhtar Donetsk",
+      "FC Barcelona"
+    ],
+    "explanation": "Napoli’s white N sits in the middle of the same blue the team wears.",
+    "hint": "This Italian side plays near Mount Vesuvius.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50136.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50136",
+      "description": "A single white letter on a sky-blue disc."
+    },
+    "assetIds": [
+      "crest-ucl27-50136"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52747",
+    "prompt": "Which club uses this crest?",
+    "answer": "Paris Saint-Germain",
+    "options": [
+      "Paris Saint-Germain",
+      "VfB Stuttgart",
+      "Arsenal",
+      "Aston Villa"
+    ],
+    "explanation": "The tower is the Eiffel Tower. A gold fleur-de-lis sits under it on the PSG badge.",
+    "hint": "The team comes from the capital of France.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52747.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52747",
+      "description": "A red tower over a gold flower, inside a blue circle."
+    },
+    "assetIds": [
+      "crest-ucl27-52747"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50064",
+    "prompt": "Which club uses this crest?",
+    "answer": "FC Porto",
+    "options": [
+      "FC Porto",
+      "Villarreal CF",
+      "Real Madrid",
+      "Atlético de Madrid"
+    ],
+    "explanation": "FC Porto’s badge combines the city’s arms with a football bearing the club’s initials.",
+    "hint": "The team wears blue and white stripes in Portugal.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50064.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50064",
+      "description": "A blue football topped with a coat of arms and a small dragon."
+    },
+    "assetIds": [
+      "crest-ucl27-50064"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52265",
+    "prompt": "Which club uses this crest?",
+    "answer": "Real Betis Balompié",
+    "options": [
+      "Real Betis Balompié",
+      "FC Bayern München",
+      "Manchester City",
+      "Borussia Dortmund"
+    ],
+    "explanation": "Real Betis put two linked letters at the centre of a green and white triangle.",
+    "hint": "This Spanish team plays in Seville.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52265.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52265",
+      "description": "A crowned triangle with green and white stripes."
+    },
+    "assetIds": [
+      "crest-ucl27-52265"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50137",
+    "prompt": "Which club uses this crest?",
+    "answer": "AS Roma",
+    "options": [
+      "AS Roma",
+      "Galatasaray A.Ş.",
+      "AC Milan",
+      "Feyenoord"
+    ],
+    "explanation": "The wolf and twins refer to the legend of Rome’s founders, Romulus and Remus.",
+    "hint": "This team plays in the Italian capital.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50137.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50137",
+      "description": "A wolf stands over two babies on a gold and deep red shield."
+    },
+    "assetIds": [
+      "crest-ucl27-50137"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50149",
+    "prompt": "Which club uses this crest?",
+    "answer": "Sporting Clube de Portugal",
+    "options": [
+      "Sporting Clube de Portugal",
+      "PSV Eindhoven",
+      "Juventus",
+      "Liverpool FC"
+    ],
+    "explanation": "The lion on Sporting’s green shield faces left and stands on its hind legs.",
+    "hint": "Look for a club from Lisbon.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50149.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50149",
+      "description": "A white lion on a green shield."
+    },
+    "assetIds": [
+      "crest-ucl27-50149"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50107",
+    "prompt": "Which club uses this crest?",
+    "answer": "VfB Stuttgart",
+    "options": [
+      "VfB Stuttgart",
+      "FC Shakhtar Donetsk",
+      "FC Barcelona",
+      "Manchester United"
+    ],
+    "explanation": "The black antlers feature on Stuttgart’s badge and the coat of arms of Württemberg.",
+    "hint": "This German club plays in a city famous for making cars.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50107.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50107",
+      "description": "Three black antlers on yellow below a red monogram."
+    },
+    "assetIds": [
+      "crest-ucl27-50107"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-70691",
+    "prompt": "Which club uses this crest?",
+    "answer": "Villarreal CF",
+    "options": [
+      "Villarreal CF",
+      "Arsenal",
+      "Aston Villa",
+      "SSC Napoli"
+    ],
+    "explanation": "The diamond on Villarreal’s badge contains red stripes behind the letters CVF.",
+    "hint": "This Spanish club is called the Yellow Submarine.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/70691.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-70691",
+      "description": "A yellow diamond inside a blue circle with a crown."
+    },
+    "assetIds": [
+      "crest-ucl27-70691"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50037",
+    "prompt": "Which club uses this crest?",
+    "answer": "FC Bayern München",
+    "options": [
+      "FC Bayern München",
+      "Real Madrid",
+      "Atlético de Madrid",
+      "Paris Saint-Germain"
+    ],
+    "explanation": "The pattern in the middle of Bayern’s crest uses the colours of Bavaria.",
+    "hint": "The team comes from Bavaria.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50037.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50037",
+      "description": "Blue and white diamonds inside a thick red ring."
+    },
+    "assetIds": [
+      "crest-ucl27-50037"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50067",
+    "prompt": "Which club uses this crest?",
+    "answer": "Galatasaray A.Ş.",
+    "options": [
+      "Galatasaray A.Ş.",
+      "Manchester City",
+      "Borussia Dortmund",
+      "FC Porto"
+    ],
+    "explanation": "The letters G and S loop around each other on Galatasaray’s crest.",
+    "hint": "This club comes from Istanbul.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50067.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50067",
+      "description": "Two linked red and yellow letters above the year 1905."
+    },
+    "assetIds": [
+      "crest-ucl27-50067"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50062",
+    "prompt": "Which club uses this crest?",
+    "answer": "PSV Eindhoven",
+    "options": [
+      "PSV Eindhoven",
+      "AC Milan",
+      "Feyenoord",
+      "Real Betis Balompié"
+    ],
+    "explanation": "The pennant carries PSV, short for Philips Sport Vereniging.",
+    "hint": "This Dutch team began as a sports club for Philips employees.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50062.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50062",
+      "description": "An oval of red and white stripes with a pennant and two stars."
+    },
+    "assetIds": [
+      "crest-ucl27-50062"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52707",
+    "prompt": "Which club uses this crest?",
+    "answer": "FC Shakhtar Donetsk",
+    "options": [
+      "FC Shakhtar Donetsk",
+      "Juventus",
+      "Liverpool FC",
+      "AS Roma"
+    ],
+    "explanation": "The crossed hammers on Shakhtar’s crest are a nod to the region’s mining history.",
+    "hint": "The club’s name means miner in Ukrainian.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52707.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52707",
+      "description": "A black and orange flame over two crossed tools."
+    },
+    "assetIds": [
+      "crest-ucl27-52707"
     ]
   }
 ]

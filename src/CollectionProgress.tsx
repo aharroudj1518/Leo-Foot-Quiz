@@ -23,7 +23,7 @@ export function CollectionProgress({
   const solved = new Set(profile.solved ?? []);
   return (
     <View style={{ gap: 12, marginBottom: 24 }}>
-      <Text style={{ fontSize: 22, fontWeight: '800', color: C.ink }}>Your trophy cabinet</Text>
+      <Text style={{ fontSize: 22, fontWeight: '800', color: C.ink }}>Collections</Text>
       <Text style={{ fontSize: 13, lineHeight: 19, color: C.muted }}>
         Every correct answer fills your collection. Replays never erase a win.
       </Text>
@@ -39,9 +39,9 @@ export function CollectionProgress({
               accessibilityLabel={`${title}, ${count} of ${items.length} solved`}
               onPress={() => onStart(mode)}
               style={({ pressed }) => ({
-                width: compact ? '47%' : '100%',
+                flexBasis: compact ? 200 : '100%',
                 flexGrow: 1,
-                backgroundColor: complete ? '#234D68' : C.panel,
+                backgroundColor: complete ? '#194138' : C.panel,
                 padding: compact ? 12 : 16,
                 borderRadius: 14,
                 gap: 12,

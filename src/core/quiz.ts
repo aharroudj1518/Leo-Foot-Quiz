@@ -1,6 +1,8 @@
 import { validLineupProgress, type LineupProgress } from './lineup-progress.ts';
+import { dailyDate, isUtcDate, retainDailyProgress } from './daily.ts';
 export type Mode =
   | 'mixed'
+  | 'mystery'
   | 'world'
   | 'clubs'
   | 'players'
@@ -11,7 +13,6 @@ export type Mode =
   | 'stadiums'
   | 'connections'
   | 'squads';
-import { dailyDate, isUtcDate, retainDailyProgress } from './daily.ts';
 export type Difficulty = 'starter' | 'fan' | 'expert';
 export type Question = {
   id: string;
@@ -22,7 +23,8 @@ export type Question = {
   ambiguousAliases?: string[];
   explanation: string;
   hint: string;
-  category: Exclude<Mode, 'mixed'>;
+  category: Exclude<Mode, 'mixed' | 'mystery'>;
+  clues?: [string, string, string];
   difficulty: Difficulty;
   source: string;
   era: string;
@@ -36,7 +38,13 @@ export type Question = {
   retired?: boolean;
   squadClue?: { country: string; number: number; club: string; competition?: string };
 };
-export type Answer = { questionId: string; value: string; correct: boolean; hinted: boolean };
+export type Answer = {
+  questionId: string;
+  value: string;
+  correct: boolean;
+  hinted: boolean;
+  cluesUsed?: number;
+};
 export type Session = {
   id: string;
   mode: Mode;
@@ -48,10 +56,13 @@ export type Session = {
   daily: boolean;
   family: boolean;
   completed: boolean;
+  revealed?: number;
   /** A friend's score on this exact question set, from a shared challenge code. */
   challenge?: { score: number };
 };
 export type Profile = {
+  paused?: Session[];
+  haptics?: boolean;
   lineupProgress?: LineupProgress;
   totals?: { rounds: number; answered: number; correct: number };
   dailyCompleted?: string[];
@@ -171,7 +182,7 @@ export function makeSession(
     (q) =>
       (!q.retired || !!options.revision) &&
       (!q.premium || (options.premium && !options.daily)) &&
-      (mode === 'mixed' || q.category === mode),
+      (mode === 'mystery' ? !!q.clues : mode === 'mixed' || q.category === mode),
   );
   if (options.revision) pool = pool.filter((q) => options.revision!.includes(q.id));
   // Themed collections expose their complete contents at every preference.
@@ -179,7 +190,9 @@ export function makeSession(
   if (
     !options.daily &&
     !options.revision &&
-    !['portraits', 'badges', 'stadiums', 'connections', 'squads', 'legends'].includes(mode)
+    !['mystery', 'portraits', 'badges', 'stadiums', 'connections', 'squads', 'legends'].includes(
+      mode,
+    )
   )
     pool = pool.filter((q) => q.difficulty === difficulty);
   const facts = new Set<string>();
@@ -197,11 +210,13 @@ export function makeSession(
   const candidates = unseen.length ? unseen : ordered;
   const selected = (
     mode === 'mixed' && !options.revision
-      ? interleaveTopics(candidates, seed)
+      ? options.daily
+        ? dailyLineup(candidates, seed)
+        : interleaveTopics(candidates, seed)
       : mode === 'squads' && !options.revision
         ? interleaveClubStories(candidates)
         : candidates
-  ).slice(0, options.daily ? 5 : 10);
+  ).slice(0, options.daily || mode === 'mystery' ? 5 : 10);
   if (!selected.length)
     throw new Error('No questions at this level yet. Try a different level or topic.');
   return {
@@ -216,6 +231,36 @@ export function makeSession(
     family: !!options.family,
     completed: false,
   };
+}
+// Everyone gets the same two visual puzzles, two football stories and a wildcard.
+// Cycle each pool independently, so a small collection doesn't repeat on consecutive days.
+function dailyLineup(items: Question[], seed: string) {
+  const day = Date.parse(seed.replace(/^daily-/, '') + 'T00:00:00Z') / 86400000;
+  if (!Number.isInteger(day)) return interleaveTopics(items, seed);
+  const groups = new Map<Question['category'], Question[]>();
+  for (const item of items) {
+    if (!groups.has(item.category)) groups.set(item.category, []);
+    groups.get(item.category)!.push(item);
+  }
+  const topics = shuffled([...groups.keys()].sort(), seed + ':topics');
+  const visual = topics.filter((c) =>
+    ['portraits', 'stadiums', 'badges', 'connections'].includes(c),
+  );
+  const story = topics.filter((c) => !visual.includes(c) && c !== 'squads');
+  const order = [...new Set([visual[0], story[0], visual[1], story[1], ...topics])].filter(Boolean);
+  const picks: Question[] = [];
+  for (const c of order) {
+    const pool = groups.get(c)!;
+    const ordered = shuffled(
+      pool.sort((a, b) => (a.id < b.id ? -1 : 1)),
+      'calendar:' + c,
+    );
+    const index = ((day % ordered.length) + ordered.length) % ordered.length;
+    const pick = ordered[index];
+    if (!picks.some((q) => q.answer === pick.answer)) picks.push(pick);
+    if (picks.length === 5) return picks;
+  }
+  return [...picks, ...interleaveTopics(items, seed).filter((item) => !picks.includes(item))];
 }
 function interleaveClubStories(questions: Question[]): Question[] {
   const groups = new Map<string, Question[]>();
@@ -268,6 +313,29 @@ function interleaveTopics(questions: Question[], seed: string): Question[] {
   }
   return result;
 }
+// Keep recent interrupted games independently of the active result. Daily games have stable IDs.
+export function parkRound(profile: Profile, session: Session): Profile {
+  const paused = [profile.session, ...(profile.paused ?? [])].filter(
+    (s): s is Session => !!s && !s.completed && s.id !== session.id,
+  );
+  return { ...profile, session, paused: paused.slice(0, 5) };
+}
+export function revealNextClue(profile: Profile, question: Question): Profile {
+  const s = profile.session;
+  if (
+    !s ||
+    s.completed ||
+    s.questionIds[s.index] !== question.id ||
+    s.answers.length !== s.index ||
+    !question.clues ||
+    (s.revealed ?? 1) >= 3
+  )
+    return profile;
+  return { ...profile, session: { ...s, revealed: (s.revealed ?? 1) + 1 } };
+}
+export function clueStars(answers: Answer[]) {
+  return answers.reduce((total, a) => total + (a.correct && a.cluesUsed ? 4 - a.cluesUsed : 0), 0);
+}
 export function submit(
   profile: Profile,
   bank: Question[],
@@ -279,7 +347,13 @@ export function submit(
   const q = bank.find((q) => q.id === s.questionIds[s.index]);
   if (!q) throw new Error('This question is no longer available. Start a new round.');
   if (needsMoreSpecificAnswer(q, value)) return profile;
-  const answer = { questionId: q.id, value, correct: correctAnswer(q, value), hinted };
+  const answer = {
+    questionId: q.id,
+    value,
+    correct: correctAnswer(q, value),
+    hinted: hinted || (s.revealed ?? 1) > 1,
+    ...(q.clues ? { cluesUsed: s.revealed ?? 1 } : {}),
+  };
   const mistakes = answer.correct
     ? profile.mistakes.filter((id) => id !== q.id)
     : Array.from(new Set([...profile.mistakes, q.id]));
@@ -295,7 +369,7 @@ export function advance(profile: Profile): Profile {
   const s = profile.session;
   if (!s || s.completed || s.answers.length <= s.index) return profile;
   if (s.index < s.questionIds.length - 1)
-    return { ...profile, session: { ...s, index: s.index + 1 } };
+    return { ...profile, session: { ...s, index: s.index + 1, revealed: undefined } };
   const done = { ...s, completed: true };
   const previous =
     profile.history.find((h) => h.id === done.id) ??
@@ -329,6 +403,13 @@ export function validateBank(bank: Question[]): string[] {
       errors.push(`Expected exactly one correct option: ${q.id}`);
     if ((q.ambiguousAliases ?? []).some((a) => correctAnswer(q, a)))
       errors.push(`Ambiguous alias also accepted: ${q.id}`);
+    if (
+      q.clues &&
+      (q.clues.length !== 3 ||
+        new Set(q.clues.map(normalize)).size !== 3 ||
+        q.clues.some((c) => !c.trim() || normalize(c).includes(normalize(q.answer))))
+    )
+      errors.push('Invalid mystery clues: ' + q.id);
     if (!q.explanation || !q.hint || !q.era || !q.source.startsWith('https://'))
       errors.push(`Missing provenance: ${q.id}`);
     if (normalize(q.prompt).includes(normalize(q.answer)))
@@ -357,6 +438,11 @@ export function hydrate(raw: string | null, bank: Question[]): Profile {
     !['starter', 'fan', 'expert'].includes(String(p.difficulty)) ||
     typeof p.largeText !== 'boolean' ||
     typeof p.sound !== 'boolean' ||
+    (p.haptics !== undefined && typeof p.haptics !== 'boolean') ||
+    (p.paused !== undefined &&
+      (!Array.isArray(p.paused) ||
+        p.paused.length > 5 ||
+        !p.paused.every((s) => validSession(s) && !s.completed))) ||
     (p.timed !== undefined && typeof p.timed !== 'boolean') ||
     (p.reminder !== undefined && typeof p.reminder !== 'boolean')
   ) {
@@ -388,6 +474,10 @@ export function hydrate(raw: string | null, bank: Question[]): Profile {
   const valid = new Set(bank.map((q) => q.id));
   if (!validSession(profile.session) || profile.session.questionIds.some((id) => !valid.has(id)))
     profile.session = null;
+  if (profile.paused)
+    profile.paused = profile.paused.filter(
+      (s) => s.questionIds.every((id) => valid.has(id)) && s.id !== profile.session?.id,
+    );
   const solved = Array.from(
     new Set([
       ...(profile.solved ?? []),
@@ -426,6 +516,7 @@ function validSession(value: unknown): value is Session {
     typeof value.seed !== 'string' ||
     ![
       'mixed',
+      'mystery',
       'world',
       'clubs',
       'players',
@@ -446,6 +537,7 @@ function validSession(value: unknown): value is Session {
     typeof value.index !== 'number' ||
     value.index < 0 ||
     value.index >= value.questionIds.length ||
+    (value.revealed !== undefined && ![1, 2, 3].includes(value.revealed as number)) ||
     typeof value.daily !== 'boolean' ||
     typeof value.family !== 'boolean' ||
     typeof value.completed !== 'boolean'
@@ -467,7 +559,8 @@ function validSession(value: unknown): value is Session {
         a.questionId === ids[i] &&
         typeof a.value === 'string' &&
         typeof a.correct === 'boolean' &&
-        typeof a.hinted === 'boolean',
+        typeof a.hinted === 'boolean' &&
+        (a.cluesUsed === undefined || [1, 2, 3].includes(a.cluesUsed as number)),
     )
   )
     return false;

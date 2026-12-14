@@ -9,11 +9,11 @@
       "Kylian Mbappé",
       "Mohamed Salah"
     ],
-    "explanation": "Lionel Messi has represented Argentina. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His two goals in the final helped Argentina lift the trophy after a 36-year wait.",
     "hint": "International team: Argentina.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Lionel_Messi_20180626.jpg",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Messi",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -39,11 +39,11 @@
       "Mohamed Salah",
       "Erling Haaland"
     ],
-    "explanation": "Cristiano Ronaldo has represented Portugal. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His header in Moscow was the first of four goals he scored in Champions League finals.",
     "hint": "International team: Portugal.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_2018.jpg",
+    "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -71,11 +71,11 @@
       "Erling Haaland",
       "Harry Kane"
     ],
-    "explanation": "Kylian Mbappé has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He scored once in the 2018 final and three times in 2022. Only the first ended in a win.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Kylian_Mbapp%C3%A9_2018.jpg",
+    "source": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -100,11 +100,11 @@
       "Harry Kane",
       "Kevin De Bruyne"
     ],
-    "explanation": "Mohamed Salah has represented Egypt. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He scored 32 Premier League goals in his first Liverpool season, then won the Champions League in 2019.",
     "hint": "International team: Egypt.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Mohamed_Salah_2018.jpg",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Salah",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -130,11 +130,11 @@
       "Kevin De Bruyne",
       "Luka Modrić"
     ],
-    "explanation": "Erling Haaland has represented Norway. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Norway beat Honduras 12–0 that day. Those nine goals won him the tournament’s Golden Boot.",
     "hint": "International team: Norway.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_2023_(cropped_square).jpg",
+    "source": "https://en.wikipedia.org/wiki/Erling_Haaland",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -159,11 +159,11 @@
       "Luka Modrić",
       "Robert Lewandowski"
     ],
-    "explanation": "Harry Kane has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Three of his six goals at the 2018 World Cup came in one match against Panama.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Harry_Kane",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -188,11 +188,11 @@
       "Robert Lewandowski",
       "Vinícius Júnior"
     ],
-    "explanation": "Kevin De Bruyne has represented Belgium. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He reached 20 assists on the last day of the 2019/20 season against Norwich.",
     "hint": "International team: Belgium.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_USMNT_v_Belgium_Mar_28_2026-64_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -217,11 +217,11 @@
       "Vinícius Júnior",
       "Jude Bellingham"
     ],
-    "explanation": "Luka Modrić has represented Croatia. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He won the Ballon d’Or that year too, ending a run of ten awards shared by Messi and Cristiano Ronaldo.",
     "hint": "International team: Croatia.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg",
+    "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -246,11 +246,11 @@
       "Jude Bellingham",
       "Neymar"
     ],
-    "explanation": "Robert Lewandowski has represented Poland. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His four goals for Dortmund in 2013 included a penalty. They beat Madrid 4–1 that night.",
     "hint": "International team: Poland.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:2019147183134_2019-05-27_Fussball_1.FC_Kaiserslautern_vs_FC_Bayern_M%C3%BCnchen_-_Sven_-_1D_X_MK_II_-_0228_-_B70I8527_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -275,7 +275,7 @@
       "Neymar",
       "Luis Suárez"
     ],
-    "explanation": "Vinícius Júnior has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Vinícius Júnior has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -306,11 +306,11 @@
       "Luis Suárez",
       "Antoine Griezmann"
     ],
-    "explanation": "Jude Bellingham has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His equaliser came in the fifth minute of stoppage time. Harry Kane won it in extra time.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Jude_Bellingham",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -335,11 +335,11 @@
       "Chloe Kelly",
       "Alessia Russo"
     ],
-    "explanation": "Aitana Bonmatí has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She won the Champions League with Barcelona and the World Cup with Spain in the same summer.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_240422_214032.jpg",
+    "source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -364,11 +364,11 @@
       "Alessia Russo",
       "Salma Paralluelo"
     ],
-    "explanation": "Alexia Putellas has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She came on in the final minutes of Spain’s 1–0 win over England in Sydney.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:UWCL_2025-26_Final_C16.jpg",
+    "source": "https://en.wikipedia.org/wiki/Alexia_Putellas",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -393,11 +393,11 @@
       "Salma Paralluelo",
       "Linda Caicedo"
     ],
-    "explanation": "Sam Kerr has represented Australia. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She scored from long range against England in the 2023 World Cup semi-final in Sydney.",
     "hint": "International team: Australia.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Sam_Kerr_(Women_World_Cup_France_2019).jpg",
+    "source": "https://en.wikipedia.org/wiki/Sam_Kerr",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -422,11 +422,11 @@
       "Linda Caicedo",
       "Caroline Graham Hansen"
     ],
-    "explanation": "Ada Hegerberg has represented Norway. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Her three goals came in just 16 minutes as Lyon beat Barcelona 4–1.",
     "hint": "International team: Norway.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:AHegerberg.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ada_Hegerberg",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -451,7 +451,7 @@
       "Caroline Graham Hansen",
       "Mary Earps"
     ],
-    "explanation": "Wendie Renard has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Wendie Renard has represented France.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
@@ -480,11 +480,11 @@
       "Mary Earps",
       "Hannah Hampton"
     ],
-    "explanation": "Lucy Bronze has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She scored with a header in England’s 4–0 semi-final victory over Sweden.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:20250510-Lucy_Bronze_(cropped_-_portrait).jpg",
+    "source": "https://en.wikipedia.org/wiki/Lucy_Bronze",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -509,11 +509,11 @@
       "Hannah Hampton",
       "Lauren Hemp"
     ],
-    "explanation": "Marta has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Her 17 World Cup goals include seven at the 2007 tournament alone.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:NC_Courage_vs_Orlando_Pride_(Jun_2024)_073_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Marta_(footballer)",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -536,7 +536,7 @@
       "Petr Čech",
       "Peter Schmeichel"
     ],
-    "explanation": "Ronaldinho has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Ronaldinho has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -563,11 +563,11 @@
       "Peter Schmeichel",
       "Edwin van der Sar"
     ],
-    "explanation": "Zinedine Zidane has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His two headers helped France beat Brazil. Four years later his volley won the Champions League in Glasgow.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg",
+    "source": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -592,11 +592,11 @@
       "Edwin van der Sar",
       "Ronaldinho"
     ],
-    "explanation": "Thierry Henry has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Arsenal won 26 and drew 12 of their league games in the 2003/04 Invincibles season.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Thierry_Henry",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -621,11 +621,11 @@
       "Ronaldinho",
       "Zinedine Zidane"
     ],
-    "explanation": "Didier Drogba has represented Ivory Coast. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He headed in an 88th-minute corner before slotting the decisive kick past Manuel Neuer.",
     "hint": "International team: Ivory Coast.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Didier_Drogba_(2019)_(cropped2).jpg",
+    "source": "https://en.wikipedia.org/wiki/Didier_Drogba",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -650,7 +650,7 @@
       "Zinedine Zidane",
       "Thierry Henry"
     ],
-    "explanation": "Andrés Iniesta has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Andrés Iniesta has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -679,7 +679,7 @@
       "Thierry Henry",
       "Didier Drogba"
     ],
-    "explanation": "Gianluigi Buffon has represented Italy. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Gianluigi Buffon has represented Italy.",
     "hint": "International team: Italy.",
     "category": "portraits",
     "difficulty": "fan",
@@ -708,7 +708,7 @@
       "Didier Drogba",
       "Andrés Iniesta"
     ],
-    "explanation": "Kaká has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Kaká has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -735,7 +735,7 @@
       "Toni Kroos",
       "Manuel Neuer"
     ],
-    "explanation": "Neymar has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Neymar has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -765,7 +765,7 @@
       "Manuel Neuer",
       "Thibaut Courtois"
     ],
-    "explanation": "Luis Suárez has represented Uruguay. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Luis Suárez has represented Uruguay.",
     "hint": "International team: Uruguay.",
     "category": "portraits",
     "difficulty": "fan",
@@ -794,7 +794,7 @@
       "Thibaut Courtois",
       "Alisson Becker"
     ],
-    "explanation": "Antoine Griezmann has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Antoine Griezmann has represented France.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
@@ -823,7 +823,7 @@
       "Alisson Becker",
       "Pedri"
     ],
-    "explanation": "Bukayo Saka has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Bukayo Saka has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -852,7 +852,7 @@
       "Pedri",
       "Jamal Musiala"
     ],
-    "explanation": "Phil Foden has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Phil Foden has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -881,11 +881,11 @@
       "Jamal Musiala",
       "Lamine Yamal"
     ],
-    "explanation": "Son Heung-min has represented South Korea. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He and Mohamed Salah finished on 23 league goals each. None of his were penalties.",
     "hint": "International team: South Korea.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:BFA_2023_-2_Heung-Min_Son_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Son_Heung-min",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -912,7 +912,7 @@
       "Lamine Yamal",
       "Sergio Ramos"
     ],
-    "explanation": "Sadio Mané has represented Senegal. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Sadio Mané has represented Senegal.",
     "hint": "International team: Senegal.",
     "category": "portraits",
     "difficulty": "fan",
@@ -941,7 +941,7 @@
       "Sergio Ramos",
       "Jan Oblak"
     ],
-    "explanation": "Victor Osimhen has represented Nigeria. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Victor Osimhen has represented Nigeria.",
     "hint": "International team: Nigeria.",
     "category": "portraits",
     "difficulty": "fan",
@@ -970,11 +970,11 @@
       "Jan Oblak",
       "Florian Wirtz"
     ],
-    "explanation": "Rodri has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "His first-time finish against Inter completed a treble for Manchester City.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Rodri_Argentina_v_Spain_19_July_2026-187_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Rodri_(footballer,_born_1996)",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -997,7 +997,7 @@
       "Florian Wirtz",
       "Lionel Messi"
     ],
-    "explanation": "Declan Rice has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Declan Rice has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1026,7 +1026,7 @@
       "Lionel Messi",
       "Cristiano Ronaldo"
     ],
-    "explanation": "Cole Palmer has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Cole Palmer has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1055,7 +1055,7 @@
       "Cristiano Ronaldo",
       "Kylian Mbappé"
     ],
-    "explanation": "Ousmane Dembélé has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Ousmane Dembélé has represented France.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1084,7 +1084,7 @@
       "Kylian Mbappé",
       "Mohamed Salah"
     ],
-    "explanation": "Lautaro Martínez has represented Argentina. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Lautaro Martínez has represented Argentina.",
     "hint": "International team: Argentina.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1114,7 +1114,7 @@
       "Mohamed Salah",
       "Erling Haaland"
     ],
-    "explanation": "Bruno Fernandes has represented Portugal. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Bruno Fernandes has represented Portugal.",
     "hint": "International team: Portugal.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1143,7 +1143,7 @@
       "Erling Haaland",
       "Harry Kane"
     ],
-    "explanation": "Virgil van Dijk has represented Netherlands. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Virgil van Dijk has represented Netherlands.",
     "hint": "International team: Netherlands.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1172,11 +1172,11 @@
       "Caroline Graham Hansen",
       "Mary Earps"
     ],
-    "explanation": "Beth Mead has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She finished level on goals with Alexandra Popp. More assists put her first.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Eng_Women_0_Czech_Rep_0_11_10_2022-225_(52426070932)_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Beth_Mead",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -1201,7 +1201,7 @@
       "Mary Earps",
       "Hannah Hampton"
     ],
-    "explanation": "Leah Williamson has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Leah Williamson has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1230,11 +1230,11 @@
       "Hannah Hampton",
       "Lauren Hemp"
     ],
-    "explanation": "Megan Rapinoe has represented United States. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Six goals and three assists helped her win the scoring award on minutes played.",
     "hint": "International team: United States.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_(48675274817)_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Megan_Rapinoe",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -1259,11 +1259,11 @@
       "Lauren Hemp",
       "Georgia Stanway"
     ],
-    "explanation": "Alex Morgan has represented United States. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Her winning goal against England in the World Cup semi-final came on her 30th birthday.",
     "hint": "International team: United States.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Alex_Morgan_May19.jpg",
+    "source": "https://en.wikipedia.org/wiki/Alex_Morgan",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -1288,7 +1288,7 @@
       "Georgia Stanway",
       "Keira Walsh"
     ],
-    "explanation": "Rose Lavelle has represented United States. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Rose Lavelle has represented United States.",
     "hint": "International team: United States.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1317,11 +1317,11 @@
       "Thierry Henry",
       "Didier Drogba"
     ],
-    "explanation": "Pelé has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He was only 17 in 1958. He also won in 1962 and 1970.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg",
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -1344,7 +1344,7 @@
       "Didier Drogba",
       "Andrés Iniesta"
     ],
-    "explanation": "Diego Maradona has represented Argentina. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Diego Maradona has represented Argentina.",
     "hint": "International team: Argentina.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1373,11 +1373,11 @@
       "Andrés Iniesta",
       "Gianluigi Buffon"
     ],
-    "explanation": "Ronaldo Nazário has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He scored twice in the second half in Yokohama, four years after losing a World Cup final to France.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_(cropped2).jpg",
+    "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -1405,7 +1405,7 @@
       "Gianluigi Buffon",
       "Kaká"
     ],
-    "explanation": "David Beckham has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "David Beckham has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1434,7 +1434,7 @@
       "Kaká",
       "Pelé"
     ],
-    "explanation": "Steven Gerrard has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Steven Gerrard has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1463,7 +1463,7 @@
       "Phil Foden",
       "Son Heung-min"
     ],
-    "explanation": "Karim Benzema has represented France. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Karim Benzema has represented France.",
     "hint": "International team: France.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1492,7 +1492,7 @@
       "Son Heung-min",
       "Sadio Mané"
     ],
-    "explanation": "Toni Kroos has represented Germany. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Toni Kroos has represented Germany.",
     "hint": "International team: Germany.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1521,7 +1521,7 @@
       "Sadio Mané",
       "Victor Osimhen"
     ],
-    "explanation": "Manuel Neuer has represented Germany. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Manuel Neuer has represented Germany.",
     "hint": "International team: Germany.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1550,7 +1550,7 @@
       "Victor Osimhen",
       "Rodri"
     ],
-    "explanation": "Thibaut Courtois has represented Belgium. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Thibaut Courtois has represented Belgium.",
     "hint": "International team: Belgium.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1579,7 +1579,7 @@
       "Rodri",
       "Declan Rice"
     ],
-    "explanation": "Alisson Becker has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Alisson Becker has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1608,7 +1608,7 @@
       "Declan Rice",
       "Cole Palmer"
     ],
-    "explanation": "Pedri has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Pedri has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1635,7 +1635,7 @@
       "Cole Palmer",
       "Ousmane Dembélé"
     ],
-    "explanation": "Jamal Musiala has represented Germany. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Jamal Musiala has represented Germany.",
     "hint": "International team: Germany.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1664,7 +1664,7 @@
       "Ousmane Dembélé",
       "Lautaro Martínez"
     ],
-    "explanation": "Lamine Yamal has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Lamine Yamal has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1693,7 +1693,7 @@
       "Megan Rapinoe",
       "Alex Morgan"
     ],
-    "explanation": "Lauren James has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Lauren James has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1722,11 +1722,11 @@
       "Alex Morgan",
       "Rose Lavelle"
     ],
-    "explanation": "Chloe Kelly has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "She followed up a loose ball at a corner and poked in the winner in the 110th minute.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:On_29.07.England_Lionesses_Bus_Celebration_-_The_Mall,_Lond2025_11_(cropped-J1).jpg",
+    "source": "https://en.wikipedia.org/wiki/Chloe_Kelly",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -1751,11 +1751,11 @@
       "Rose Lavelle",
       "Lauren James"
     ],
-    "explanation": "Alessia Russo has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Her backheel went between the goalkeeper’s legs in a 4–0 semi-final win.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Valerenga-Arsenal_WUCL_12-12-2024_CG3A4421_05_(cropped-J1).jpg",
+    "source": "https://en.wikipedia.org/wiki/Alessia_Russo",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -1780,7 +1780,7 @@
       "Lauren James",
       "Chloe Kelly"
     ],
-    "explanation": "Salma Paralluelo has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Salma Paralluelo has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1809,7 +1809,7 @@
       "Chloe Kelly",
       "Alessia Russo"
     ],
-    "explanation": "Linda Caicedo has represented Colombia. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Linda Caicedo has represented Colombia.",
     "hint": "International team: Colombia.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1838,7 +1838,7 @@
       "Alessia Russo",
       "Salma Paralluelo"
     ],
-    "explanation": "Caroline Graham Hansen has represented Norway. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Caroline Graham Hansen has represented Norway.",
     "hint": "International team: Norway.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1868,7 +1868,7 @@
       "Edwin van der Sar",
       "Ronaldinho"
     ],
-    "explanation": "Andrea Pirlo has represented Italy. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Andrea Pirlo has represented Italy.",
     "hint": "International team: Italy.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1897,7 +1897,7 @@
       "Ronaldinho",
       "Zinedine Zidane"
     ],
-    "explanation": "Francesco Totti has represented Italy. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Francesco Totti has represented Italy.",
     "hint": "International team: Italy.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1926,7 +1926,7 @@
       "Zinedine Zidane",
       "Thierry Henry"
     ],
-    "explanation": "Carles Puyol has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Carles Puyol has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1955,7 +1955,7 @@
       "Thierry Henry",
       "Didier Drogba"
     ],
-    "explanation": "Zlatan Ibrahimović has represented Sweden. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Zlatan Ibrahimović has represented Sweden.",
     "hint": "International team: Sweden.",
     "category": "portraits",
     "difficulty": "fan",
@@ -1985,7 +1985,7 @@
       "Didier Drogba",
       "Andrés Iniesta"
     ],
-    "explanation": "Rivaldo has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Rivaldo has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2012,7 +2012,7 @@
       "Andrés Iniesta",
       "Gianluigi Buffon"
     ],
-    "explanation": "Roberto Carlos has represented Brazil. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Roberto Carlos has represented Brazil.",
     "hint": "International team: Brazil.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2039,11 +2039,11 @@
       "Gianluigi Buffon",
       "Kaká"
     ],
-    "explanation": "Iker Casillas has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "He kept clean sheets in all four knockout matches in South Africa. Spain won each one 1–0.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
-    "source": "https://commons.wikimedia.org/wiki/File:Iker-Casillas-SportsTrade-2021-cropped.jpg",
+    "source": "https://en.wikipedia.org/wiki/Iker_Casillas",
     "era": "Player gallery · archive portraits",
     "premium": false,
     "visual": {
@@ -2068,7 +2068,7 @@
       "Kaká",
       "Pelé"
     ],
-    "explanation": "Oliver Kahn has represented Germany. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Oliver Kahn has represented Germany.",
     "hint": "International team: Germany.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2097,7 +2097,7 @@
       "Pelé",
       "Diego Maradona"
     ],
-    "explanation": "Petr Čech has represented Czech Republic. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Petr Čech has represented Czech Republic.",
     "hint": "International team: Czech Republic.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2127,7 +2127,7 @@
       "Diego Maradona",
       "Ronaldo Nazário"
     ],
-    "explanation": "Peter Schmeichel has represented Denmark. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Peter Schmeichel has represented Denmark.",
     "hint": "International team: Denmark.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2156,7 +2156,7 @@
       "Ronaldo Nazário",
       "David Beckham"
     ],
-    "explanation": "Edwin van der Sar has represented Netherlands. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Edwin van der Sar has represented Netherlands.",
     "hint": "International team: Netherlands.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2185,7 +2185,7 @@
       "Erling Haaland",
       "Harry Kane"
     ],
-    "explanation": "Sergio Ramos has represented Spain. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Sergio Ramos has represented Spain.",
     "hint": "International team: Spain.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2214,7 +2214,7 @@
       "Harry Kane",
       "Kevin De Bruyne"
     ],
-    "explanation": "Jan Oblak has represented Slovenia. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Jan Oblak has represented Slovenia.",
     "hint": "International team: Slovenia.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2243,7 +2243,7 @@
       "Kevin De Bruyne",
       "Luka Modrić"
     ],
-    "explanation": "Florian Wirtz has represented Germany. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Florian Wirtz has represented Germany.",
     "hint": "International team: Germany.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2272,7 +2272,7 @@
       "Wendie Renard",
       "Lucy Bronze"
     ],
-    "explanation": "Mary Earps has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Mary Earps has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2301,7 +2301,7 @@
       "Lucy Bronze",
       "Marta"
     ],
-    "explanation": "Hannah Hampton has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Hannah Hampton has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2330,7 +2330,7 @@
       "Marta",
       "Beth Mead"
     ],
-    "explanation": "Lauren Hemp has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Lauren Hemp has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2359,7 +2359,7 @@
       "Beth Mead",
       "Leah Williamson"
     ],
-    "explanation": "Georgia Stanway has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Georgia Stanway has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2388,7 +2388,7 @@
       "Leah Williamson",
       "Megan Rapinoe"
     ],
-    "explanation": "Keira Walsh has represented England. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Keira Walsh has represented England.",
     "hint": "International team: England.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2417,7 +2417,7 @@
       "Megan Rapinoe",
       "Alex Morgan"
     ],
-    "explanation": "Vivianne Miedema has represented Netherlands. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Vivianne Miedema has represented Netherlands.",
     "hint": "International team: Netherlands.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2446,7 +2446,7 @@
       "Alex Morgan",
       "Rose Lavelle"
     ],
-    "explanation": "Pernille Harder has represented Denmark. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Pernille Harder has represented Denmark.",
     "hint": "International team: Denmark.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2475,7 +2475,7 @@
       "Rose Lavelle",
       "Lauren James"
     ],
-    "explanation": "Khadija Shaw has represented Jamaica. This archive portrait is a visual identity question, not a current-club claim.",
+    "explanation": "Khadija Shaw has represented Jamaica.",
     "hint": "International team: Jamaica.",
     "category": "portraits",
     "difficulty": "fan",
@@ -2501,11 +2501,11 @@
     "answer": "Arsenal",
     "options": [
       "Arsenal",
-      "Real Madrid",
-      "Manchester City",
-      "AC Milan"
+      "FC Barcelona",
+      "Manchester United",
+      "Sporting Clube de Portugal"
     ],
-    "explanation": "The cannon and red colours point to Arsenal, known as the Gunners. This is the club’s actual crest.",
+    "explanation": "The cannon and red colours point to Arsenal, known as the Gunners.",
     "hint": "North London · The Gunners",
     "category": "badges",
     "difficulty": "fan",
@@ -2527,11 +2527,11 @@
     "answer": "Real Madrid",
     "options": [
       "Real Madrid",
-      "Manchester City",
-      "AC Milan",
-      "Juventus"
+      "Aston Villa",
+      "SSC Napoli",
+      "VfB Stuttgart"
     ],
-    "explanation": "White, a crown and the Spanish capital point to Real Madrid. This is the club’s actual crest.",
+    "explanation": "White, a crown and the Spanish capital point to Real Madrid.",
     "hint": "Spanish capital · Los Blancos",
     "category": "badges",
     "difficulty": "fan",
@@ -2553,11 +2553,11 @@
     "answer": "Manchester City",
     "options": [
       "Manchester City",
-      "AC Milan",
-      "Juventus",
-      "FC Barcelona"
+      "Atlético de Madrid",
+      "Paris Saint-Germain",
+      "Villarreal CF"
     ],
-    "explanation": "The ship and sky-blue colours point to Manchester City. This is the club’s actual crest.",
+    "explanation": "The ship and sky-blue colours point to Manchester City.",
     "hint": "Manchester · The sky-blue side",
     "category": "badges",
     "difficulty": "fan",
@@ -2579,11 +2579,11 @@
     "answer": "AC Milan",
     "options": [
       "AC Milan",
-      "Juventus",
-      "FC Barcelona",
-      "Arsenal"
+      "Borussia Dortmund",
+      "FC Porto",
+      "FC Bayern München"
     ],
-    "explanation": "Red and black are the colours behind AC Milan’s Rossoneri nickname. This is the club’s actual crest.",
+    "explanation": "Red and black are the colours behind AC Milan’s Rossoneri nickname.",
     "hint": "Milan · The Rossoneri",
     "category": "badges",
     "difficulty": "fan",
@@ -2605,11 +2605,11 @@
     "answer": "Juventus",
     "options": [
       "Juventus",
-      "FC Barcelona",
-      "Arsenal",
-      "Real Madrid"
+      "Feyenoord",
+      "Real Betis Balompié",
+      "Galatasaray A.Ş."
     ],
-    "explanation": "Black and white and the city of Turin point to Juventus. This is the club’s actual crest.",
+    "explanation": "Black and white and the city of Turin point to Juventus.",
     "hint": "Turin · The Bianconeri",
     "category": "badges",
     "difficulty": "fan",
@@ -2631,11 +2631,11 @@
     "answer": "FC Barcelona",
     "options": [
       "FC Barcelona",
-      "Arsenal",
-      "Real Madrid",
-      "Manchester City"
+      "Liverpool FC",
+      "AS Roma",
+      "PSV Eindhoven"
     ],
-    "explanation": "Blue and garnet are the colours behind Barcelona’s Blaugrana nickname. This is the club’s actual crest.",
+    "explanation": "Blue and garnet are the colours behind Barcelona’s Blaugrana nickname.",
     "hint": "Catalonia · The Blaugrana",
     "category": "badges",
     "difficulty": "fan",
@@ -2739,7 +2739,7 @@
       "Stade de France",
       "Santiago Bernabéu Stadium"
     ],
-    "explanation": "San Siro is in Milan. This archive photograph does not claim to show its current condition.",
+    "explanation": "San Siro is in Milan.",
     "hint": "Location: Milan.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -2765,7 +2765,7 @@
       "Santiago Bernabéu Stadium",
       "Olympiastadion (Berlin)"
     ],
-    "explanation": "Camp Nou is in Barcelona. This archive photograph does not claim to show its current condition.",
+    "explanation": "Camp Nou is in Barcelona.",
     "hint": "Location: Barcelona.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -2791,7 +2791,7 @@
       "Olympiastadion (Berlin)",
       "Estádio da Luz"
     ],
-    "explanation": "Stade de France is in Saint-Denis. This archive photograph does not claim to show its current condition.",
+    "explanation": "Stade de France is in Saint-Denis.",
     "hint": "Location: Saint-Denis.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -2817,7 +2817,7 @@
       "Estádio da Luz",
       "Wembley Stadium"
     ],
-    "explanation": "Santiago Bernabéu Stadium is in Madrid. This archive photograph does not claim to show its current condition.",
+    "explanation": "Santiago Bernabéu Stadium is in Madrid.",
     "hint": "Location: Madrid.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -2843,7 +2843,7 @@
       "Wembley Stadium",
       "Allianz Arena"
     ],
-    "explanation": "Olympiastadion (Berlin) is in Berlin. This archive photograph does not claim to show its current condition.",
+    "explanation": "Olympiastadion (Berlin) is in Berlin.",
     "hint": "Location: Berlin.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -2869,7 +2869,7 @@
       "Allianz Arena",
       "Maracanã"
     ],
-    "explanation": "Estádio da Luz is in Lisbon. This archive photograph does not claim to show its current condition.",
+    "explanation": "Estádio da Luz is in Lisbon.",
     "hint": "Location: Lisbon.",
     "category": "stadiums",
     "difficulty": "fan",
@@ -2883,6 +2883,474 @@
     },
     "assetIds": [
       "da-luz"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52683",
+    "prompt": "Which club uses this crest?",
+    "answer": "Aston Villa",
+    "options": [
+      "Aston Villa",
+      "Manchester United",
+      "Sporting Clube de Portugal",
+      "FC Shakhtar Donetsk"
+    ],
+    "explanation": "The lion sits above 1874, the year Aston Villa was founded.",
+    "hint": "This club plays in Birmingham.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52683.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52683",
+      "description": "A gold lion on sky blue with a claret edge."
+    },
+    "assetIds": [
+      "crest-ucl27-52683"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50124",
+    "prompt": "Which club uses this crest?",
+    "answer": "Atlético de Madrid",
+    "options": [
+      "Atlético de Madrid",
+      "SSC Napoli",
+      "VfB Stuttgart",
+      "Arsenal"
+    ],
+    "explanation": "The bear and tree are symbols of Madrid. The red and white stripes belong to Atlético.",
+    "hint": "Look for a team in the Spanish capital.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50124.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50124",
+      "description": "A small bear reaching for a tree, seven stars and stripes."
+    },
+    "assetIds": [
+      "crest-ucl27-50124"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52758",
+    "prompt": "Which club uses this crest?",
+    "answer": "Borussia Dortmund",
+    "options": [
+      "Borussia Dortmund",
+      "Paris Saint-Germain",
+      "Villarreal CF",
+      "Real Madrid"
+    ],
+    "explanation": "The 09 on Borussia Dortmund’s crest stands for 1909.",
+    "hint": "The home supporters are known for their Yellow Wall.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52758.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52758",
+      "description": "A yellow circle with heavy black lettering above the number 09."
+    },
+    "assetIds": [
+      "crest-ucl27-52758"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52749",
+    "prompt": "Which club uses this crest?",
+    "answer": "Feyenoord",
+    "options": [
+      "Feyenoord",
+      "FC Porto",
+      "FC Bayern München",
+      "Manchester City"
+    ],
+    "explanation": "Feyenoord put a gold F over their two shirt colours, red and white.",
+    "hint": "This Dutch club plays at De Kuip.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52749.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52749",
+      "description": "A gold letter on a circle split between red and white."
+    },
+    "assetIds": [
+      "crest-ucl27-52749"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-7889",
+    "prompt": "Which club uses this crest?",
+    "answer": "Liverpool FC",
+    "options": [
+      "Liverpool FC",
+      "Real Betis Balompié",
+      "Galatasaray A.Ş.",
+      "AC Milan"
+    ],
+    "explanation": "The Liver bird is a symbol of Liverpool and also appears on the city’s waterfront.",
+    "hint": "Think of Anfield.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/7889.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-7889",
+      "description": "A red bird holding a sprig in its beak."
+    },
+    "assetIds": [
+      "crest-ucl27-7889"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52682",
+    "prompt": "Which club uses this crest?",
+    "answer": "Manchester United",
+    "options": [
+      "Manchester United",
+      "AS Roma",
+      "PSV Eindhoven",
+      "Juventus"
+    ],
+    "explanation": "The little devil gives Manchester United’s badge a link to their nickname, the Red Devils.",
+    "hint": "The players call Old Trafford home.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52682.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52682",
+      "description": "A red figure with a three-pronged fork and a ship above it."
+    },
+    "assetIds": [
+      "crest-ucl27-52682"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50136",
+    "prompt": "Which club uses this crest?",
+    "answer": "SSC Napoli",
+    "options": [
+      "SSC Napoli",
+      "Sporting Clube de Portugal",
+      "FC Shakhtar Donetsk",
+      "FC Barcelona"
+    ],
+    "explanation": "Napoli’s white N sits in the middle of the same blue the team wears.",
+    "hint": "This Italian side plays near Mount Vesuvius.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50136.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50136",
+      "description": "A single white letter on a sky-blue disc."
+    },
+    "assetIds": [
+      "crest-ucl27-50136"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52747",
+    "prompt": "Which club uses this crest?",
+    "answer": "Paris Saint-Germain",
+    "options": [
+      "Paris Saint-Germain",
+      "VfB Stuttgart",
+      "Arsenal",
+      "Aston Villa"
+    ],
+    "explanation": "The tower is the Eiffel Tower. A gold fleur-de-lis sits under it on the PSG badge.",
+    "hint": "The team comes from the capital of France.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52747.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52747",
+      "description": "A red tower over a gold flower, inside a blue circle."
+    },
+    "assetIds": [
+      "crest-ucl27-52747"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50064",
+    "prompt": "Which club uses this crest?",
+    "answer": "FC Porto",
+    "options": [
+      "FC Porto",
+      "Villarreal CF",
+      "Real Madrid",
+      "Atlético de Madrid"
+    ],
+    "explanation": "FC Porto’s badge combines the city’s arms with a football bearing the club’s initials.",
+    "hint": "The team wears blue and white stripes in Portugal.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50064.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50064",
+      "description": "A blue football topped with a coat of arms and a small dragon."
+    },
+    "assetIds": [
+      "crest-ucl27-50064"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52265",
+    "prompt": "Which club uses this crest?",
+    "answer": "Real Betis Balompié",
+    "options": [
+      "Real Betis Balompié",
+      "FC Bayern München",
+      "Manchester City",
+      "Borussia Dortmund"
+    ],
+    "explanation": "Real Betis put two linked letters at the centre of a green and white triangle.",
+    "hint": "This Spanish team plays in Seville.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52265.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52265",
+      "description": "A crowned triangle with green and white stripes."
+    },
+    "assetIds": [
+      "crest-ucl27-52265"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50137",
+    "prompt": "Which club uses this crest?",
+    "answer": "AS Roma",
+    "options": [
+      "AS Roma",
+      "Galatasaray A.Ş.",
+      "AC Milan",
+      "Feyenoord"
+    ],
+    "explanation": "The wolf and twins refer to the legend of Rome’s founders, Romulus and Remus.",
+    "hint": "This team plays in the Italian capital.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50137.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50137",
+      "description": "A wolf stands over two babies on a gold and deep red shield."
+    },
+    "assetIds": [
+      "crest-ucl27-50137"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50149",
+    "prompt": "Which club uses this crest?",
+    "answer": "Sporting Clube de Portugal",
+    "options": [
+      "Sporting Clube de Portugal",
+      "PSV Eindhoven",
+      "Juventus",
+      "Liverpool FC"
+    ],
+    "explanation": "The lion on Sporting’s green shield faces left and stands on its hind legs.",
+    "hint": "Look for a club from Lisbon.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50149.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50149",
+      "description": "A white lion on a green shield."
+    },
+    "assetIds": [
+      "crest-ucl27-50149"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50107",
+    "prompt": "Which club uses this crest?",
+    "answer": "VfB Stuttgart",
+    "options": [
+      "VfB Stuttgart",
+      "FC Shakhtar Donetsk",
+      "FC Barcelona",
+      "Manchester United"
+    ],
+    "explanation": "The black antlers feature on Stuttgart’s badge and the coat of arms of Württemberg.",
+    "hint": "This German club plays in a city famous for making cars.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50107.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50107",
+      "description": "Three black antlers on yellow below a red monogram."
+    },
+    "assetIds": [
+      "crest-ucl27-50107"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-70691",
+    "prompt": "Which club uses this crest?",
+    "answer": "Villarreal CF",
+    "options": [
+      "Villarreal CF",
+      "Arsenal",
+      "Aston Villa",
+      "SSC Napoli"
+    ],
+    "explanation": "The diamond on Villarreal’s badge contains red stripes behind the letters CVF.",
+    "hint": "This Spanish club is called the Yellow Submarine.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/70691.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-70691",
+      "description": "A yellow diamond inside a blue circle with a crown."
+    },
+    "assetIds": [
+      "crest-ucl27-70691"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50037",
+    "prompt": "Which club uses this crest?",
+    "answer": "FC Bayern München",
+    "options": [
+      "FC Bayern München",
+      "Real Madrid",
+      "Atlético de Madrid",
+      "Paris Saint-Germain"
+    ],
+    "explanation": "The pattern in the middle of Bayern’s crest uses the colours of Bavaria.",
+    "hint": "The team comes from Bavaria.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50037.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50037",
+      "description": "Blue and white diamonds inside a thick red ring."
+    },
+    "assetIds": [
+      "crest-ucl27-50037"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50067",
+    "prompt": "Which club uses this crest?",
+    "answer": "Galatasaray A.Ş.",
+    "options": [
+      "Galatasaray A.Ş.",
+      "Manchester City",
+      "Borussia Dortmund",
+      "FC Porto"
+    ],
+    "explanation": "The letters G and S loop around each other on Galatasaray’s crest.",
+    "hint": "This club comes from Istanbul.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50067.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50067",
+      "description": "Two linked red and yellow letters above the year 1905."
+    },
+    "assetIds": [
+      "crest-ucl27-50067"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-50062",
+    "prompt": "Which club uses this crest?",
+    "answer": "PSV Eindhoven",
+    "options": [
+      "PSV Eindhoven",
+      "AC Milan",
+      "Feyenoord",
+      "Real Betis Balompié"
+    ],
+    "explanation": "The pennant carries PSV, short for Philips Sport Vereniging.",
+    "hint": "This Dutch team began as a sports club for Philips employees.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/50062.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-50062",
+      "description": "An oval of red and white stripes with a pennant and two stars."
+    },
+    "assetIds": [
+      "crest-ucl27-50062"
+    ]
+  },
+  {
+    "id": "visual-crest-ucl27-52707",
+    "prompt": "Which club uses this crest?",
+    "answer": "FC Shakhtar Donetsk",
+    "options": [
+      "FC Shakhtar Donetsk",
+      "Juventus",
+      "Liverpool FC",
+      "AS Roma"
+    ],
+    "explanation": "The crossed hammers on Shakhtar’s crest are a nod to the region’s mining history.",
+    "hint": "The club’s name means miner in Ukrainian.",
+    "category": "badges",
+    "difficulty": "fan",
+    "source": "https://img.uefa.com/imgml/TP/teams/logos/240x240/52707.png",
+    "era": "Club crests",
+    "premium": false,
+    "visual": {
+      "kind": "badge",
+      "key": "crest-ucl27-52707",
+      "description": "A black and orange flame over two crossed tools."
+    },
+    "assetIds": [
+      "crest-ucl27-52707"
     ]
   }
 ]

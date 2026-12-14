@@ -22,8 +22,7 @@ test('a finished round becomes a code that a friend plays and compares against',
   const mine = await session(page),
     total = mine.questionIds.length,
     first = (bank as Question[]).find((q) => q.id === mine.questionIds[0])!;
-  if (first.category === 'portraits')
-    await page.getByRole('button', { name: 'Use answer choices', exact: true }).click();
+  if (first.category === 'portraits') await expect(page.getByTestId('option-0')).toBeVisible();
   await page
     .getByRole('button', { name: first.options.find((o) => correctAnswer(first, o))!, exact: true })
     .click();

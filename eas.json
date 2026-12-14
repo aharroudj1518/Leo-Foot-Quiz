@@ -42,6 +42,10 @@
         "EXPO_PUBLIC_COMMERCE_READY": "false"
       },
       "node": "22.20.0"
+    },
+    "qa": {
+      "extends": "validation",
+      "autoIncrement": false
     }
   },
   "submit": {

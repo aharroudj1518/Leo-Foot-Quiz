@@ -218,9 +218,9 @@ export function SquadClue({
 
 const k = StyleSheet.create({
   card: {
-    backgroundColor: '#10445B',
+    backgroundColor: '#172630',
     borderWidth: 2,
-    borderColor: '#8DCDD4',
+    borderColor: '#344956',
     borderRadius: 18,
     padding: 16,
     marginBottom: 14,
@@ -278,7 +278,7 @@ const k = StyleSheet.create({
     height: 19,
     borderBottomLeftRadius: 20,
     borderBottomRightRadius: 20,
-    backgroundColor: '#10445B',
+    backgroundColor: '#172630',
     borderBottomWidth: 4,
     borderLeftWidth: 3,
     borderRightWidth: 3,

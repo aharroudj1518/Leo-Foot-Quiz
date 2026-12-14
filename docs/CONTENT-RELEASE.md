@@ -2,7 +2,9 @@
 
 `npm run check:release` checks the question bank, editorial approval, a per-question review ledger and declared image clearance. The production EAS profile invokes it through `eas-build-post-install`; other existing profiles remain development/validation builds. Run this command explicitly for any other public distribution path. This is a content check, not complete store release approval.
 
-The current result is intentionally failing: none of the 174 questions has independent sign-off. Do not fill the ledger with invented reviewers or approvals to make it pass.
+The 0.7.1 catalogue contains 1,761 free questions and 40 locked Legends questions. The bank also retains 1,124 retired records to support earlier saves. The production check covers all 2,925 records. Only record reviews that took place, with the real reviewer and the exact content they saw.
+
+Run `node scripts/add-matchday.mjs` after the existing import scripts to apply the finals, three-clue player puzzles and crest updates. Preserve the existing record order. Challenge codes encode question positions.
 
 ## Question review
 
@@ -16,13 +18,13 @@ The original roadmap's 1,000-question target and regional/women's coverage goals
 
 ## Images
 
-Version 0.2.0 adds 14 visual questions to the original 160 text questions. Every visual question declares an asset ID; the current assets remain marked review-required. See VISUAL-REDESIGN.md and the in-app credits for provenance. `Assets - Examples/Cartoon.png` is a competitor screenshot, not a cleared asset. Do not import or trace its players, badges or league marks into the app.
+All 119 visual questions declare an asset ID. They cover 86 portraits, 24 club badges and nine stadiums. Check the in-app credits and [asset register](../src/content/asset-register.json) for the creator and source of each asset. The portrait records list six public domain sources and 80 Creative Commons sources. The public-release assessment remains open for every declared image. The current [menu artwork](ARTWORK-0.7.0.md) has separate provenance. Keep competitor screenshots out of the app.
 
 For future visual questions, declare `assetIds` on each question and register those IDs in `src/content/asset-register.json`. Required fields are `id`, `status`, `creator`, `reviewer`, `licenseEvidence`, `territories`, `commercialUse`, `platforms` (both `ios` and `android`), `likenessAndMarksAssessment`, `referenceImageAssessment` and `expiresAt`. These must describe actual evidence; a filled string is not legal clearance. Match territories against the selected launch countries during the release review. Recheck perpetual licenses periodically by choosing a review date for `expiresAt`.
 
 Original generic shirts, pitch diagrams, flags/position clues and fictional mascots can support the visual style without copying a footballer's portrait. Commissioned cartoons of identifiable players still need a jurisdiction-appropriate likeness/mark assessment and suitable rights in reference imagery. Keep a complete text-clue alternative.
 
-The register currently covers declared question images only. App icons, UI artwork, sound and store screenshots also require an asset inventory before launch. Future image rendering/import must use this register; the checker cannot detect undeclared imagery hidden in arbitrary UI code.
+The register has 215 entries, including club crests outside the visual questions. The automated checks cover the 119 question references. Include the other uses of crests, app icons, interface artwork, audio and store screenshots in the manual release inventory.
 
 ## Technical requirements
 

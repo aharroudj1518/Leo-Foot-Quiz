@@ -1,0 +1,482 @@
+[
+  {
+    "id": "messi",
+    "name": "Lionel Messi",
+    "clues": [
+      "I scored in every knockout round at the 2022 World Cup.",
+      "I moved from Barcelona to Paris and then Miami.",
+      "I captained Argentina in Qatar."
+    ],
+    "choices": [
+      "cr7",
+      "henry",
+      "modric"
+    ],
+    "explanation": "His two goals in the final helped Argentina lift the trophy after a 36-year wait.",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Messi"
+  },
+  {
+    "id": "cr7",
+    "name": "Cristiano Ronaldo",
+    "clues": [
+      "I scored for the winning team in the 2008 Champions League final.",
+      "I wore the number 7 for both Manchester United and Real Madrid.",
+      "Portugal won EURO 2016 with me as captain."
+    ],
+    "choices": [
+      "salah",
+      "henry",
+      "kane"
+    ],
+    "explanation": "His header in Moscow was the first of four goals he scored in Champions League finals.",
+    "source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+  },
+  {
+    "id": "mbappe",
+    "name": "Kylian Mbappé",
+    "clues": [
+      "I scored in a World Cup final as a teenager in 2018.",
+      "I played for Monaco and Paris Saint-Germain.",
+      "I scored a hat-trick for France in the 2022 final."
+    ],
+    "choices": [
+      "kane",
+      "modric",
+      "lewandowski"
+    ],
+    "explanation": "He scored once in the 2018 final and three times in 2022. Only the first ended in a win.",
+    "source": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+  },
+  {
+    "id": "haaland",
+    "name": "Erling Haaland",
+    "clues": [
+      "I scored nine times in a single game at the 2019 Under-20 World Cup.",
+      "I played for Salzburg and Borussia Dortmund.",
+      "I scored 36 league goals in my first season with Manchester City."
+    ],
+    "choices": [
+      "bellingham",
+      "son",
+      "henry"
+    ],
+    "explanation": "Norway beat Honduras 12–0 that day. Those nine goals won him the tournament’s Golden Boot.",
+    "source": "https://en.wikipedia.org/wiki/Erling_Haaland"
+  },
+  {
+    "id": "salah",
+    "name": "Mohamed Salah",
+    "clues": [
+      "I played for Basel before moving to Chelsea.",
+      "I came back to England from Roma in 2017.",
+      "Liverpool fans call me the Egyptian King."
+    ],
+    "choices": [
+      "kane",
+      "debruyne",
+      "henry"
+    ],
+    "explanation": "He scored 32 Premier League goals in his first Liverpool season, then won the Champions League in 2019.",
+    "source": "https://en.wikipedia.org/wiki/Mohamed_Salah"
+  },
+  {
+    "id": "kane",
+    "name": "Harry Kane",
+    "clues": [
+      "I won the World Cup Golden Boot with six goals in Russia.",
+      "I left Tottenham for Bayern in 2023.",
+      "I captained England in two EURO finals."
+    ],
+    "choices": [
+      "mbappe",
+      "salah",
+      "son"
+    ],
+    "explanation": "Three of his six goals at the 2018 World Cup came in one match against Panama.",
+    "source": "https://en.wikipedia.org/wiki/Harry_Kane"
+  },
+  {
+    "id": "marta",
+    "name": "Marta",
+    "clues": [
+      "I scored in five different Women’s World Cups.",
+      "I played club football in Sweden and for Orlando Pride.",
+      "Fans in Brazil call me the Queen of Football."
+    ],
+    "choices": [
+      "rapinoe",
+      "kerr",
+      "hegerberg"
+    ],
+    "explanation": "Her 17 World Cup goals include seven at the 2007 tournament alone.",
+    "source": "https://en.wikipedia.org/wiki/Marta_(footballer)"
+  },
+  {
+    "id": "russo",
+    "name": "Alessia Russo",
+    "clues": [
+      "I came off the bench to score four times at EURO 2022.",
+      "I moved from Manchester United to Arsenal in 2023.",
+      "I scored a backheel against Sweden for England."
+    ],
+    "choices": [
+      "mead",
+      "kerr",
+      "bronze"
+    ],
+    "explanation": "Her backheel went between the goalkeeper’s legs in a 4–0 semi-final win.",
+    "source": "https://en.wikipedia.org/wiki/Alessia_Russo"
+  },
+  {
+    "id": "mead",
+    "name": "Beth Mead",
+    "clues": [
+      "Six goals won me the Golden Boot at EURO 2022.",
+      "I played for Sunderland before joining Arsenal.",
+      "I scored England’s first goal at EURO 2022 at Old Trafford."
+    ],
+    "choices": [
+      "kelly",
+      "russo",
+      "putellas"
+    ],
+    "explanation": "She finished level on goals with Alexandra Popp. More assists put her first.",
+    "source": "https://en.wikipedia.org/wiki/Beth_Mead"
+  },
+  {
+    "id": "kelly",
+    "name": "Chloe Kelly",
+    "clues": [
+      "I played for Everton before moving to Manchester City.",
+      "I came on as a substitute in the EURO 2022 final.",
+      "I scored England’s winner against Germany at Wembley."
+    ],
+    "choices": [
+      "russo",
+      "bronze",
+      "mead"
+    ],
+    "explanation": "She followed up a loose ball at a corner and poked in the winner in the 110th minute.",
+    "source": "https://en.wikipedia.org/wiki/Chloe_Kelly"
+  },
+  {
+    "id": "henry",
+    "name": "Thierry Henry",
+    "clues": [
+      "I moved from Juventus to London in 1999.",
+      "I went unbeaten in a Premier League season.",
+      "I wore number 14 and became Arsenal’s record goalscorer."
+    ],
+    "choices": [
+      "drogba",
+      "zidane",
+      "kane"
+    ],
+    "explanation": "Arsenal won 26 and drew 12 of their league games in the 2003/04 Invincibles season.",
+    "source": "https://en.wikipedia.org/wiki/Thierry_Henry"
+  },
+  {
+    "id": "modric",
+    "name": "Luka Modrić",
+    "clues": [
+      "I played for Dinamo Zagreb before moving to London.",
+      "I swapped Tottenham for Real Madrid.",
+      "I won the Golden Ball as Croatia’s captain at the 2018 World Cup."
+    ],
+    "choices": [
+      "bellingham",
+      "henry",
+      "rodri"
+    ],
+    "explanation": "He won the Ballon d’Or that year too, ending a run of ten awards shared by Messi and Cristiano Ronaldo.",
+    "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87"
+  },
+  {
+    "id": "rodri",
+    "name": "Rodri",
+    "clues": [
+      "I played for Villarreal and Atlético Madrid.",
+      "My goal won the 2023 Champions League final in Istanbul.",
+      "I won the 2024 Ballon d’Or as a Manchester City midfielder."
+    ],
+    "choices": [
+      "modric",
+      "son",
+      "debruyne"
+    ],
+    "explanation": "His first-time finish against Inter completed a treble for Manchester City.",
+    "source": "https://en.wikipedia.org/wiki/Rodri_(footballer,_born_1996)"
+  },
+  {
+    "id": "son",
+    "name": "Son Heung-min",
+    "clues": [
+      "I shared the Premier League Golden Boot in 2022.",
+      "I moved from Bayer Leverkusen to Tottenham.",
+      "I captained South Korea at the 2022 World Cup."
+    ],
+    "choices": [
+      "haaland",
+      "henry",
+      "modric"
+    ],
+    "explanation": "He and Mohamed Salah finished on 23 league goals each. None of his were penalties.",
+    "source": "https://en.wikipedia.org/wiki/Son_Heung-min"
+  },
+  {
+    "id": "bellingham",
+    "name": "Jude Bellingham",
+    "clues": [
+      "My first club retired my number 22 shirt when I was 17.",
+      "I went from Birmingham to Dortmund to Madrid.",
+      "My overhead kick saved England against Slovakia at EURO 2024."
+    ],
+    "choices": [
+      "debruyne",
+      "modric",
+      "kane"
+    ],
+    "explanation": "His equaliser came in the fifth minute of stoppage time. Harry Kane won it in extra time.",
+    "source": "https://en.wikipedia.org/wiki/Jude_Bellingham"
+  },
+  {
+    "id": "debruyne",
+    "name": "Kevin De Bruyne",
+    "clues": [
+      "I played for Wolfsburg before moving to Manchester in 2015.",
+      "I matched Thierry Henry’s record of 20 assists in a Premier League season.",
+      "I wore Manchester City’s number 17 and played for Belgium."
+    ],
+    "choices": [
+      "kane",
+      "son",
+      "salah"
+    ],
+    "explanation": "He reached 20 assists on the last day of the 2019/20 season against Norwich.",
+    "source": "https://en.wikipedia.org/wiki/Kevin_De_Bruyne"
+  },
+  {
+    "id": "aitana",
+    "name": "Aitana Bonmatí",
+    "clues": [
+      "I won the Golden Ball at the 2023 Women’s World Cup.",
+      "I play in midfield and came through Barcelona’s academy.",
+      "I won my first Ballon d’Or in 2023, the year Spain became world champions."
+    ],
+    "choices": [
+      "putellas",
+      "mead",
+      "bronze"
+    ],
+    "explanation": "She won the Champions League with Barcelona and the World Cup with Spain in the same summer.",
+    "source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD"
+  },
+  {
+    "id": "bronze",
+    "name": "Lucy Bronze",
+    "clues": [
+      "I won three Champions League titles in a row with Lyon.",
+      "I later won the same competition twice with Barcelona.",
+      "I played right-back for England in the EURO 2022 final."
+    ],
+    "choices": [
+      "morgan",
+      "mead",
+      "kerr"
+    ],
+    "explanation": "She scored with a header in England’s 4–0 semi-final victory over Sweden.",
+    "source": "https://en.wikipedia.org/wiki/Lucy_Bronze"
+  },
+  {
+    "id": "kerr",
+    "name": "Sam Kerr",
+    "clues": [
+      "I won top scorer awards in Australia, the United States and England.",
+      "I scored for Chelsea in three straight FA Cup finals from 2021 to 2023.",
+      "I captained Australia’s Matildas at a home World Cup."
+    ],
+    "choices": [
+      "kelly",
+      "putellas",
+      "morgan"
+    ],
+    "explanation": "She scored from long range against England in the 2023 World Cup semi-final in Sydney.",
+    "source": "https://en.wikipedia.org/wiki/Sam_Kerr"
+  },
+  {
+    "id": "rapinoe",
+    "name": "Megan Rapinoe",
+    "clues": [
+      "I won both the Golden Ball and Golden Boot at the 2019 World Cup.",
+      "I opened the scoring from the spot against the Netherlands in the final.",
+      "I wore number 15 for the United States and had pink hair in France."
+    ],
+    "choices": [
+      "marta",
+      "mead",
+      "kerr"
+    ],
+    "explanation": "Six goals and three assists helped her win the scoring award on minutes played.",
+    "source": "https://en.wikipedia.org/wiki/Megan_Rapinoe"
+  },
+  {
+    "id": "pele",
+    "name": "Pelé",
+    "clues": [
+      "I scored twice in a World Cup final in Sweden.",
+      "I played for Santos and the New York Cosmos.",
+      "I won three World Cups with Brazil."
+    ],
+    "choices": [
+      "r9",
+      "zidane",
+      "messi"
+    ],
+    "explanation": "He was only 17 in 1958. He also won in 1962 and 1970.",
+    "source": "https://en.wikipedia.org/wiki/Pel%C3%A9"
+  },
+  {
+    "id": "zidane",
+    "name": "Zinedine Zidane",
+    "clues": [
+      "I wore number 5 for Real Madrid.",
+      "I scored twice from corners in the 1998 World Cup final.",
+      "I won three Champions Leagues in a row as Madrid’s coach."
+    ],
+    "choices": [
+      "deschamps",
+      "drogba",
+      "henry"
+    ],
+    "explanation": "His two headers helped France beat Brazil. Four years later his volley won the Champions League in Glasgow.",
+    "source": "https://en.wikipedia.org/wiki/Zinedine_Zidane"
+  },
+  {
+    "id": "drogba",
+    "name": "Didier Drogba",
+    "clues": [
+      "I joined an English club from Marseille in 2004.",
+      "I equalised with a late header in the 2012 Champions League final.",
+      "I took the penalty that won Chelsea their first Champions League."
+    ],
+    "choices": [
+      "henry",
+      "lewandowski",
+      "r9"
+    ],
+    "explanation": "He headed in an 88th-minute corner before slotting the decisive kick past Manuel Neuer.",
+    "source": "https://en.wikipedia.org/wiki/Didier_Drogba"
+  },
+  {
+    "id": "lewandowski",
+    "name": "Robert Lewandowski",
+    "clues": [
+      "I scored four against Real Madrid in a Champions League semi-final.",
+      "I scored five goals in nine minutes after coming off the bench against Wolfsburg.",
+      "I captained Poland and led the line for Bayern Munich."
+    ],
+    "choices": [
+      "drogba",
+      "kane",
+      "cr7"
+    ],
+    "explanation": "His four goals for Dortmund in 2013 included a penalty. They beat Madrid 4–1 that night.",
+    "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski"
+  },
+  {
+    "id": "r9",
+    "name": "Ronaldo Nazário",
+    "clues": [
+      "I played for both Milan clubs and both sides of El Clásico.",
+      "I scored eight times at the 2002 World Cup.",
+      "I scored both of Brazil’s goals in the 2002 final. Fans call me R9."
+    ],
+    "choices": [
+      "pele",
+      "henry",
+      "messi"
+    ],
+    "explanation": "He scored twice in the second half in Yokohama, four years after losing a World Cup final to France.",
+    "source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)"
+  },
+  {
+    "id": "casillas",
+    "name": "Iker Casillas",
+    "clues": [
+      "I was 19 when I kept a clean sheet in the 2000 Champions League final.",
+      "I played for Real Madrid and later Porto.",
+      "I lifted the 2010 World Cup wearing Spain’s goalkeeping gloves."
+    ],
+    "choices": [
+      "Gianluigi Buffon",
+      "Oliver Kahn",
+      "Peter Schmeichel"
+    ],
+    "explanation": "He kept clean sheets in all four knockout matches in South Africa. Spain won each one 1–0.",
+    "source": "https://en.wikipedia.org/wiki/Iker_Casillas"
+  },
+  {
+    "id": "morgan",
+    "name": "Alex Morgan",
+    "clues": [
+      "I scored the winner in the 123rd minute of an Olympic semi-final.",
+      "I wore number 13 for the United States.",
+      "I celebrated a header against England in 2019 by pretending to sip tea."
+    ],
+    "choices": [
+      "rapinoe",
+      "kerr",
+      "bronze"
+    ],
+    "explanation": "Her winning goal against England in the World Cup semi-final came on her 30th birthday.",
+    "source": "https://en.wikipedia.org/wiki/Alex_Morgan"
+  },
+  {
+    "id": "hegerberg",
+    "name": "Ada Hegerberg",
+    "clues": [
+      "I scored a first-half hat-trick in the 2019 Champions League final.",
+      "I made my name up front for Lyon.",
+      "I’m the Norwegian who won the first women’s Ballon d’Or."
+    ],
+    "choices": [
+      "marta",
+      "aitana",
+      "kerr"
+    ],
+    "explanation": "Her three goals came in just 16 minutes as Lyon beat Barcelona 4–1.",
+    "source": "https://en.wikipedia.org/wiki/Ada_Hegerberg"
+  },
+  {
+    "id": "putellas",
+    "name": "Alexia Putellas",
+    "clues": [
+      "I won back-to-back Ballons d’Or in 2021 and 2022.",
+      "A knee injury ruled me out of EURO 2022.",
+      "I returned to win the World Cup with Spain in 2023 and wore 11 for Barcelona."
+    ],
+    "choices": [
+      "aitana",
+      "hegerberg",
+      "morgan"
+    ],
+    "explanation": "She came on in the final minutes of Spain’s 1–0 win over England in Sydney.",
+    "source": "https://en.wikipedia.org/wiki/Alexia_Putellas"
+  },
+  {
+    "id": "deschamps",
+    "name": "Didier Deschamps",
+    "clues": [
+      "I lifted the European Cup with Marseille in 1993.",
+      "I captained the hosts to the 1998 World Cup.",
+      "Twenty years later I coached France to another world title."
+    ],
+    "choices": [
+      "zidane",
+      "pele",
+      "henry"
+    ],
+    "explanation": "He joined Mário Zagallo and Franz Beckenbauer in winning the men’s World Cup as both a player and a coach.",
+    "source": "https://en.wikipedia.org/wiki/Didier_Deschamps"
+  }
+]

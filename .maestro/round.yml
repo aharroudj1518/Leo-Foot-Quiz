@@ -1,0 +1,42 @@
+appId: com.leoqo.footballquiz
+name: Daily Five saves the answer across a cold start
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: '.*daily-play'
+    timeout: 45000
+- takeScreenshot: home
+- tapOn:
+    id: '.*daily-play'
+- assertVisible: 'QUESTION 1 OF 5'
+- takeScreenshot: daily
+- tapOn:
+    id: '.*option-0'
+- assertVisible: 'Next question'
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible:
+      id: '.*resume-round'
+    timeout: 30000
+- tapOn:
+    id: '.*resume-round'
+- assertVisible: 'Next question'
+- takeScreenshot: saved-answer
+- repeat:
+    times: 4
+    commands:
+      - tapOn: 'Next question'
+      - tapOn:
+          id: '.*option-0'
+- tapOn: 'See my result'
+- assertVisible: 'Review this round'
+- takeScreenshot: result
+- tapOn: 'Leoqo home'
+- tapOn:
+    id: '.*game-mystery'
+- tapOn: 'Reveal another clue for one star'
+- assertVisible: 'CLUE 2 OF 3'
+- takeScreenshot: mystery

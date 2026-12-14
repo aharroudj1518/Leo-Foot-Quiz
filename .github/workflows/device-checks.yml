@@ -1,0 +1,129 @@
+name: Leoqo device checks
+on:
+  push:
+    branches: [qa/leoqo-070-device-tests]
+    paths:
+      - .maestro/**
+      - .github/workflows/device-checks.yml
+permissions:
+  contents: read
+concurrency:
+  group: leoqo-070-device-checks
+  cancel-in-progress: true
+jobs:
+  devices:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            target: Android
+          - os: macos-15
+            target: iOS
+    name: ${{ matrix.target }} device tests
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 22
+    env:
+      MAESTRO_CLI_NO_ANALYTICS: '1'
+      MAESTRO_CLI_NO_UPDATE_CHECK: '1'
+      MAESTRO_DRIVER_STARTUP_TIMEOUT: '180000'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+          sparse-checkout: .maestro
+      - name: Set up Maestro CLI
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --retry 3 --proto '=https' \
+            https://github.com/mobile-dev-inc/Maestro/releases/download/cli-2.13.0/maestro.zip -o cli.zip
+          echo "ccc536679ed35e3a84b7e9e5c364f2371204c291fb331fec8c00e3e496dda5ff  cli.zip" | shasum -a 256 -c -
+          unzip -q cli.zip
+          chmod +x maestro/bin/maestro
+          echo "$RUNNER_TEMP/maestro/bin" >> "$GITHUB_PATH"
+          java -version
+      - name: Fetch private validation build
+        shell: bash
+        env:
+          ANDROID_URL: ${{ matrix.target == 'Android' && secrets.LEO_QA_071_ANDROID || '' }}
+          IOS_URL: ${{ matrix.target == 'iOS' && secrets.LEO_QA_071_IOS || '' }}
+        run: |
+          set -euo pipefail
+          url="${ANDROID_URL:-$IOS_URL}"
+          test -n "$url"
+          curl --silent --fail --location --proto '=https' --retry 3 \
+            "$url" -o "$RUNNER_TEMP/validation-build"
+          test -s "$RUNNER_TEMP/validation-build"
+      - name: Install on Android emulator
+        if: matrix.target == 'Android'
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          export ANDROID_USER_HOME="$HOME/.android"
+          export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          test -c /dev/kvm
+          sudo chgrp "$(id -gn)" /dev/kvm
+          sudo chmod g+rw /dev/kvm
+          system='system-images;android-35;default;x86_64'
+          sdkmanager --install 'emulator' "$system" > "$RUNNER_TEMP/sdk-install.log"
+          echo no | avdmanager create avd --force --name phone --device pixel_6 --package "$system" --path "$ANDROID_AVD_HOME/phone.avd"
+          if [[ ! -f "$ANDROID_AVD_HOME/phone.ini" ]]; then
+            test -f "$ANDROID_AVD_HOME/phone.avd/config.ini"
+            printf 'avd.ini.encoding=UTF-8\npath=%s/phone.avd\ntarget=android-35\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/phone.ini"
+          fi
+          "$ANDROID_HOME/emulator/emulator" -accel-check
+          "$ANDROID_HOME/emulator/emulator" -list-avds
+          adb start-server
+          nohup "$ANDROID_HOME/emulator/emulator" -avd phone -no-window -no-audio -no-boot-anim -no-snapshot \
+            -gpu swiftshader -camera-back none -no-metrics -feature -Vulkan -memory 2048 -cores 2 \
+            > "$RUNNER_TEMP/emulator.log" 2>&1 < /dev/null &
+          emulator_pid=$!
+          until adb shell getprop sys.boot_completed 2>/dev/null | grep -q 1; do
+            if ! kill -0 "$emulator_pid" 2>/dev/null || (( SECONDS > 420 )); then
+              tail -n 45 "$RUNNER_TEMP/emulator.log"
+              adb devices -l
+              exit 1
+            fi
+            sleep 3
+          done
+          adb shell input keyevent 82
+          for option in window_animation_scale transition_animation_scale animator_duration_scale; do
+            adb shell settings put global "$option" 0
+          done
+          mv "$RUNNER_TEMP/validation-build" "$RUNNER_TEMP/leoqo.apk"
+          adb install -r "$RUNNER_TEMP/leoqo.apk"
+          adb shell pm path com.leoqo.footballquiz
+          adb shell dumpsys package com.leoqo.footballquiz | grep -F 'versionName=0.7.1'
+          echo "DEVICE=$(adb get-serialno)" >> "$GITHUB_ENV"
+      - name: Install on iPhone simulator
+        if: matrix.target == 'iOS'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir app
+          tar -xzf validation-build -C app
+          app_path="$(find app -type d -name '*.app' -print -quit)"
+          test -n "$app_path"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app_path/Info.plist")" = com.leoqo.footballquiz
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$app_path/Info.plist")" = 0.7.1
+          device="$(xcrun simctl list devices available -j | python3 -c '
+          import json,sys
+          choices=json.load(sys.stdin)["devices"]
+          ios=[(tuple(map(int,k.split("iOS-")[-1].split("-"))),d) for k,ds in choices.items() if ".iOS-" in k for d in ds if d["name"].startswith("iPhone")]
+          version,device=max(ios,key=lambda p:(p[0],p[1]["name"].endswith("Pro")))
+          print(device["name"],version,file=sys.stderr)
+          print(device["udid"])')"
+          xcrun simctl bootstatus "$device" -b
+          xcrun simctl install "$device" "$app_path"
+          echo "DEVICE=$device" >> "$GITHUB_ENV"
+      - name: Run cold start, quiz and photo checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          maestro --device "$DEVICE" test .maestro/round.yml
+          maestro --device "$DEVICE" test .maestro/photos.yml

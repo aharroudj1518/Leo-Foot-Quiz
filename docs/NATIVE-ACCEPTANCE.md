@@ -1,5 +1,9 @@
 # Native validation
 
+For 0.7.1 see [current validation evidence](RELEASE-0.7.1.md). The device checklist below predates the newer quiz modes and remains useful for physical-device acceptance. The current album chapters contain 37, 26 and 23 players.
+
+## Historical validation records
+
 Version 0.3.0 validation is being built from commit cb9f3fd. It includes the 1,448-question catalogue, 25-photo gallery, player album chapters, lion emblem, letter board, image framing fixes and ownership lifecycle changes. See NATIVE-BUILDS-0.3.0.md for the latest build handles and status. Older artifacts below are historical.
 
 For the newer visual edition 0.2.0, use the build IDs and evidence in [VISUAL-REDESIGN.md](VISUAL-REDESIGN.md). The 0.1.0 builds below are historical foundation-validation artifacts and do not include the new visual modes.

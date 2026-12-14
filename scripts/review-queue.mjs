@@ -51,6 +51,7 @@ if (cmd === 'approve' || cmd === 'reject') {
       [
         `[${reviewed(q) ? ledger.questions[q.id].status : 'to review'}] ${q.id} · ${q.category} · ${q.difficulty}${q.premium ? ' · pack' : ''}`,
         'Q: ' + q.prompt.replace(/\n+/g, ' '),
+        ...(q.clues ?? []).map((clue, i) => 'Clue ' + (i + 1) + ': ' + clue),
         'A: ' + q.answer + (q.aliases?.length ? ` (also: ${q.aliases.join(', ')})` : ''),
         'Options: ' + q.options.join(' | '),
         'Why: ' + q.explanation,

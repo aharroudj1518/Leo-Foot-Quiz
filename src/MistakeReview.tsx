@@ -35,6 +35,11 @@ export function MistakeReview({
           )}
           {item.squadClue && <SquadClue {...item.squadClue} />}
           <Text style={[s.modeTitle, text]}>{item.prompt}</Text>
+          {item.clues?.map((c) => (
+            <Text key={c} style={s.body}>
+              {c}
+            </Text>
+          ))}
           <Text style={[text, { color: C.green, fontWeight: '800' }]}>{item.answer}</Text>
           <Text style={[s.body, text]}>{item.explanation}</Text>
           <Button

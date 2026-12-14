@@ -67,7 +67,10 @@ test('viewing a completed daily result preserves an unfinished practice round', 
     () => JSON.parse(localStorage.getItem('leoqo.profile.v1')!).session,
   );
   await page.getByRole('button', { name: 'See today’s result', exact: true }).click();
-  await expect(page.getByText('FULL TIME. WELL PLAYED.')).toBeVisible();
+  await expect(
+    page.getByTestId('round-result').getByText('Daily Five', { exact: true }),
+  ).toBeVisible();
+  await expect(page.getByLabel('0 of 5 correct', { exact: true })).toBeVisible();
   expect(
     await page.evaluate(() => JSON.parse(localStorage.getItem('leoqo.profile.v1')!).session),
   ).toEqual(saved);
@@ -93,7 +96,8 @@ test('a full round survives refresh and records one result', async ({ page }) =>
       .getByRole('button', { name: i === 10 ? 'See my result' : 'Next question', exact: true })
       .click();
   }
-  await expect(page.getByText('FULL TIME. WELL PLAYED.')).toBeVisible();
+  await expect(page.getByTestId('round-result').getByText('TRY THE ONES YOU MISSED')).toBeVisible();
+  await expect(page.getByLabel('0 of 10 correct', { exact: true })).toBeVisible();
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('leoqo.profile.v1')!));
   expect(saved.history).toHaveLength(1);
   expect(saved.mistakes).toHaveLength(10);
