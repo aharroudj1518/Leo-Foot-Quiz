@@ -241,7 +241,13 @@ fs.writeFileSync(new URL('visual-questions.json', dir), JSON.stringify(additions
 const existing = JSON.parse(fs.readFileSync(new URL('questions.json', dir), 'utf8'));
 const replacements = new Map(additions.map((q) => [q.id, q]));
 const bank = existing.flatMap((q) =>
-  q.id.startsWith('visual-') ? (replacements.has(q.id) ? [replacements.get(q.id)] : []) : [q],
+  q.id.startsWith('visual-')
+    ? replacements.has(q.id)
+      ? [replacements.get(q.id)]
+      : q.retired
+        ? [q]
+        : []
+    : [q],
 );
 const existingIds = new Set(existing.map((q) => q.id));
 bank.push(...additions.filter((q) => !existingIds.has(q.id)));

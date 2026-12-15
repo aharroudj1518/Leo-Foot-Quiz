@@ -3,7 +3,7 @@ import { Image, Pressable, StyleSheet, View, useWindowDimensions } from 'react-n
 import { LinearGradient } from 'expo-linear-gradient';
 import { Text } from './Typography';
 import { C, Icon, s, display } from './ui';
-import type { Mode, Profile } from './core/quiz';
+import type { Mode, Profile, Question } from './core/quiz';
 import { lineups } from './core/lineups';
 import { DailyChallenge } from './DailyChallenge';
 import { visualImages } from './VisualExperience';
@@ -12,7 +12,7 @@ import connections from './content/connection-questions.json';
 import { t } from './i18n';
 
 const count = (category: Mode) =>
-  visuals.filter((q) => q.category === category && !q.retired).length;
+  (visuals as Question[]).filter((q) => q.category === category && !q.retired).length;
 export const art = {
   shirt: require('../assets/brand/shirt.png'),
   shields: require('../assets/brand/badges.png'),

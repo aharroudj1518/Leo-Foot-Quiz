@@ -3447,9 +3447,6 @@
       "key": "bonmati",
       "description": "Dark-haired woman in a burgundy dress holding a silver award."
     },
-    "assetIds": [
-      "bonmati"
-    ],
     "aliases": [
       "Bonmatí"
     ],
@@ -3477,9 +3474,6 @@
       "key": "putellas",
       "description": "Woman with her hair tied back, raising one fist while holding a large trophy in a blue and garnet shirt."
     },
-    "assetIds": [
-      "putellas"
-    ],
     "aliases": [
       "Putellas"
     ],
@@ -3507,9 +3501,6 @@
       "key": "kerr",
       "description": "Dark-haired woman walking on a pitch in a yellow Australia number twenty kit."
     },
-    "assetIds": [
-      "kerr"
-    ],
     "aliases": [
       "Kerr"
     ],
@@ -3537,9 +3528,6 @@
       "key": "hegerberg",
       "description": "Fair-haired woman with braided hair wearing a white Lyon shirt."
     },
-    "assetIds": [
-      "hegerberg"
-    ],
     "aliases": [
       "Hegerberg"
     ],
@@ -3567,9 +3555,6 @@
       "key": "renard",
       "description": "Woman with dark hair pulled back wearing a red training shirt."
     },
-    "assetIds": [
-      "renard"
-    ],
     "aliases": [
       "Renard"
     ],
@@ -3597,9 +3582,6 @@
       "key": "bronze",
       "description": "Woman with hair tied back wearing earphones and a blue Chelsea top."
     },
-    "assetIds": [
-      "bronze"
-    ],
     "aliases": [
       "Bronze"
     ],
@@ -3627,9 +3609,6 @@
       "key": "marta",
       "description": "Woman with dark hair pulled back wearing an orange Orlando Pride shirt."
     },
-    "assetIds": [
-      "marta"
-    ],
     "aliases": [],
     "retired": true
   },
@@ -4291,9 +4270,6 @@
       "key": "mead",
       "description": "Smiling player with blonde hair in a high bun, wearing a black padded jacket."
     },
-    "assetIds": [
-      "mead"
-    ],
     "aliases": [
       "Mead"
     ],
@@ -4321,9 +4297,6 @@
       "key": "williamson",
       "description": "Smiling, blonde-haired player with sunglasses on her head, wearing a white celebration shirt and medal ribbon."
     },
-    "assetIds": [
-      "williamson"
-    ],
     "aliases": [
       "Williamson"
     ],
@@ -4351,9 +4324,6 @@
       "key": "rapinoe",
       "description": "Smiling player with short pink hair wearing a blue training jacket."
     },
-    "assetIds": [
-      "rapinoe"
-    ],
     "aliases": [
       "Rapinoe"
     ],
@@ -4381,9 +4351,6 @@
       "key": "morgan",
       "description": "Dark-haired player with a headband running in a red United States shirt."
     },
-    "assetIds": [
-      "morgan"
-    ],
     "aliases": [
       "Morgan"
     ],
@@ -4411,9 +4378,6 @@
       "key": "lavelle",
       "description": "Player with her hair tied back under a pink headband, wearing a pale United States shirt."
     },
-    "assetIds": [
-      "lavelle"
-    ],
     "aliases": [
       "Lavelle"
     ],
@@ -5496,9 +5460,6 @@
       "key": "lauren-james",
       "description": "Player running in a bright red number-eleven shirt, with her hair tied back."
     },
-    "assetIds": [
-      "lauren-james"
-    ],
     "aliases": [
       "James"
     ],
@@ -5526,9 +5487,6 @@
       "key": "chloe-kelly",
       "description": "Smiling blonde player with sunglasses on her head, holding a silver trophy."
     },
-    "assetIds": [
-      "chloe-kelly"
-    ],
     "aliases": [
       "Kelly"
     ],
@@ -5556,9 +5514,6 @@
       "key": "alessia-russo",
       "description": "Player with a blonde ponytail, seen in profile wearing a red shirt with white sleeves."
     },
-    "assetIds": [
-      "alessia-russo"
-    ],
     "aliases": [
       "Russo"
     ],
@@ -5586,9 +5541,6 @@
       "key": "paralluelo",
       "description": "Player with dark braided hair, looking over her shoulder in a turquoise shirt."
     },
-    "assetIds": [
-      "paralluelo"
-    ],
     "aliases": [
       "Paralluelo"
     ],
@@ -5616,9 +5568,6 @@
       "key": "caicedo",
       "description": "Player with dark braids tied back, holding the collar of a white zip-up jacket."
     },
-    "assetIds": [
-      "caicedo"
-    ],
     "aliases": [
       "Caicedo"
     ],
@@ -5646,9 +5595,6 @@
       "key": "graham-hansen",
       "description": "Player with a light brown ponytail wearing a turquoise shirt with red sleeve trim."
     },
-    "assetIds": [
-      "graham-hansen"
-    ],
     "aliases": [
       "Graham Hansen",
       "Hansen"
@@ -6159,9 +6105,6 @@
       "key": "earps",
       "description": "Goalkeeper with tied-back brown hair wearing a bright yellow shirt."
     },
-    "assetIds": [
-      "earps"
-    ],
     "aliases": [
       "Earps"
     ],
@@ -6189,9 +6132,6 @@
       "key": "hampton",
       "description": "Smiling goalkeeper with tied-back fair hair, wearing a turquoise shirt and holding a trophy."
     },
-    "assetIds": [
-      "hampton"
-    ],
     "aliases": [
       "Hampton"
     ],
@@ -6219,9 +6159,6 @@
       "key": "hemp",
       "description": "Player in the foreground with a high ponytail, wearing a dark jacket with green trim."
     },
-    "assetIds": [
-      "hemp"
-    ],
     "aliases": [
       "Hemp"
     ],
@@ -6249,9 +6186,6 @@
       "key": "stanway",
       "description": "Smiling player with tied-back fair hair leaning over an orange railing in a white shirt."
     },
-    "assetIds": [
-      "stanway"
-    ],
     "aliases": [
       "Stanway"
     ],
@@ -6279,9 +6213,6 @@
       "key": "walsh",
       "description": "Player with a high ponytail wearing a blue training jacket and a backpack strap."
     },
-    "assetIds": [
-      "walsh"
-    ],
     "aliases": [
       "Walsh"
     ],
@@ -6309,9 +6240,6 @@
       "key": "miedema",
       "description": "Player with tied-back brown hair standing on grass in a pastel tracksuit over a patterned red shirt."
     },
-    "assetIds": [
-      "miedema"
-    ],
     "aliases": [
       "Miedema"
     ],
@@ -6339,9 +6267,6 @@
       "key": "harder",
       "description": "Fair-haired player with a pink headband wearing a red Denmark shirt."
     },
-    "assetIds": [
-      "harder"
-    ],
     "aliases": [
       "Harder"
     ],
@@ -6369,9 +6294,6 @@
       "key": "shaw",
       "description": "Smiling player with long braids and folded arms, wearing a yellow Jamaica shirt."
     },
-    "assetIds": [
-      "shaw"
-    ],
     "aliases": [
       "Shaw",
       "Bunny Shaw"

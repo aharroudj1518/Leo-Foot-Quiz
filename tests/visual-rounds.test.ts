@@ -39,7 +39,7 @@ describe('visual rounds', () => {
   });
   it('declares every visual asset for release review and includes a text alternative', () => {
     const registered = new Set(assets.assets.map((a) => a.id));
-    for (const q of bank.filter((q) => q.visual)) {
+    for (const q of bank.filter((q) => q.visual && !(q.retired && !q.assetIds))) {
       expect(q.assetIds).toContain(q.visual!.key);
       expect(registered.has(q.visual!.key)).toBe(true);
       expect(q.visual!.description.length).toBeGreaterThan(15);

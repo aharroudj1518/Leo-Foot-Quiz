@@ -115,9 +115,11 @@ export function VisualQuestion({
 }) {
   const [failedId, setFailedId] = useState(''),
     [clueId, setClueId] = useState('');
-  const failed = failedId === question.id,
-    textClue = clueId === question.id; // keyed by question, so a new question starts clean
   const visual = question.visual!;
+  // Retired portraits keep their question for old saves, but their photo no longer ships.
+  const noPhoto = visual.kind !== 'badge' && !visualImages[visual.key];
+  const failed = noPhoto || failedId === question.id,
+    textClue = clueId === question.id; // keyed by question, so a new question starts clean
   const credit = credits.find((c) => c.id === visual.key);
   return (
     <Reveal identity={question.id}>
@@ -201,23 +203,25 @@ export function VisualQuestion({
             </View>
           )}
         </View>
-        <View style={v.headingRow}>
-          <Text style={[v.small, { flex: 1, fontSize: 11 }]}>
-            {credit
-              ? `Photo: ${credit.creator} · ${credit.license}`
-              : visual.kind === 'badge'
-                ? 'Club crest · rights belong to the club'
-                : 'Original stadium illustration'}
-          </Text>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel={textClue ? 'Show visual clue' : 'Use text clue'}
-            onPress={() => setClueId(textClue ? '' : question.id)}
-            style={{ minHeight: 44, justifyContent: 'center' }}
-          >
-            <Text style={v.textToggle}>{textClue ? 'Show image' : 'Text clue'}</Text>
-          </Pressable>
-        </View>
+        {!noPhoto && (
+          <View style={v.headingRow}>
+            <Text style={[v.small, { flex: 1, fontSize: 11 }]}>
+              {credit
+                ? `Photo: ${credit.creator} · ${credit.license}`
+                : visual.kind === 'badge'
+                  ? 'Club crest · rights belong to the club'
+                  : 'Original stadium illustration'}
+            </Text>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={textClue ? 'Show visual clue' : 'Use text clue'}
+              onPress={() => setClueId(textClue ? '' : question.id)}
+              style={{ minHeight: 44, justifyContent: 'center' }}
+            >
+              <Text style={v.textToggle}>{textClue ? 'Show image' : 'Text clue'}</Text>
+            </Pressable>
+          </View>
+        )}
       </View>
     </Reveal>
   );
