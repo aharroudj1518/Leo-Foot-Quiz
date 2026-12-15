@@ -79,6 +79,7 @@ export type Profile = {
   sound: boolean;
   timed: boolean;
   reminder?: boolean;
+  hearts?: { count: number; regenAt: string };
   difficulty: Difficulty;
   reports: { questionId: string; reason: string; at: string }[];
 };
@@ -339,11 +340,52 @@ export function revealNextClue(profile: Profile, question: Question): Profile {
 export function clueStars(answers: Answer[]) {
   return answers.reduce((total, a) => total + (a.correct && a.cluesUsed ? 4 - a.cluesUsed : 0), 0);
 }
+export const HEARTS_MAX = 5;
+const HEARTS_REGEN_MINUTES = 20;
+
+/**
+ * Hearts regenerate on read from one stored (count, regenAt) anchor, not a timer.
+ * Losing a heart while others are still regenerating keeps the existing schedule;
+ * losing one from full hearts starts a fresh cycle. Several losses between ticks
+ * are an accepted approximation (a single anchor, not a timestamp per loss).
+ */
+export function heartsState(
+  hearts: Profile['hearts'],
+  nowIso: string,
+): { count: number; nextRegenAt: string | null } {
+  if (!hearts || hearts.count >= HEARTS_MAX) return { count: HEARTS_MAX, nextRegenAt: null };
+  const start = Date.parse(hearts.regenAt);
+  const now = Date.parse(nowIso);
+  const count = Math.max(0, Math.min(hearts.count, HEARTS_MAX));
+  if (!Number.isFinite(start) || !Number.isFinite(now) || now < start)
+    return { count, nextRegenAt: hearts.regenAt };
+  const tickMs = HEARTS_REGEN_MINUTES * 60000;
+  const ticks = Math.floor((now - start) / tickMs);
+  const regained = Math.min(Math.max(ticks, 0), HEARTS_MAX - count);
+  const settled = count + regained;
+  const nextRegenAt =
+    settled < HEARTS_MAX ? new Date(start + regained * tickMs).toISOString() : null;
+  return { count: settled, nextRegenAt };
+}
+
+function loseHeart(hearts: Profile['hearts'], nowIso: string): NonNullable<Profile['hearts']> {
+  const settled = heartsState(hearts, nowIso);
+  return { count: Math.max(0, settled.count - 1), regenAt: settled.nextRegenAt ?? nowIso };
+}
+
+/** Applied after a rewarded ad grants a heart. Clears the stored state once full again. */
+export function refillHeart(hearts: Profile['hearts'], nowIso: string): Profile['hearts'] {
+  const settled = heartsState(hearts, nowIso);
+  const count = Math.min(HEARTS_MAX, settled.count + 1);
+  return count >= HEARTS_MAX ? undefined : { count, regenAt: settled.nextRegenAt ?? nowIso };
+}
+
 export function submit(
   profile: Profile,
   bank: Question[],
   value: string,
   hinted: boolean,
+  nowIso: string = new Date().toISOString(),
 ): Profile {
   const s = profile.session;
   if (!s || s.completed || s.answers.length > s.index) return profile;
@@ -360,11 +402,15 @@ export function submit(
   const mistakes = answer.correct
     ? profile.mistakes.filter((id) => id !== q.id)
     : Array.from(new Set([...profile.mistakes, q.id]));
+  // The daily round and family mode never cost a heart: the grind loop is the
+  // standard/topic/mystery rounds, not the low-friction daily habit.
+  const costsHeart = !answer.correct && !s.daily && !s.family && !value.startsWith('__');
   return {
     ...profile,
     solved: Array.from(new Set([...(profile.solved ?? []), ...(answer.correct ? [q.id] : [])])),
     mistakes,
     seen: Array.from(new Set([...profile.seen, q.id])),
+    hearts: costsHeart ? loseHeart(profile.hearts, nowIso) : profile.hearts,
     session: { ...s, answers: [...s.answers, answer] },
   };
 }
@@ -471,6 +517,16 @@ export function hydrate(raw: string | null, bank: Question[]): Profile {
     )
   )
     throw new Error('Saved daily progress could not be read.');
+  if (
+    p.hearts !== undefined &&
+    (!record(p.hearts) ||
+      typeof p.hearts.count !== 'number' ||
+      !Number.isSafeInteger(p.hearts.count) ||
+      p.hearts.count < 0 ||
+      p.hearts.count > HEARTS_MAX ||
+      typeof p.hearts.regenAt !== 'string')
+  )
+    throw new Error('Saved hearts could not be read.');
   if (p.latestDaily != null && (!validSession(p.latestDaily) || dailyDate(p.latestDaily) === null))
     throw new Error('Saved daily result could not be read.');
   const profile = p as unknown as Profile;

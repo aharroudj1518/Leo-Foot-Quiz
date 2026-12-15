@@ -40,8 +40,10 @@ import {
   correctAnswer,
   needsMoreSpecificAnswer,
   Difficulty,
+  heartsState,
   hydrate,
   readProgressFile,
+  refillHeart,
   initialProfile,
   makeSession,
   mastery,
@@ -63,7 +65,7 @@ import {
   observeOwnership,
   refreshOwnership,
 } from './src/services/billing';
-import { preloadInterstitial, showInterstitial } from './src/services/ads';
+import { preloadInterstitial, showInterstitial, showRewarded } from './src/services/ads';
 import { Button, C, Icon, Kicker, s } from './src/ui';
 import { t } from './src/i18n';
 import { useUtcDay, utcDay } from './src/useUtcDay';
@@ -176,7 +178,8 @@ type Screen =
   | 'credits'
   | 'squads'
   | 'album'
-  | 'lineups';
+  | 'lineups'
+  | 'hearts';
 export default function App() {
   return (
     <SafeAreaProvider>
@@ -228,6 +231,7 @@ function Leoqo() {
     body = [s.body, { fontSize: textSize, lineHeight: textSize * 1.5 }];
   const today = useUtcDay(),
     dailyDone = dailyResult(profile, today);
+  const hearts = heartsState(profile.hearts, new Date().toISOString());
   useEffect(() => {
     if (Platform.OS !== 'android') return;
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
@@ -383,6 +387,17 @@ function Leoqo() {
       openShop();
       return;
     }
+    if (
+      !options.daily &&
+      !options.revision &&
+      !options.preview &&
+      !options.family &&
+      !shop?.owned &&
+      heartsState(profileRef.current.hearts, new Date().toISOString()).count <= 0
+    ) {
+      setScreen('hearts');
+      return;
+    }
     try {
       const seed = options.daily
         ? `daily-${utcDay()}`
@@ -472,6 +487,20 @@ function Leoqo() {
         right ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Warning,
       ).catch(() => {});
     scroll.current?.scrollTo({ y: 0, animated: false });
+  }
+  async function watchForHeart() {
+    const outcome = await showRewarded();
+    if (outcome === 'rewarded') {
+      const p = {
+        ...profileRef.current,
+        hearts: refillHeart(profileRef.current.hearts, new Date().toISOString()),
+      };
+      if (await commit(p)) home();
+    } else if (outcome === 'unsupported') {
+      setNotice(t('hearts_unsupported'));
+    }
+    // 'not-ready' and 'failed' leave the hearts screen up; the button can be pressed again.
+    // 'shown' (displayed but closed before the reward point) also grants nothing.
   }
   async function next() {
     const p = advance(profileRef.current);
@@ -818,6 +847,31 @@ function Leoqo() {
           keyboardShouldPersistTaps="handled"
           automaticallyAdjustKeyboardInsets
         >
+          {!fatal && screen === 'hearts' && (
+            <View style={s.narrow}>
+              <Kicker>{t('hearts_kicker')}</Kicker>
+              <Text style={s.h1}>{t('hearts_title')}</Text>
+              <Text style={body}>{t('hearts_body')}</Text>
+              {hearts.nextRegenAt && (
+                <Text style={body}>
+                  {t('hearts_next_in', {
+                    minutes: Math.max(
+                      1,
+                      Math.ceil((Date.parse(hearts.nextRegenAt) - Date.now()) / 60000),
+                    ),
+                  })}
+                </Text>
+              )}
+              <Button
+                title={t('hearts_watch_ad')}
+                disabled={busy}
+                onPress={() => {
+                  void watchForHeart();
+                }}
+              />
+              <Button secondary title={t('replay_back')} onPress={() => home()} />
+            </View>
+          )}
           {!fatal && screen === 'replay' && pendingRound && (
             <View style={s.narrow}>
               <Kicker>{t('replay_kicker')}</Kicker>
