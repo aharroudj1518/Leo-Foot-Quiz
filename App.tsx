@@ -63,6 +63,7 @@ import {
   observeOwnership,
   refreshOwnership,
 } from './src/services/billing';
+import { preloadInterstitial, showInterstitial } from './src/services/ads';
 import { Button, C, Icon, Kicker, s } from './src/ui';
 import { t } from './src/i18n';
 import { useUtcDay, utcDay } from './src/useUtcDay';
@@ -203,6 +204,7 @@ function Leoqo() {
   const [competition, setCompetition] = useState<CompetitionId>('champions-league');
   const [viewedResult, setViewedResult] = useState<Session | null>(null);
   const [pendingRound, setPendingRound] = useState<Session | null>(null);
+  const roundsSinceAd = useRef(0);
   const [letters, setLetters] = useState(true);
   const [answerHelp, setAnswerHelp] = useState('');
   const [hint, setHint] = useState(false),
@@ -249,6 +251,9 @@ function Leoqo() {
         setNotice(t('notice_hydrate_failed'));
         setReady(true);
       });
+  }, []);
+  useEffect(() => {
+    void preloadInterstitial();
   }, []);
   useEffect(() => {
     scroll.current?.scrollTo({ y: 0, animated: false });
@@ -476,6 +481,12 @@ function Leoqo() {
       if (p.session?.completed) {
         setViewedResult(null);
         setScreen('result');
+        // Every 3rd completed round, not persisted: a fresh app launch starts the count over.
+        roundsSinceAd.current += 1;
+        if (roundsSinceAd.current >= 3) {
+          roundsSinceAd.current = 0;
+          void showInterstitial();
+        }
       }
     }
   }
