@@ -25,7 +25,12 @@ it('shows no excluded player as a photo or an answer', () => {
 });
 it('keeps women’s football out of new rounds without moving any question', () => {
   for (const id of retiredList.ids) expect(bank.find((q) => q.id === id)?.retired, id).toBe(true);
-  const names = manifest.filter((p) => p.collection === 'women').map((p) => p.name);
+  const names = bank
+    .filter((q) => q.category === 'portraits' && retiredList.ids.includes(q.id))
+    .map((q) => q.answer);
+  expect(names).toHaveLength(26);
+  // Their photos are deleted (owner, 15 Dec 2026), so none may come back through the manifest.
+  for (const p of manifest) expect(names).not.toContain(p.name);
   for (const q of bank.filter((q) => !q.retired)) {
     const shown = [q.prompt, q.answer, ...q.options, ...(q.clues ?? [])].join(' ');
     expect(shown, q.id).not.toMatch(/women/i);
