@@ -40,6 +40,7 @@ import {
   correctAnswer,
   needsMoreSpecificAnswer,
   Difficulty,
+  staminaState,
   hydrate,
   readProgressFile,
   initialProfile,
@@ -63,6 +64,7 @@ import {
   observeOwnership,
   refreshOwnership,
 } from './src/services/billing';
+import { matchTesterCode } from './src/core/tester';
 import { Button, C, Icon, Kicker, s } from './src/ui';
 import { t } from './src/i18n';
 import { useUtcDay, utcDay } from './src/useUtcDay';
@@ -175,7 +177,8 @@ type Screen =
   | 'credits'
   | 'squads'
   | 'album'
-  | 'lineups';
+  | 'lineups'
+  | 'stamina';
 export default function App() {
   return (
     <SafeAreaProvider>
@@ -218,7 +221,8 @@ function Leoqo() {
     scroll = useRef<ScrollView>(null);
   const [code, setCode] = useState(''),
     [linked, setLinked] = useState(false),
-    [importText, setImportText] = useState<string | null>(null);
+    [importText, setImportText] = useState<string | null>(null),
+    [testerText, setTesterText] = useState('');
   const session = screen === 'result' && viewedResult ? viewedResult : profile.session,
     q = session ? bank.find((q) => q.id === session.questionIds[session.index]) : undefined,
     answer = session?.answers[session.index];
@@ -226,6 +230,8 @@ function Leoqo() {
     body = [s.body, { fontSize: textSize, lineHeight: textSize * 1.5 }];
   const today = useUtcDay(),
     dailyDone = dailyResult(profile, today);
+  const stamina = staminaState(profile.stamina, new Date().toISOString());
+  const unlocked = !!shop?.owned || !!profile.tester;
   useEffect(() => {
     if (Platform.OS !== 'android') return;
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
@@ -374,8 +380,19 @@ function Leoqo() {
       setScreen('squads');
       return;
     }
-    if (mode === 'legends' && !shop?.owned && !options.preview) {
+    if (mode === 'legends' && !unlocked && !options.preview) {
       openShop();
+      return;
+    }
+    if (
+      !options.daily &&
+      !options.revision &&
+      !options.preview &&
+      !options.family &&
+      !unlocked &&
+      staminaState(profileRef.current.stamina, new Date().toISOString()).count <= 0
+    ) {
+      setScreen('stamina');
       return;
     }
     try {
@@ -395,7 +412,7 @@ function Leoqo() {
       const seen = seenQuestionIds(bank, profile.seen);
       const next = makeSession(source, mode, profile.difficulty, seen, seed, {
         ...options,
-        premium: !!shop?.owned || !!options.preview,
+        premium: unlocked || !!options.preview,
         revision: options.preview ? source.map((q) => q.id) : options.revision,
       });
       if (
@@ -467,6 +484,16 @@ function Leoqo() {
         right ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Warning,
       ).catch(() => {});
     scroll.current?.scrollTo({ y: 0, animated: false });
+  }
+  async function redeemTester() {
+    if (!matchTesterCode(testerText, process.env.EXPO_PUBLIC_TESTER_CODES)) {
+      setNotice(t('tester_wrong'));
+      return;
+    }
+    if (await commit({ ...profileRef.current, tester: true })) {
+      setTesterText('');
+      setNotice(t('tester_on'));
+    }
   }
   async function next() {
     const p = advance(profileRef.current);
@@ -618,7 +645,7 @@ function Leoqo() {
         </View>
         <Text style={s.count}>{count}</Text>
         <Icon
-          name={mode.id === 'legends' && !shop?.owned ? 'lock-closed-outline' : 'arrow-forward'}
+          name={mode.id === 'legends' && !unlocked ? 'lock-closed-outline' : 'arrow-forward'}
           size={19}
         />
       </Pressable>
@@ -807,6 +834,24 @@ function Leoqo() {
           keyboardShouldPersistTaps="handled"
           automaticallyAdjustKeyboardInsets
         >
+          {!fatal && screen === 'stamina' && (
+            <View style={s.narrow}>
+              <Kicker>{t('stamina_kicker')}</Kicker>
+              <Text style={s.h1}>{t('stamina_title')}</Text>
+              <Text style={body}>{t('stamina_body')}</Text>
+              {stamina.nextRegenAt && (
+                <Text style={body}>
+                  {t('stamina_next_in', {
+                    minutes: Math.max(
+                      1,
+                      Math.ceil((Date.parse(stamina.nextRegenAt) - Date.now()) / 60000),
+                    ),
+                  })}
+                </Text>
+              )}
+              <Button secondary title={t('replay_back')} onPress={() => home()} />
+            </View>
+          )}
           {!fatal && screen === 'replay' && pendingRound && (
             <View style={s.narrow}>
               <Kicker>{t('replay_kicker')}</Kicker>
@@ -1100,7 +1145,7 @@ function Leoqo() {
               )}
               <MistakeReview
                 items={bank.filter(
-                  (q) => profile.mistakes.includes(q.id) && (!q.premium || shop?.owned),
+                  (q) => profile.mistakes.includes(q.id) && (!q.premium || unlocked),
                 )}
                 largeText={profile.largeText}
                 onPractise={(id) => {
@@ -1237,6 +1282,34 @@ function Leoqo() {
                 <View style={{ flex: 1, gap: 8 }}>
                   <Text style={s.modeTitle}>{t('settings_saved_device_title')}</Text>
                   <Text style={body}>{t('settings_saved_device_body')}</Text>
+                </View>
+              </View>
+              <View style={s.infoBox} testID="tester-code">
+                <View style={{ flex: 1, gap: 8 }}>
+                  <Text style={s.modeTitle}>{t('tester_title')}</Text>
+                  {profile.tester ? (
+                    <Text style={body}>{t('tester_on')}</Text>
+                  ) : (
+                    <>
+                      <Text style={body}>{t('tester_body')}</Text>
+                      <TextInput
+                        accessibilityLabel={t('tester_label')}
+                        placeholder={t('tester_label')}
+                        placeholderTextColor={C.muted}
+                        value={testerText}
+                        onChangeText={setTesterText}
+                        autoCapitalize="characters"
+                        autoCorrect={false}
+                        style={[s.input, { fontSize: 16 }]}
+                      />
+                      <Button
+                        secondary
+                        title={t('tester_redeem')}
+                        disabled={busy || !testerText.trim()}
+                        onPress={() => void redeemTester()}
+                      />
+                    </>
+                  )}
                 </View>
               </View>
               <Button
