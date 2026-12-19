@@ -1,0 +1,140 @@
+{
+  "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+  "license": "CC BY-SA 4.0",
+  "retrievedAt": "2026-12-19",
+  "independentReview": false,
+  "finals": [
+    {
+      "season": "1930",
+      "winner": "Uruguay",
+      "runnerUp": "Argentina",
+      "score": "4–2"
+    },
+    {
+      "season": "1934",
+      "winner": "Italy",
+      "runnerUp": "Czechoslovakia",
+      "score": "2–1"
+    },
+    {
+      "season": "1938",
+      "winner": "Italy",
+      "runnerUp": "Hungary",
+      "score": "4–2"
+    },
+    {
+      "season": "1954",
+      "winner": "West Germany",
+      "runnerUp": "Hungary",
+      "score": "3–2"
+    },
+    {
+      "season": "1958",
+      "winner": "Brazil",
+      "runnerUp": "Sweden",
+      "score": "5–2"
+    },
+    {
+      "season": "1962",
+      "winner": "Brazil",
+      "runnerUp": "Czechoslovakia",
+      "score": "3–1"
+    },
+    {
+      "season": "1966",
+      "winner": "England",
+      "runnerUp": "West Germany",
+      "score": "4–2"
+    },
+    {
+      "season": "1970",
+      "winner": "Brazil",
+      "runnerUp": "Italy",
+      "score": "4–1"
+    },
+    {
+      "season": "1974",
+      "winner": "West Germany",
+      "runnerUp": "Netherlands",
+      "score": "2–1"
+    },
+    {
+      "season": "1978",
+      "winner": "Argentina",
+      "runnerUp": "Netherlands",
+      "score": "3–1"
+    },
+    {
+      "season": "1982",
+      "winner": "Italy",
+      "runnerUp": "West Germany",
+      "score": "3–1"
+    },
+    {
+      "season": "1986",
+      "winner": "Argentina",
+      "runnerUp": "West Germany",
+      "score": "3–2"
+    },
+    {
+      "season": "1990",
+      "winner": "West Germany",
+      "runnerUp": "Argentina",
+      "score": "1–0"
+    },
+    {
+      "season": "1994",
+      "winner": "Brazil",
+      "runnerUp": "Italy",
+      "score": "0–0"
+    },
+    {
+      "season": "1998",
+      "winner": "France",
+      "runnerUp": "Brazil",
+      "score": "3–0"
+    },
+    {
+      "season": "2002",
+      "winner": "Brazil",
+      "runnerUp": "Germany",
+      "score": "2–0"
+    },
+    {
+      "season": "2006",
+      "winner": "Italy",
+      "runnerUp": "France",
+      "score": "1–1"
+    },
+    {
+      "season": "2010",
+      "winner": "Spain",
+      "runnerUp": "Netherlands",
+      "score": "1–0"
+    },
+    {
+      "season": "2014",
+      "winner": "Germany",
+      "runnerUp": "Argentina",
+      "score": "1–0"
+    },
+    {
+      "season": "2018",
+      "winner": "France",
+      "runnerUp": "Croatia",
+      "score": "4–2"
+    },
+    {
+      "season": "2022",
+      "winner": "Argentina",
+      "runnerUp": "France",
+      "score": "3–3"
+    },
+    {
+      "season": "2026",
+      "winner": "Spain",
+      "runnerUp": "Argentina",
+      "score": "1–0"
+    }
+  ]
+}

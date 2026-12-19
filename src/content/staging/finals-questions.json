@@ -1328,5 +1328,423 @@
     "era": "2025",
     "premium": false,
     "aliases": []
+  },
+  {
+    "id": "wc-final-1930",
+    "prompt": "Which nation won the 1930 World Cup final?",
+    "answer": "Uruguay",
+    "options": [
+      "Uruguay",
+      "Italy",
+      "Brazil",
+      "Czechoslovakia"
+    ],
+    "explanation": "Uruguay beat Argentina 4–2 in the 1930 final.",
+    "hint": "The losing finalist was Argentina.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1930",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1934",
+    "prompt": "Which nation won the 1934 World Cup final?",
+    "answer": "Italy",
+    "options": [
+      "Italy",
+      "France",
+      "England",
+      "Spain"
+    ],
+    "explanation": "Italy beat Czechoslovakia 2–1 in the 1934 final.",
+    "hint": "The losing finalist was Czechoslovakia.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1934",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1938",
+    "prompt": "Which nation won the 1938 World Cup final?",
+    "answer": "Italy",
+    "options": [
+      "Italy",
+      "Brazil",
+      "Sweden",
+      "Uruguay"
+    ],
+    "explanation": "Italy beat Hungary 4–2 in the 1938 final.",
+    "hint": "The losing finalist was Hungary.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1938",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1954",
+    "prompt": "Which nation won the 1954 World Cup final?",
+    "answer": "West Germany",
+    "options": [
+      "Italy",
+      "Czechoslovakia",
+      "West Germany",
+      "Brazil"
+    ],
+    "explanation": "West Germany beat Hungary 3–2 in the 1954 final.",
+    "hint": "The losing finalist was Hungary.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1954",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1958",
+    "prompt": "Which nation won the 1958 World Cup final?",
+    "answer": "Brazil",
+    "options": [
+      "Brazil",
+      "Hungary",
+      "England",
+      "Uruguay"
+    ],
+    "explanation": "Brazil beat Sweden 5–2 in the 1958 final.",
+    "hint": "The losing finalist was Sweden.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1958",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1962",
+    "prompt": "Which nation won the 1962 World Cup final?",
+    "answer": "Brazil",
+    "options": [
+      "Argentina",
+      "Uruguay",
+      "Brazil",
+      "Hungary"
+    ],
+    "explanation": "Brazil beat Czechoslovakia 3–1 in the 1962 final.",
+    "hint": "The losing finalist was Czechoslovakia.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1962",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1966",
+    "prompt": "Which nation won the 1966 World Cup final?",
+    "answer": "England",
+    "options": [
+      "Netherlands",
+      "England",
+      "France",
+      "Brazil"
+    ],
+    "explanation": "England beat West Germany 4–2 in the 1966 final.",
+    "hint": "The losing finalist was West Germany.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1966",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1970",
+    "prompt": "Which nation won the 1970 World Cup final?",
+    "answer": "Brazil",
+    "options": [
+      "Brazil",
+      "Czechoslovakia",
+      "France",
+      "Spain"
+    ],
+    "explanation": "Brazil beat Italy 4–1 in the 1970 final.",
+    "hint": "The losing finalist was Italy.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1970",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1974",
+    "prompt": "Which nation won the 1974 World Cup final?",
+    "answer": "West Germany",
+    "options": [
+      "West Germany",
+      "Spain",
+      "Sweden",
+      "Hungary"
+    ],
+    "explanation": "West Germany beat Netherlands 2–1 in the 1974 final.",
+    "hint": "The losing finalist was Netherlands.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1974",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1978",
+    "prompt": "Which nation won the 1978 World Cup final?",
+    "answer": "Argentina",
+    "options": [
+      "Argentina",
+      "Czechoslovakia",
+      "Uruguay",
+      "France"
+    ],
+    "explanation": "Argentina beat Netherlands 3–1 in the 1978 final.",
+    "hint": "The losing finalist was Netherlands.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1978",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1982",
+    "prompt": "Which nation won the 1982 World Cup final?",
+    "answer": "Italy",
+    "options": [
+      "Hungary",
+      "Argentina",
+      "Netherlands",
+      "Italy"
+    ],
+    "explanation": "Italy beat West Germany 3–1 in the 1982 final.",
+    "hint": "The losing finalist was West Germany.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1982",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1986",
+    "prompt": "Which nation won the 1986 World Cup final?",
+    "answer": "Argentina",
+    "options": [
+      "Spain",
+      "France",
+      "Czechoslovakia",
+      "Argentina"
+    ],
+    "explanation": "Argentina beat West Germany 3–2 in the 1986 final.",
+    "hint": "The losing finalist was West Germany.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1986",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1990",
+    "prompt": "Which nation won the 1990 World Cup final?",
+    "answer": "West Germany",
+    "options": [
+      "Spain",
+      "Sweden",
+      "West Germany",
+      "Uruguay"
+    ],
+    "explanation": "West Germany beat Argentina 1–0 in the 1990 final.",
+    "hint": "The losing finalist was Argentina.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1990",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1994",
+    "prompt": "Which nation won the 1994 World Cup final?",
+    "answer": "Brazil",
+    "options": [
+      "Brazil",
+      "Netherlands",
+      "France",
+      "Spain"
+    ],
+    "explanation": "Brazil beat Italy on penalties after a 0–0 draw in the 1994 final.",
+    "hint": "The losing finalist was Italy.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1994",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-1998",
+    "prompt": "Which nation won the 1998 World Cup final?",
+    "answer": "France",
+    "options": [
+      "France",
+      "Uruguay",
+      "Hungary",
+      "Italy"
+    ],
+    "explanation": "France beat Brazil 3–0 in the 1998 final.",
+    "hint": "The losing finalist was Brazil.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "1998",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-2002",
+    "prompt": "Which nation won the 2002 World Cup final?",
+    "answer": "Brazil",
+    "options": [
+      "Croatia",
+      "England",
+      "West Germany",
+      "Brazil"
+    ],
+    "explanation": "Brazil beat Germany 2–0 in the 2002 final.",
+    "hint": "The losing finalist was Germany.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "2002",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-2006",
+    "prompt": "Which nation won the 2006 World Cup final?",
+    "answer": "Italy",
+    "options": [
+      "Netherlands",
+      "West Germany",
+      "Argentina",
+      "Italy"
+    ],
+    "explanation": "Italy beat France on penalties after a 1–1 draw in the 2006 final.",
+    "hint": "The losing finalist was France.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "2006",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-2010",
+    "prompt": "Which nation won the 2010 World Cup final?",
+    "answer": "Spain",
+    "options": [
+      "Spain",
+      "England",
+      "Hungary",
+      "Uruguay"
+    ],
+    "explanation": "Spain beat Netherlands 1–0 in the 2010 final.",
+    "hint": "The losing finalist was Netherlands.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "2010",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-2014",
+    "prompt": "Which nation won the 2014 World Cup final?",
+    "answer": "Germany",
+    "options": [
+      "Germany",
+      "France",
+      "Sweden",
+      "Czechoslovakia"
+    ],
+    "explanation": "Germany beat Argentina 1–0 in the 2014 final.",
+    "hint": "The losing finalist was Argentina.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "2014",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-2018",
+    "prompt": "Which nation won the 2018 World Cup final?",
+    "answer": "France",
+    "options": [
+      "France",
+      "Uruguay",
+      "Czechoslovakia",
+      "Brazil"
+    ],
+    "explanation": "France beat Croatia 4–2 in the 2018 final.",
+    "hint": "The losing finalist was Croatia.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "2018",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-2022",
+    "prompt": "Which nation won the 2022 World Cup final?",
+    "answer": "Argentina",
+    "options": [
+      "Hungary",
+      "Argentina",
+      "Italy",
+      "England"
+    ],
+    "explanation": "Argentina beat France on penalties after a 3–3 draw in the 2022 final.",
+    "hint": "The losing finalist was France.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "2022",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "wc-final-2026",
+    "prompt": "Which nation won the 2026 World Cup final?",
+    "answer": "Spain",
+    "options": [
+      "Germany",
+      "Spain",
+      "Netherlands",
+      "Brazil"
+    ],
+    "explanation": "Spain beat Argentina 1–0 in the 2026 final.",
+    "hint": "The losing finalist was Argentina.",
+    "category": "world",
+    "difficulty": "fan",
+    "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+    "era": "2026",
+    "premium": false,
+    "aliases": []
   }
 ]

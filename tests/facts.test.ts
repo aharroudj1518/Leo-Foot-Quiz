@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { validateBank } from '../src/core/quiz';
-import { finalsToQuestions, type FinalFact } from '../src/core/facts';
+import { finalsToQuestions, worldCupToQuestions, type FinalFact } from '../src/core/facts';
 
 const src = 'https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals';
 const finals: FinalFact[] = [
@@ -34,5 +34,28 @@ describe('finalsToQuestions', () => {
   });
   it('is deterministic', () => {
     expect(finalsToQuestions(finals, src)).toEqual(qs);
+  });
+});
+
+describe('worldCupToQuestions', () => {
+  const wc = [
+    { season: '1930', winner: 'Uruguay', runnerUp: 'Argentina', score: '4–2' },
+    { season: '1950', winner: 'Uruguay', runnerUp: 'Brazil', score: '2–1' },
+    { season: '1966', winner: 'England', runnerUp: 'West Germany', score: '4–2' },
+    { season: '1994', winner: 'Brazil', runnerUp: 'Italy', score: '0–0' },
+    { season: '2010', winner: 'Spain', runnerUp: 'Netherlands', score: '1–0' },
+  ];
+  const qs = worldCupToQuestions(wc, 'https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals');
+  it('passes the bank rules and asks for the winner of that year', () => {
+    expect(validateBank(qs)).toEqual([]);
+    const q = qs.find((x) => x.id === 'wc-final-1966')!;
+    expect(q.answer).toBe('England');
+    expect(q.prompt).toContain('1966');
+    expect(q.category).toBe('world');
+  });
+  it('explains a goalless final as a shoot-out', () => {
+    expect(qs.find((x) => x.id === 'wc-final-1994')!.explanation).toBe(
+      'Brazil beat Italy on penalties after a 0–0 draw in the 1994 final.',
+    );
   });
 });

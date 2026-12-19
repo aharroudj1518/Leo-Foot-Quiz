@@ -33,3 +33,35 @@ export function finalsToQuestions(finals: FinalFact[], source: string): Question
     };
   });
 }
+
+/** Same shape for World Cup finals; `season` is the tournament year. */
+export function worldCupToQuestions(finals: FinalFact[], source: string): Question[] {
+  const pool = [...new Set(finals.flatMap((f) => [f.winner, f.runnerUp]))];
+  return finals.map((f) => {
+    const id = `wc-final-${f.season}`;
+    const [a, b] = f.score.split('–');
+    const others = shuffled(
+      pool.filter(
+        (n) => normalize(n) !== normalize(f.winner) && normalize(n) !== normalize(f.runnerUp),
+      ),
+      id,
+    ).slice(0, 3);
+    return {
+      id,
+      prompt: `Which nation won the ${f.season} World Cup final?`,
+      answer: f.winner,
+      options: shuffled([f.winner, ...others], id + ':options'),
+      explanation:
+        a === b
+          ? `${f.winner} beat ${f.runnerUp} on penalties after a ${f.score} draw in the ${f.season} final.`
+          : `${f.winner} beat ${f.runnerUp} ${f.score} in the ${f.season} final.`,
+      hint: `The losing finalist was ${f.runnerUp}.`,
+      category: 'world',
+      difficulty: 'fan',
+      source,
+      era: f.season,
+      premium: false,
+      aliases: [],
+    };
+  });
+}

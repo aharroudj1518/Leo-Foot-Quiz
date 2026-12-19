@@ -1,10 +1,15 @@
 import fs from 'node:fs';
-import { finalsToQuestions } from '../src/core/facts.ts';
+import { finalsToQuestions, worldCupToQuestions } from '../src/core/facts.ts';
 import { validateBank } from '../src/core/quiz.ts';
 // Staged only: not merged into questions.json (generated, order-sensitive, needs review first).
 const dir = new URL('../src/content/', import.meta.url);
-const data = JSON.parse(fs.readFileSync(new URL('sources/european-cup-finals.json', dir), 'utf8'));
-const qs = finalsToQuestions(data.finals, data.source);
+const read = (f) => JSON.parse(fs.readFileSync(new URL('sources/' + f, dir), 'utf8'));
+const cl = read('european-cup-finals.json'),
+  wc = read('world-cup-finals.json');
+const qs = [
+  ...finalsToQuestions(cl.finals, cl.source),
+  ...worldCupToQuestions(wc.finals, wc.source),
+];
 const errors = validateBank(qs);
 if (errors.length) throw new Error(errors.join('\n'));
 fs.mkdirSync(new URL('staging/', dir), { recursive: true });

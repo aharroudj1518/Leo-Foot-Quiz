@@ -15,6 +15,10 @@ Branch to continue from: `chore/testflight-profile` at `1ec4756`. It is **not me
 
 `npm run verify` on `1ec4756`: 189 unit tests, web build, 94 Playwright tests pass.
 
+### Content pipeline (19 Dec)
+
+`scripts/scrape-finals.py` and `scripts/scrape-worldcup.py` (Scrapling) write facts to `src/content/sources/`; `scripts/stage-finals.mjs` builds 92 unreviewed questions into `src/content/staging/finals-questions.json` (not in the live bank). Merging them is an owner decision after review: `questions.json` is order-sensitive (challenge codes).
+
 ### Tester code (19 Dec)
 
 Settings > Tester code unlocks Legends and unlimited hearts without a purchase. Codes come from `EXPO_PUBLIC_TESTER_CODES` (comma list) at build time; unset means inert. Local codes are in git-ignored `.env.local`. For EAS builds run `eas env:create` (not committed: the repo is public). Do not set it on the Vercel web project. Codes ship inside the app: rotate per build.
