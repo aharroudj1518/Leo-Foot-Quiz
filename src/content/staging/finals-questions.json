@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "cl-final-1955-56",
+    "prompt": "Which club won the 1955–56 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Barcelona",
+      "Eintracht Frankfurt",
+      "Atlético Madrid"
+    ],
+    "explanation": "Real Madrid beat Reims 4–3 in the 1955–56 final.",
+    "hint": "The losing finalist was Reims.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1955",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1956-57",
+    "prompt": "Which club won the 1956–57 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Manchester United",
+      "Eintracht Frankfurt",
+      "Real Madrid",
+      "Feyenoord"
+    ],
+    "explanation": "Real Madrid beat Fiorentina 2–0 in the 1956–57 final.",
+    "hint": "The losing finalist was Fiorentina.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1956",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1957-58",
+    "prompt": "Which club won the 1957–58 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Reims",
+      "Paris Saint-Germain",
+      "Eintracht Frankfurt"
+    ],
+    "explanation": "Real Madrid beat Milan 3–2 in the 1957–58 final.",
+    "hint": "The losing finalist was Milan.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1957",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1958-59",
+    "prompt": "Which club won the 1958–59 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Porto",
+      "Eintracht Frankfurt",
+      "Partizan"
+    ],
+    "explanation": "Real Madrid beat Reims 2–0 in the 1958–59 final.",
+    "hint": "The losing finalist was Reims.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1958",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1959-60",
+    "prompt": "Which club won the 1959–60 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Fiorentina",
+      "Saint-Étienne",
+      "Real Madrid",
+      "Monaco"
+    ],
+    "explanation": "Real Madrid beat Eintracht Frankfurt 7–3 in the 1959–60 final.",
+    "hint": "The losing finalist was Eintracht Frankfurt.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1959",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1960-61",
+    "prompt": "Which club won the 1960–61 European Cup final?",
+    "answer": "Benfica",
+    "options": [
+      "Fiorentina",
+      "Hamburger SV",
+      "Benfica",
+      "Inter Milan"
+    ],
+    "explanation": "Benfica beat Barcelona 3–2 in the 1960–61 final.",
+    "hint": "The losing finalist was Barcelona.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1960",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1961-62",
+    "prompt": "Which club won the 1961–62 European Cup final?",
+    "answer": "Benfica",
+    "options": [
+      "Manchester United",
+      "Nottingham Forest",
+      "Benfica",
+      "Inter Milan"
+    ],
+    "explanation": "Benfica beat Real Madrid 5–3 in the 1961–62 final.",
+    "hint": "The losing finalist was Real Madrid.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1961",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1962-63",
+    "prompt": "Which club won the 1962–63 European Cup final?",
+    "answer": "Milan",
+    "options": [
+      "Bayer Leverkusen",
+      "Barcelona",
+      "Milan",
+      "Roma"
+    ],
+    "explanation": "Milan beat Benfica 2–1 in the 1962–63 final.",
+    "hint": "The losing finalist was Benfica.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1962",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1963-64",
+    "prompt": "Which club won the 1963–64 European Cup final?",
+    "answer": "Inter Milan",
+    "options": [
+      "Inter Milan",
+      "Roma",
+      "Benfica",
+      "Liverpool"
+    ],
+    "explanation": "Inter Milan beat Real Madrid 3–1 in the 1963–64 final.",
+    "hint": "The losing finalist was Real Madrid.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1963",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1964-65",
+    "prompt": "Which club won the 1964–65 European Cup final?",
+    "answer": "Inter Milan",
+    "options": [
+      "Inter Milan",
+      "Eintracht Frankfurt",
+      "Saint-Étienne",
+      "Real Madrid"
+    ],
+    "explanation": "Inter Milan beat Benfica 1–0 in the 1964–65 final.",
+    "hint": "The losing finalist was Benfica.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1964",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1965-66",
+    "prompt": "Which club won the 1965–66 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Sampdoria",
+      "Reims",
+      "Feyenoord"
+    ],
+    "explanation": "Real Madrid beat Partizan 2–1 in the 1965–66 final.",
+    "hint": "The losing finalist was Partizan.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1965",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1966-67",
+    "prompt": "Which club won the 1966–67 European Cup final?",
+    "answer": "Celtic",
+    "options": [
+      "Celtic",
+      "Reims",
+      "Fiorentina",
+      "Manchester United"
+    ],
+    "explanation": "Celtic beat Inter Milan 2–1 in the 1966–67 final.",
+    "hint": "The losing finalist was Inter Milan.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1966",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1967-68",
+    "prompt": "Which club won the 1967–68 European Cup final?",
+    "answer": "Manchester United",
+    "options": [
+      "Manchester United",
+      "Roma",
+      "Feyenoord",
+      "Borussia Mönchengladbach"
+    ],
+    "explanation": "Manchester United beat Benfica 4–1 in the 1967–68 final.",
+    "hint": "The losing finalist was Benfica.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1967",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1968-69",
+    "prompt": "Which club won the 1968–69 European Cup final?",
+    "answer": "Milan",
+    "options": [
+      "Borussia Mönchengladbach",
+      "Celtic",
+      "Milan",
+      "Benfica"
+    ],
+    "explanation": "Milan beat Ajax 4–1 in the 1968–69 final.",
+    "hint": "The losing finalist was Ajax.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1968",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1969-70",
+    "prompt": "Which club won the 1969–70 European Cup final?",
+    "answer": "Feyenoord",
+    "options": [
+      "Reims",
+      "Feyenoord",
+      "Aston Villa",
+      "Benfica"
+    ],
+    "explanation": "Feyenoord beat Celtic 2–1 in the 1969–70 final.",
+    "hint": "The losing finalist was Celtic.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1969",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1970-71",
+    "prompt": "Which club won the 1970–71 European Cup final?",
+    "answer": "Ajax",
+    "options": [
+      "Ajax",
+      "Borussia Mönchengladbach",
+      "Juventus",
+      "Barcelona"
+    ],
+    "explanation": "Ajax beat Panathinaikos 2–0 in the 1970–71 final.",
+    "hint": "The losing finalist was Panathinaikos.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1970",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1971-72",
+    "prompt": "Which club won the 1971–72 European Cup final?",
+    "answer": "Ajax",
+    "options": [
+      "Monaco",
+      "Fiorentina",
+      "Ajax",
+      "Feyenoord"
+    ],
+    "explanation": "Ajax beat Inter Milan 2–0 in the 1971–72 final.",
+    "hint": "The losing finalist was Inter Milan.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1971",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1972-73",
+    "prompt": "Which club won the 1972–73 European Cup final?",
+    "answer": "Ajax",
+    "options": [
+      "Ajax",
+      "Borussia Mönchengladbach",
+      "Roma",
+      "Eintracht Frankfurt"
+    ],
+    "explanation": "Ajax beat Juventus 1–0 in the 1972–73 final.",
+    "hint": "The losing finalist was Juventus.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1972",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1973-74",
+    "prompt": "Which club won the 1973–74 European Cup final?",
+    "answer": "Bayern Munich",
+    "options": [
+      "Bayern Munich",
+      "Chelsea",
+      "Manchester United",
+      "Eintracht Frankfurt"
+    ],
+    "explanation": "Bayern Munich beat Atlético Madrid on penalties after a 1–1 draw in the 1973–74 final.",
+    "hint": "The losing finalist was Atlético Madrid.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1973",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1974-75",
+    "prompt": "Which club won the 1974–75 European Cup final?",
+    "answer": "Bayern Munich",
+    "options": [
+      "Saint-Étienne",
+      "Real Madrid",
+      "Bayern Munich",
+      "Paris Saint-Germain"
+    ],
+    "explanation": "Bayern Munich beat Leeds United 2–0 in the 1974–75 final.",
+    "hint": "The losing finalist was Leeds United.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1974",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1975-76",
+    "prompt": "Which club won the 1975–76 European Cup final?",
+    "answer": "Bayern Munich",
+    "options": [
+      "Bayern Munich",
+      "Borussia Mönchengladbach",
+      "Barcelona",
+      "Real Madrid"
+    ],
+    "explanation": "Bayern Munich beat Saint-Étienne 1–0 in the 1975–76 final.",
+    "hint": "The losing finalist was Saint-Étienne.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1975",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1976-77",
+    "prompt": "Which club won the 1976–77 European Cup final?",
+    "answer": "Liverpool",
+    "options": [
+      "Liverpool",
+      "Steaua București",
+      "Valencia",
+      "Barcelona"
+    ],
+    "explanation": "Liverpool beat Borussia Mönchengladbach 3–1 in the 1976–77 final.",
+    "hint": "The losing finalist was Borussia Mönchengladbach.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1976",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1977-78",
+    "prompt": "Which club won the 1977–78 European Cup final?",
+    "answer": "Liverpool",
+    "options": [
+      "Liverpool",
+      "Fiorentina",
+      "Saint-Étienne",
+      "Real Madrid"
+    ],
+    "explanation": "Liverpool beat Club Brugge 1–0 in the 1977–78 final.",
+    "hint": "The losing finalist was Club Brugge.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1977",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1978-79",
+    "prompt": "Which club won the 1978–79 European Cup final?",
+    "answer": "Nottingham Forest",
+    "options": [
+      "Nottingham Forest",
+      "Liverpool",
+      "Eintracht Frankfurt",
+      "Roma"
+    ],
+    "explanation": "Nottingham Forest beat Malmö FF 1–0 in the 1978–79 final.",
+    "hint": "The losing finalist was Malmö FF.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1978",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1979-80",
+    "prompt": "Which club won the 1979–80 European Cup final?",
+    "answer": "Nottingham Forest",
+    "options": [
+      "Milan",
+      "Nottingham Forest",
+      "Chelsea",
+      "Real Madrid"
+    ],
+    "explanation": "Nottingham Forest beat Hamburger SV 1–0 in the 1979–80 final.",
+    "hint": "The losing finalist was Hamburger SV.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1979",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1980-81",
+    "prompt": "Which club won the 1980–81 European Cup final?",
+    "answer": "Liverpool",
+    "options": [
+      "Liverpool",
+      "Panathinaikos",
+      "Roma",
+      "Paris Saint-Germain"
+    ],
+    "explanation": "Liverpool beat Real Madrid 1–0 in the 1980–81 final.",
+    "hint": "The losing finalist was Real Madrid.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1980",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1981-82",
+    "prompt": "Which club won the 1981–82 European Cup final?",
+    "answer": "Aston Villa",
+    "options": [
+      "Aston Villa",
+      "Manchester United",
+      "Malmö FF",
+      "Fiorentina"
+    ],
+    "explanation": "Aston Villa beat Bayern Munich 1–0 in the 1981–82 final.",
+    "hint": "The losing finalist was Bayern Munich.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1981",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1982-83",
+    "prompt": "Which club won the 1982–83 European Cup final?",
+    "answer": "Hamburger SV",
+    "options": [
+      "Saint-Étienne",
+      "Red Star Belgrade",
+      "Hamburger SV",
+      "Sampdoria"
+    ],
+    "explanation": "Hamburger SV beat Juventus 1–0 in the 1982–83 final.",
+    "hint": "The losing finalist was Juventus.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1982",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1983-84",
+    "prompt": "Which club won the 1983–84 European Cup final?",
+    "answer": "Liverpool",
+    "options": [
+      "Atlético Madrid",
+      "Saint-Étienne",
+      "Liverpool",
+      "Sampdoria"
+    ],
+    "explanation": "Liverpool beat Roma on penalties after a 1–1 draw in the 1983–84 final.",
+    "hint": "The losing finalist was Roma.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1983",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1984-85",
+    "prompt": "Which club won the 1984–85 European Cup final?",
+    "answer": "Juventus",
+    "options": [
+      "Juventus",
+      "Sampdoria",
+      "Bayern Munich",
+      "Manchester United"
+    ],
+    "explanation": "Juventus beat Liverpool 1–0 in the 1984–85 final.",
+    "hint": "The losing finalist was Liverpool.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1984",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1985-86",
+    "prompt": "Which club won the 1985–86 European Cup final?",
+    "answer": "Steaua București",
+    "options": [
+      "Steaua București",
+      "Manchester United",
+      "Inter Milan",
+      "Club Brugge"
+    ],
+    "explanation": "Steaua București beat Barcelona on penalties after a 0–0 draw in the 1985–86 final.",
+    "hint": "The losing finalist was Barcelona.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1985",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1986-87",
+    "prompt": "Which club won the 1986–87 European Cup final?",
+    "answer": "Porto",
+    "options": [
+      "Porto",
+      "Manchester United",
+      "Paris Saint-Germain",
+      "Barcelona"
+    ],
+    "explanation": "Porto beat Bayern Munich 2–1 in the 1986–87 final.",
+    "hint": "The losing finalist was Bayern Munich.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1986",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1987-88",
+    "prompt": "Which club won the 1987–88 European Cup final?",
+    "answer": "PSV Eindhoven",
+    "options": [
+      "PSV Eindhoven",
+      "Inter Milan",
+      "Monaco",
+      "Steaua București"
+    ],
+    "explanation": "PSV Eindhoven beat Benfica on penalties after a 0–0 draw in the 1987–88 final.",
+    "hint": "The losing finalist was Benfica.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1987",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1988-89",
+    "prompt": "Which club won the 1988–89 European Cup final?",
+    "answer": "Milan",
+    "options": [
+      "Milan",
+      "Real Madrid",
+      "Paris Saint-Germain",
+      "Juventus"
+    ],
+    "explanation": "Milan beat Steaua București 4–0 in the 1988–89 final.",
+    "hint": "The losing finalist was Steaua București.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1988",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1989-90",
+    "prompt": "Which club won the 1989–90 European Cup final?",
+    "answer": "Milan",
+    "options": [
+      "Reims",
+      "Inter Milan",
+      "Milan",
+      "Eintracht Frankfurt"
+    ],
+    "explanation": "Milan beat Benfica 1–0 in the 1989–90 final.",
+    "hint": "The losing finalist was Benfica.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1989",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1990-91",
+    "prompt": "Which club won the 1990–91 European Cup final?",
+    "answer": "Red Star Belgrade",
+    "options": [
+      "Red Star Belgrade",
+      "Fiorentina",
+      "Milan",
+      "Feyenoord"
+    ],
+    "explanation": "Red Star Belgrade beat Marseille on penalties after a 0–0 draw in the 1990–91 final.",
+    "hint": "The losing finalist was Marseille.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1990",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1991-92",
+    "prompt": "Which club won the 1991–92 European Cup final?",
+    "answer": "Barcelona",
+    "options": [
+      "Barcelona",
+      "Red Star Belgrade",
+      "Inter Milan",
+      "Fiorentina"
+    ],
+    "explanation": "Barcelona beat Sampdoria 1–0 in the 1991–92 final.",
+    "hint": "The losing finalist was Sampdoria.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1991",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1992-93",
+    "prompt": "Which club won the 1992–93 European Cup final?",
+    "answer": "Marseille",
+    "options": [
+      "Marseille",
+      "Malmö FF",
+      "Real Madrid",
+      "Fiorentina"
+    ],
+    "explanation": "Marseille beat Milan 1–0 in the 1992–93 final.",
+    "hint": "The losing finalist was Milan.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1992",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1993-94",
+    "prompt": "Which club won the 1993–94 European Cup final?",
+    "answer": "Milan",
+    "options": [
+      "Milan",
+      "Eintracht Frankfurt",
+      "Partizan",
+      "Atlético Madrid"
+    ],
+    "explanation": "Milan beat Barcelona 4–0 in the 1993–94 final.",
+    "hint": "The losing finalist was Barcelona.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1993",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1994-95",
+    "prompt": "Which club won the 1994–95 European Cup final?",
+    "answer": "Ajax",
+    "options": [
+      "Ajax",
+      "Manchester United",
+      "Roma",
+      "Fiorentina"
+    ],
+    "explanation": "Ajax beat Milan 1–0 in the 1994–95 final.",
+    "hint": "The losing finalist was Milan.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1994",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1995-96",
+    "prompt": "Which club won the 1995–96 European Cup final?",
+    "answer": "Juventus",
+    "options": [
+      "Borussia Mönchengladbach",
+      "Porto",
+      "Juventus",
+      "Panathinaikos"
+    ],
+    "explanation": "Juventus beat Ajax on penalties after a 1–1 draw in the 1995–96 final.",
+    "hint": "The losing finalist was Ajax.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1995",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1996-97",
+    "prompt": "Which club won the 1996–97 European Cup final?",
+    "answer": "Borussia Dortmund",
+    "options": [
+      "Borussia Dortmund",
+      "Chelsea",
+      "Nottingham Forest",
+      "Real Madrid"
+    ],
+    "explanation": "Borussia Dortmund beat Juventus 3–1 in the 1996–97 final.",
+    "hint": "The losing finalist was Juventus.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1996",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1997-98",
+    "prompt": "Which club won the 1997–98 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Saint-Étienne",
+      "Steaua București",
+      "Benfica"
+    ],
+    "explanation": "Real Madrid beat Juventus 1–0 in the 1997–98 final.",
+    "hint": "The losing finalist was Juventus.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1997",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-1998-99",
+    "prompt": "Which club won the 1998–99 European Cup final?",
+    "answer": "Manchester United",
+    "options": [
+      "Manchester United",
+      "Milan",
+      "Panathinaikos",
+      "Roma"
+    ],
+    "explanation": "Manchester United beat Bayern Munich 2–1 in the 1998–99 final.",
+    "hint": "The losing finalist was Bayern Munich.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "1998",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2000-01",
+    "prompt": "Which club won the 2000–01 European Cup final?",
+    "answer": "Bayern Munich",
+    "options": [
+      "Bayern Munich",
+      "Borussia Dortmund",
+      "Marseille",
+      "Leeds United"
+    ],
+    "explanation": "Bayern Munich beat Valencia on penalties after a 1–1 draw in the 2000–01 final.",
+    "hint": "The losing finalist was Valencia.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2000",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2001-02",
+    "prompt": "Which club won the 2001–02 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Bayern Munich",
+      "Barcelona",
+      "Ajax"
+    ],
+    "explanation": "Real Madrid beat Bayer Leverkusen 2–1 in the 2001–02 final.",
+    "hint": "The losing finalist was Bayer Leverkusen.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2001",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2002-03",
+    "prompt": "Which club won the 2002–03 European Cup final?",
+    "answer": "Milan",
+    "options": [
+      "Milan",
+      "Valencia",
+      "Inter Milan",
+      "Real Madrid"
+    ],
+    "explanation": "Milan beat Juventus on penalties after a 0–0 draw in the 2002–03 final.",
+    "hint": "The losing finalist was Juventus.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2002",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2003-04",
+    "prompt": "Which club won the 2003–04 European Cup final?",
+    "answer": "Porto",
+    "options": [
+      "Reims",
+      "Barcelona",
+      "Porto",
+      "Nottingham Forest"
+    ],
+    "explanation": "Porto beat Monaco 3–0 in the 2003–04 final.",
+    "hint": "The losing finalist was Monaco.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2003",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2004-05",
+    "prompt": "Which club won the 2004–05 European Cup final?",
+    "answer": "Liverpool",
+    "options": [
+      "Liverpool",
+      "Panathinaikos",
+      "Benfica",
+      "Inter Milan"
+    ],
+    "explanation": "Liverpool beat Milan on penalties after a 3–3 draw in the 2004–05 final.",
+    "hint": "The losing finalist was Milan.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2004",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2005-06",
+    "prompt": "Which club won the 2005–06 European Cup final?",
+    "answer": "Barcelona",
+    "options": [
+      "Eintracht Frankfurt",
+      "Real Madrid",
+      "Barcelona",
+      "Borussia Dortmund"
+    ],
+    "explanation": "Barcelona beat Arsenal 2–1 in the 2005–06 final.",
+    "hint": "The losing finalist was Arsenal.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2005",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2006-07",
+    "prompt": "Which club won the 2006–07 European Cup final?",
+    "answer": "Milan",
+    "options": [
+      "Milan",
+      "Inter Milan",
+      "Monaco",
+      "Ajax"
+    ],
+    "explanation": "Milan beat Liverpool 2–1 in the 2006–07 final.",
+    "hint": "The losing finalist was Liverpool.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2006",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2007-08",
+    "prompt": "Which club won the 2007–08 European Cup final?",
+    "answer": "Manchester United",
+    "options": [
+      "Manchester United",
+      "Eintracht Frankfurt",
+      "Liverpool",
+      "Bayer Leverkusen"
+    ],
+    "explanation": "Manchester United beat Chelsea on penalties after a 1–1 draw in the 2007–08 final.",
+    "hint": "The losing finalist was Chelsea.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2007",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2008-09",
+    "prompt": "Which club won the 2008–09 European Cup final?",
+    "answer": "Barcelona",
+    "options": [
+      "Barcelona",
+      "Valencia",
+      "Atlético Madrid",
+      "Celtic"
+    ],
+    "explanation": "Barcelona beat Manchester United 2–0 in the 2008–09 final.",
+    "hint": "The losing finalist was Manchester United.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2008",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2009-10",
+    "prompt": "Which club won the 2009–10 European Cup final?",
+    "answer": "Inter Milan",
+    "options": [
+      "Reims",
+      "Inter Milan",
+      "Milan",
+      "Tottenham Hotspur"
+    ],
+    "explanation": "Inter Milan beat Bayern Munich 2–0 in the 2009–10 final.",
+    "hint": "The losing finalist was Bayern Munich.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2009",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2010-11",
+    "prompt": "Which club won the 2010–11 European Cup final?",
+    "answer": "Barcelona",
+    "options": [
+      "Barcelona",
+      "Milan",
+      "Chelsea",
+      "Nottingham Forest"
+    ],
+    "explanation": "Barcelona beat Manchester United 3–1 in the 2010–11 final.",
+    "hint": "The losing finalist was Manchester United.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2010",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2011-12",
+    "prompt": "Which club won the 2011–12 European Cup final?",
+    "answer": "Chelsea",
+    "options": [
+      "Milan",
+      "Arsenal",
+      "Chelsea",
+      "Feyenoord"
+    ],
+    "explanation": "Chelsea beat Bayern Munich on penalties after a 1–1 draw in the 2011–12 final.",
+    "hint": "The losing finalist was Bayern Munich.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2011",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2012-13",
+    "prompt": "Which club won the 2012–13 European Cup final?",
+    "answer": "Bayern Munich",
+    "options": [
+      "Bayern Munich",
+      "Chelsea",
+      "Milan",
+      "Steaua București"
+    ],
+    "explanation": "Bayern Munich beat Borussia Dortmund 2–1 in the 2012–13 final.",
+    "hint": "The losing finalist was Borussia Dortmund.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2012",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2013-14",
+    "prompt": "Which club won the 2013–14 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Ajax",
+      "Porto",
+      "Milan"
+    ],
+    "explanation": "Real Madrid beat Atlético Madrid 4–1 in the 2013–14 final.",
+    "hint": "The losing finalist was Atlético Madrid.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2013",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2014-15",
+    "prompt": "Which club won the 2014–15 European Cup final?",
+    "answer": "Barcelona",
+    "options": [
+      "Barcelona",
+      "Atlético Madrid",
+      "Panathinaikos",
+      "Monaco"
+    ],
+    "explanation": "Barcelona beat Juventus 3–1 in the 2014–15 final.",
+    "hint": "The losing finalist was Juventus.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2014",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2015-16",
+    "prompt": "Which club won the 2015–16 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Inter Milan",
+      "Reims",
+      "Milan"
+    ],
+    "explanation": "Real Madrid beat Atlético Madrid on penalties after a 1–1 draw in the 2015–16 final.",
+    "hint": "The losing finalist was Atlético Madrid.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2015",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2016-17",
+    "prompt": "Which club won the 2016–17 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Panathinaikos",
+      "Aston Villa",
+      "Reims"
+    ],
+    "explanation": "Real Madrid beat Juventus 4–1 in the 2016–17 final.",
+    "hint": "The losing finalist was Juventus.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2016",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2017-18",
+    "prompt": "Which club won the 2017–18 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Eintracht Frankfurt",
+      "Milan",
+      "Reims"
+    ],
+    "explanation": "Real Madrid beat Liverpool 3–1 in the 2017–18 final.",
+    "hint": "The losing finalist was Liverpool.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2017",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2018-19",
+    "prompt": "Which club won the 2018–19 European Cup final?",
+    "answer": "Liverpool",
+    "options": [
+      "Liverpool",
+      "Feyenoord",
+      "Arsenal",
+      "Fiorentina"
+    ],
+    "explanation": "Liverpool beat Tottenham Hotspur 2–0 in the 2018–19 final.",
+    "hint": "The losing finalist was Tottenham Hotspur.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2018",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2019-20",
+    "prompt": "Which club won the 2019–20 European Cup final?",
+    "answer": "Bayern Munich",
+    "options": [
+      "Aston Villa",
+      "Bayern Munich",
+      "Monaco",
+      "Bayer Leverkusen"
+    ],
+    "explanation": "Bayern Munich beat Paris Saint-Germain 1–0 in the 2019–20 final.",
+    "hint": "The losing finalist was Paris Saint-Germain.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2019",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2020-21",
+    "prompt": "Which club won the 2020–21 European Cup final?",
+    "answer": "Chelsea",
+    "options": [
+      "Chelsea",
+      "Red Star Belgrade",
+      "Partizan",
+      "Eintracht Frankfurt"
+    ],
+    "explanation": "Chelsea beat Manchester City 1–0 in the 2020–21 final.",
+    "hint": "The losing finalist was Manchester City.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2020",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2021-22",
+    "prompt": "Which club won the 2021–22 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Bayern Munich",
+      "Benfica",
+      "Fiorentina"
+    ],
+    "explanation": "Real Madrid beat Liverpool 1–0 in the 2021–22 final.",
+    "hint": "The losing finalist was Liverpool.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2021",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2022-23",
+    "prompt": "Which club won the 2022–23 European Cup final?",
+    "answer": "Manchester City",
+    "options": [
+      "Manchester City",
+      "Barcelona",
+      "Real Madrid",
+      "Eintracht Frankfurt"
+    ],
+    "explanation": "Manchester City beat Inter Milan 1–0 in the 2022–23 final.",
+    "hint": "The losing finalist was Inter Milan.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2022",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2023-24",
+    "prompt": "Which club won the 2023–24 European Cup final?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Marseille",
+      "Liverpool",
+      "Celtic"
+    ],
+    "explanation": "Real Madrid beat Borussia Dortmund 2–0 in the 2023–24 final.",
+    "hint": "The losing finalist was Borussia Dortmund.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2023",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2024-25",
+    "prompt": "Which club won the 2024–25 European Cup final?",
+    "answer": "Paris Saint-Germain",
+    "options": [
+      "Paris Saint-Germain",
+      "Borussia Dortmund",
+      "PSV Eindhoven",
+      "Fiorentina"
+    ],
+    "explanation": "Paris Saint-Germain beat Inter Milan 5–0 in the 2024–25 final.",
+    "hint": "The losing finalist was Inter Milan.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2024",
+    "premium": false,
+    "aliases": []
+  },
+  {
+    "id": "cl-final-2025-26",
+    "prompt": "Which club won the 2025–26 European Cup final?",
+    "answer": "Paris Saint-Germain",
+    "options": [
+      "Manchester United",
+      "Feyenoord",
+      "Paris Saint-Germain",
+      "Aston Villa"
+    ],
+    "explanation": "Paris Saint-Germain beat Arsenal on penalties after a 1–1 draw in the 2025–26 final.",
+    "hint": "The losing finalist was Arsenal.",
+    "category": "clubs",
+    "difficulty": "expert",
+    "source": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals",
+    "era": "2025",
+    "premium": false,
+    "aliases": []
+  }
+]
