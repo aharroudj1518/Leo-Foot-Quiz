@@ -86,9 +86,15 @@ describe('losing and keeping hearts while playing', () => {
   });
   it('does not cost a heart on a skipped or timed-out question', () => {
     const q = bank.find((q) => !q.premium)!;
-    const skipped = { ...initialProfile(), session: makeSession([q], 'mixed', q.difficulty, [], 'hearts-test-skip') };
+    const skipped = {
+      ...initialProfile(),
+      session: makeSession([q], 'mixed', q.difficulty, [], 'hearts-test-skip'),
+    };
     expect(submit(skipped, [q], '__skipped__', false, t).hearts).toBeUndefined();
-    const timedOut = { ...initialProfile(), session: makeSession([q], 'mixed', q.difficulty, [], 'hearts-test-timeout') };
+    const timedOut = {
+      ...initialProfile(),
+      session: makeSession([q], 'mixed', q.difficulty, [], 'hearts-test-timeout'),
+    };
     expect(submit(timedOut, [q], '__timed_out__', false, t).hearts).toBeUndefined();
   });
 });

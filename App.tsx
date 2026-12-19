@@ -43,7 +43,6 @@ import {
   heartsState,
   hydrate,
   readProgressFile,
-  refillHeart,
   initialProfile,
   makeSession,
   mastery,
@@ -65,7 +64,7 @@ import {
   observeOwnership,
   refreshOwnership,
 } from './src/services/billing';
-import { preloadInterstitial, showInterstitial, showRewarded } from './src/services/ads';
+import { matchTesterCode } from './src/core/tester';
 import { Button, C, Icon, Kicker, s } from './src/ui';
 import { t } from './src/i18n';
 import { useUtcDay, utcDay } from './src/useUtcDay';
@@ -207,7 +206,6 @@ function Leoqo() {
   const [competition, setCompetition] = useState<CompetitionId>('champions-league');
   const [viewedResult, setViewedResult] = useState<Session | null>(null);
   const [pendingRound, setPendingRound] = useState<Session | null>(null);
-  const roundsSinceAd = useRef(0);
   const [letters, setLetters] = useState(true);
   const [answerHelp, setAnswerHelp] = useState('');
   const [hint, setHint] = useState(false),
@@ -223,7 +221,8 @@ function Leoqo() {
     scroll = useRef<ScrollView>(null);
   const [code, setCode] = useState(''),
     [linked, setLinked] = useState(false),
-    [importText, setImportText] = useState<string | null>(null);
+    [importText, setImportText] = useState<string | null>(null),
+    [testerText, setTesterText] = useState('');
   const session = screen === 'result' && viewedResult ? viewedResult : profile.session,
     q = session ? bank.find((q) => q.id === session.questionIds[session.index]) : undefined,
     answer = session?.answers[session.index];
@@ -232,6 +231,7 @@ function Leoqo() {
   const today = useUtcDay(),
     dailyDone = dailyResult(profile, today);
   const hearts = heartsState(profile.hearts, new Date().toISOString());
+  const unlocked = !!shop?.owned || !!profile.tester;
   useEffect(() => {
     if (Platform.OS !== 'android') return;
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
@@ -255,9 +255,6 @@ function Leoqo() {
         setNotice(t('notice_hydrate_failed'));
         setReady(true);
       });
-  }, []);
-  useEffect(() => {
-    void preloadInterstitial();
   }, []);
   useEffect(() => {
     scroll.current?.scrollTo({ y: 0, animated: false });
@@ -383,7 +380,7 @@ function Leoqo() {
       setScreen('squads');
       return;
     }
-    if (mode === 'legends' && !shop?.owned && !options.preview) {
+    if (mode === 'legends' && !unlocked && !options.preview) {
       openShop();
       return;
     }
@@ -392,7 +389,7 @@ function Leoqo() {
       !options.revision &&
       !options.preview &&
       !options.family &&
-      !shop?.owned &&
+      !unlocked &&
       heartsState(profileRef.current.hearts, new Date().toISOString()).count <= 0
     ) {
       setScreen('hearts');
@@ -415,7 +412,7 @@ function Leoqo() {
       const seen = seenQuestionIds(bank, profile.seen);
       const next = makeSession(source, mode, profile.difficulty, seen, seed, {
         ...options,
-        premium: !!shop?.owned || !!options.preview,
+        premium: unlocked || !!options.preview,
         revision: options.preview ? source.map((q) => q.id) : options.revision,
       });
       if (
@@ -488,19 +485,15 @@ function Leoqo() {
       ).catch(() => {});
     scroll.current?.scrollTo({ y: 0, animated: false });
   }
-  async function watchForHeart() {
-    const outcome = await showRewarded();
-    if (outcome === 'rewarded') {
-      const p = {
-        ...profileRef.current,
-        hearts: refillHeart(profileRef.current.hearts, new Date().toISOString()),
-      };
-      if (await commit(p)) home();
-    } else if (outcome === 'unsupported') {
-      setNotice(t('hearts_unsupported'));
+  async function redeemTester() {
+    if (!matchTesterCode(testerText, process.env.EXPO_PUBLIC_TESTER_CODES)) {
+      setNotice(t('tester_wrong'));
+      return;
     }
-    // 'not-ready' and 'failed' leave the hearts screen up; the button can be pressed again.
-    // 'shown' (displayed but closed before the reward point) also grants nothing.
+    if (await commit({ ...profileRef.current, tester: true })) {
+      setTesterText('');
+      setNotice(t('tester_on'));
+    }
   }
   async function next() {
     const p = advance(profileRef.current);
@@ -510,12 +503,6 @@ function Leoqo() {
       if (p.session?.completed) {
         setViewedResult(null);
         setScreen('result');
-        // Every 3rd completed round, not persisted: a fresh app launch starts the count over.
-        roundsSinceAd.current += 1;
-        if (roundsSinceAd.current >= 3) {
-          roundsSinceAd.current = 0;
-          void showInterstitial();
-        }
       }
     }
   }
@@ -658,7 +645,7 @@ function Leoqo() {
         </View>
         <Text style={s.count}>{count}</Text>
         <Icon
-          name={mode.id === 'legends' && !shop?.owned ? 'lock-closed-outline' : 'arrow-forward'}
+          name={mode.id === 'legends' && !unlocked ? 'lock-closed-outline' : 'arrow-forward'}
           size={19}
         />
       </Pressable>
@@ -862,13 +849,6 @@ function Leoqo() {
                   })}
                 </Text>
               )}
-              <Button
-                title={t('hearts_watch_ad')}
-                disabled={busy}
-                onPress={() => {
-                  void watchForHeart();
-                }}
-              />
               <Button secondary title={t('replay_back')} onPress={() => home()} />
             </View>
           )}
@@ -1165,7 +1145,7 @@ function Leoqo() {
               )}
               <MistakeReview
                 items={bank.filter(
-                  (q) => profile.mistakes.includes(q.id) && (!q.premium || shop?.owned),
+                  (q) => profile.mistakes.includes(q.id) && (!q.premium || unlocked),
                 )}
                 largeText={profile.largeText}
                 onPractise={(id) => {
@@ -1302,6 +1282,34 @@ function Leoqo() {
                 <View style={{ flex: 1, gap: 8 }}>
                   <Text style={s.modeTitle}>{t('settings_saved_device_title')}</Text>
                   <Text style={body}>{t('settings_saved_device_body')}</Text>
+                </View>
+              </View>
+              <View style={s.infoBox} testID="tester-code">
+                <View style={{ flex: 1, gap: 8 }}>
+                  <Text style={s.modeTitle}>{t('tester_title')}</Text>
+                  {profile.tester ? (
+                    <Text style={body}>{t('tester_on')}</Text>
+                  ) : (
+                    <>
+                      <Text style={body}>{t('tester_body')}</Text>
+                      <TextInput
+                        accessibilityLabel={t('tester_label')}
+                        placeholder={t('tester_label')}
+                        placeholderTextColor={C.muted}
+                        value={testerText}
+                        onChangeText={setTesterText}
+                        autoCapitalize="characters"
+                        autoCorrect={false}
+                        style={[s.input, { fontSize: 16 }]}
+                      />
+                      <Button
+                        secondary
+                        title={t('tester_redeem')}
+                        disabled={busy || !testerText.trim()}
+                        onPress={() => void redeemTester()}
+                      />
+                    </>
+                  )}
                 </View>
               </View>
               <Button

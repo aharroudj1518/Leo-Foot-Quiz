@@ -10,10 +10,14 @@ Branch to continue from: `chore/testflight-profile` at `1ec4756`. It is **not me
 | 15 Dec | Women's football content retired (questions, tests) | PR #14 |
 | 15 Dec | 26 women's portrait images deleted; live site serves 55 player photos | PR #15 |
 | 15 Dec | iOS TestFlight: `testflight` EAS profile, first signed iOS build (build 2) uploaded to App Store Connect. Leoqo app record now exists there. | `eas.json` (uncommitted) |
-| 15 Dec | **Monetization step 1:** AppLovin MAX ads scaffolding. Inert until `EXPO_PUBLIC_APPLOVIN_SDK_KEY` and ad unit IDs are set. Interstitial every 3rd completed round. | `375ce08` |
-| 15 Dec | **Monetization step 2:** hearts system. Wrong answer costs a heart; 1 regen per 20 min; 0 hearts redirects to a hearts screen with a rewarded-ad refill; Legends owners have unlimited hearts. Exempt: daily, family, revision, preview rounds, skip/timeout. | `1ec4756` |
+| 15 Dec | Monetization step 1: AppLovin ads scaffolding. **Removed 19 Dec (owner decision: no ads, child audience).** | `375ce08` |
+| 15 Dec | **Monetization step 2:** hearts system. Wrong answer costs a heart; 1 regen per 20 min; 0 hearts redirects to a hearts screen (wait for regen; the rewarded-ad refill was removed 19 Dec); Legends owners and tester-code holders have unlimited hearts. Exempt: daily, family, revision, preview rounds, skip/timeout. | `1ec4756` |
 
 `npm run verify` on `1ec4756`: 189 unit tests, web build, 94 Playwright tests pass.
+
+### Tester code (19 Dec)
+
+Settings > Tester code unlocks Legends and unlimited hearts without a purchase. Codes come from `EXPO_PUBLIC_TESTER_CODES` (comma list) at build time; unset means inert. Local codes are in git-ignored `.env.local`. For EAS builds run `eas env:create` (not committed: the repo is public). Do not set it on the Vercel web project. Codes ship inside the app: rotate per build.
 
 ### Monetization: gotchas
 

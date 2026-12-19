@@ -34,7 +34,6 @@
     },
     "plugins": [
       "./plugins/chromebook",
-      "./plugins/applovin-max",
       "expo-sqlite",
       "expo-font",
       [

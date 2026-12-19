@@ -10,11 +10,14 @@ export const en = {
 
   hearts_kicker: 'OUT OF HEARTS',
   hearts_title: 'No hearts left for now.',
-  hearts_body:
-    'Hearts refill over time, or watch a short ad for one now. The Daily Five never needs hearts.',
-  hearts_watch_ad: 'Watch an ad for a heart',
+  hearts_body: 'Hearts refill over time. The Daily Five never needs hearts.',
   hearts_next_in: 'Next heart in {minutes} min',
-  hearts_unsupported: 'Ads aren’t available in this build yet. Come back after your hearts refill.',
+  tester_title: 'Tester code',
+  tester_body: 'Got a code from the Leoqo team? Enter it to unlock everything for testing.',
+  tester_label: 'Tester code',
+  tester_redeem: 'Unlock',
+  tester_on: 'Tester access is on: Legends and unlimited hearts.',
+  tester_wrong: 'That code is not valid.',
   hearts_back: 'Back to the clubhouse',
   modes_world_name: 'World stage',
   modes_world_sub: 'World Cups & European nights',

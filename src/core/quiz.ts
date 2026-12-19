@@ -80,6 +80,8 @@ export type Profile = {
   timed: boolean;
   reminder?: boolean;
   hearts?: { count: number; regenAt: string };
+  /** Redeemed a tester code: Legends and unlimited hearts, no purchase. */
+  tester?: boolean;
   difficulty: Difficulty;
   reports: { questionId: string; reason: string; at: string }[];
 };
@@ -527,6 +529,8 @@ export function hydrate(raw: string | null, bank: Question[]): Profile {
       typeof p.hearts.regenAt !== 'string')
   )
     throw new Error('Saved hearts could not be read.');
+  if (p.tester !== undefined && typeof p.tester !== 'boolean')
+    throw new Error('Saved tester flag could not be read.');
   if (p.latestDaily != null && (!validSession(p.latestDaily) || dailyDate(p.latestDaily) === null))
     throw new Error('Saved daily result could not be read.');
   const profile = p as unknown as Profile;
