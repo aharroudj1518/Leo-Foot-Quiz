@@ -9,21 +9,21 @@ async function openWith(page: Page, patch: Partial<Profile>) {
   }, profile);
   await page.goto('/');
 }
-const noHearts = { count: 0, regenAt: new Date().toISOString() };
+const noStamina = { count: 0, regenAt: new Date().toISOString() };
 const practice = (page: Page) =>
   page.getByRole('button', { name: /^Know the game, \d+ questions/ });
 
-test('with no hearts a practice round waits and offers no ad', async ({ page }) => {
-  await openWith(page, { hearts: noHearts });
+test('with no stamina a practice round waits and offers no ad', async ({ page }) => {
+  await openWith(page, { stamina: noStamina });
   await page.getByRole('button', { name: 'Starter difficulty', exact: true }).click();
   await practice(page).click();
-  await expect(page.getByText('No hearts left for now.')).toBeVisible();
-  await expect(page.getByText(/Next heart in \d+ min/)).toBeVisible();
+  await expect(page.getByText('No stamina left for now.')).toBeVisible();
+  await expect(page.getByText(/Next stamina in \d+ min/)).toBeVisible();
   await expect(page.getByRole('button', { name: /ad/i })).toHaveCount(0);
 });
 
-test('a tester has unlimited hearts', async ({ page }) => {
-  await openWith(page, { hearts: noHearts, tester: true });
+test('a tester has unlimited stamina', async ({ page }) => {
+  await openWith(page, { stamina: noStamina, tester: true });
   await page.getByRole('button', { name: 'Starter difficulty', exact: true }).click();
   await practice(page).click();
   await expect(page.getByRole('button', { name: 'Skip question', exact: true })).toBeVisible();

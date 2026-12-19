@@ -5,7 +5,7 @@ Evidence: the two XAPKs unpacked and read (manifests, bundled JS, strings, asset
 | | Football IQ | Golazo | Leoqo today |
 |---|---|---|---|
 | Hook | 5-clue player guess, lives, daily | Draft XI and simulate, energy | Visual quiz, collection, daily five |
-| Money | AdMob + one-time remove-ads | Subs + energy + 3 ad networks | Shop closed; AppLovin and hearts built, inert |
+| Money | AdMob + one-time remove-ads | Subs + energy + 3 ad networks | Shop closed; stamina built, no ads |
 | Social | Async duels, leaderboards | Rooms, duels, referrals | Challenge code only |
 | Languages | 1 | 19 | 1 |
 | Tracking | Firebase | PostHog, Adjust, Firebase | None |
@@ -26,8 +26,8 @@ Evidence: the two XAPKs unpacked and read (manifests, bundled JS, strings, asset
 
 ## Decisions needed from the owner
 
-1. Ads for a child audience: AppLovin must run child-directed (no personalised ads, no ATT prompt) or ads are dropped in favour of a one-time remove-ads or Legends purchase. Play Families and the Apple Kids category both restrict ad SDKs.
-2. Hearts: keep them (competitors use lives or energy) or drop them for a child-first product.
+1. Ads: dropped, owner decision 19 Dec.
+2. Stamina (renamed from hearts, which Football IQ and others use): kept, owner decision 19 Dec.
 
 ## Content pipeline (new)
 

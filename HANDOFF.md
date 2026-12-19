@@ -2,7 +2,7 @@
 
 ## Update since 12 Dec (read this first)
 
-Branch to continue from: `chore/testflight-profile` at `1ec4756`. It is **not merged to `master`**, so ads and hearts are not on the live site. `eas.json` has an uncommitted edit (TestFlight profile, push-key prompt off).
+Branch to continue from: `chore/testflight-profile` at `1ec4756`. It is **not merged to `master`**, so ads and stamina are not on the live site. `eas.json` has an uncommitted edit (TestFlight profile, push-key prompt off).
 
 | Date | Change | Where |
 |---|---|---|
@@ -11,7 +11,7 @@ Branch to continue from: `chore/testflight-profile` at `1ec4756`. It is **not me
 | 15 Dec | 26 women's portrait images deleted; live site serves 55 player photos | PR #15 |
 | 15 Dec | iOS TestFlight: `testflight` EAS profile, first signed iOS build (build 2) uploaded to App Store Connect. Leoqo app record now exists there. | `eas.json` (uncommitted) |
 | 15 Dec | Monetization step 1: AppLovin ads scaffolding. **Removed 19 Dec (owner decision: no ads, child audience).** | `375ce08` |
-| 15 Dec | **Monetization step 2:** hearts system. Wrong answer costs a heart; 1 regen per 20 min; 0 hearts redirects to a hearts screen (wait for regen; the rewarded-ad refill was removed 19 Dec); Legends owners and tester-code holders have unlimited hearts. Exempt: daily, family, revision, preview rounds, skip/timeout. | `1ec4756` |
+| 15 Dec | **Monetization step 2:** stamina system. Wrong answer costs a stamina point; 1 regen per 20 min; 0 stamina redirects to a stamina screen (wait for regen; the rewarded-ad refill was removed 19 Dec); Legends owners and tester-code holders have unlimited stamina. Exempt: daily, family, revision, preview rounds, skip/timeout. | `1ec4756` |
 
 `npm run verify` on `1ec4756`: 189 unit tests, web build, 94 Playwright tests pass.
 
@@ -21,14 +21,14 @@ Branch to continue from: `chore/testflight-profile` at `1ec4756`. It is **not me
 
 ### Tester code (19 Dec)
 
-Settings > Tester code unlocks Legends and unlimited hearts without a purchase. Codes come from `EXPO_PUBLIC_TESTER_CODES` (comma list) at build time; unset means inert. Local codes are in git-ignored `.env.local`. For EAS builds run `eas env:create` (not committed: the repo is public). Do not set it on the Vercel web project. Codes ship inside the app: rotate per build.
+Settings > Tester code unlocks Legends and unlimited stamina without a purchase. Codes come from `EXPO_PUBLIC_TESTER_CODES` (comma list) at build time; unset means inert. Local codes are in git-ignored `.env.local`. For EAS builds run `eas env:create` (not committed: the repo is public). Do not set it on the Vercel web project. Codes ship inside the app: rotate per build.
 
 ### Monetization: gotchas
 
 - Rewarded ads cannot run on web (stub returns "unsupported"). Native only; needs a dev/preview build and real AppLovin keys.
-- Hearts live in `src/core/quiz.ts` (`heartsState`, `loseHeart`, `refillHeart`), stored as one (count, regenAt) anchor. Profiles with no `hearts` field load as full.
+- Stamina live in `src/core/quiz.ts` (`staminaState`, `loseStamina`, `refillStamina`), stored as one (count, regenAt) anchor. Profiles with no `stamina` field load as full.
 - Skip is free on purpose: an existing e2e test skips many questions in a row.
-- Ads plus hearts go against the "trustworthy for a child of 10 to 12" goal and Apple Kids / Google Families rules. Decide the age rating and ad content rating before shipping ads (see owner decisions below).
+- Ads plus stamina go against the "trustworthy for a child of 10 to 12" goal and Apple Kids / Google Families rules. Decide the age rating and ad content rating before shipping ads (see owner decisions below).
 - iOS production build resolves an Android-only RevenueCat key; set the iOS key before a paid iOS release.
 - Content gate (`scripts/check-release.mjs`) still blocks production store builds. Privacy policy is a draft.
 

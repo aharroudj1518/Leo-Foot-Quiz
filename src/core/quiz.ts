@@ -79,8 +79,8 @@ export type Profile = {
   sound: boolean;
   timed: boolean;
   reminder?: boolean;
-  hearts?: { count: number; regenAt: string };
-  /** Redeemed a tester code: Legends and unlimited hearts, no purchase. */
+  stamina?: { count: number; regenAt: string };
+  /** Redeemed a tester code: Legends and unlimited stamina, no purchase. */
   tester?: boolean;
   difficulty: Difficulty;
   reports: { questionId: string; reason: string; at: string }[];
@@ -342,44 +342,44 @@ export function revealNextClue(profile: Profile, question: Question): Profile {
 export function clueStars(answers: Answer[]) {
   return answers.reduce((total, a) => total + (a.correct && a.cluesUsed ? 4 - a.cluesUsed : 0), 0);
 }
-export const HEARTS_MAX = 5;
-const HEARTS_REGEN_MINUTES = 20;
+export const STAMINA_MAX = 5;
+const STAMINA_REGEN_MINUTES = 20;
 
 /**
- * Hearts regenerate on read from one stored (count, regenAt) anchor, not a timer.
- * Losing a heart while others are still regenerating keeps the existing schedule;
- * losing one from full hearts starts a fresh cycle. Several losses between ticks
+ * Stamina regenerate on read from one stored (count, regenAt) anchor, not a timer.
+ * Losing a stamina point while others are still regenerating keeps the existing schedule;
+ * losing one from full stamina starts a fresh cycle. Several losses between ticks
  * are an accepted approximation (a single anchor, not a timestamp per loss).
  */
-export function heartsState(
-  hearts: Profile['hearts'],
+export function staminaState(
+  stamina: Profile['stamina'],
   nowIso: string,
 ): { count: number; nextRegenAt: string | null } {
-  if (!hearts || hearts.count >= HEARTS_MAX) return { count: HEARTS_MAX, nextRegenAt: null };
-  const start = Date.parse(hearts.regenAt);
+  if (!stamina || stamina.count >= STAMINA_MAX) return { count: STAMINA_MAX, nextRegenAt: null };
+  const start = Date.parse(stamina.regenAt);
   const now = Date.parse(nowIso);
-  const count = Math.max(0, Math.min(hearts.count, HEARTS_MAX));
+  const count = Math.max(0, Math.min(stamina.count, STAMINA_MAX));
   if (!Number.isFinite(start) || !Number.isFinite(now) || now < start)
-    return { count, nextRegenAt: hearts.regenAt };
-  const tickMs = HEARTS_REGEN_MINUTES * 60000;
+    return { count, nextRegenAt: stamina.regenAt };
+  const tickMs = STAMINA_REGEN_MINUTES * 60000;
   const ticks = Math.floor((now - start) / tickMs);
-  const regained = Math.min(Math.max(ticks, 0), HEARTS_MAX - count);
+  const regained = Math.min(Math.max(ticks, 0), STAMINA_MAX - count);
   const settled = count + regained;
   const nextRegenAt =
-    settled < HEARTS_MAX ? new Date(start + regained * tickMs).toISOString() : null;
+    settled < STAMINA_MAX ? new Date(start + regained * tickMs).toISOString() : null;
   return { count: settled, nextRegenAt };
 }
 
-function loseHeart(hearts: Profile['hearts'], nowIso: string): NonNullable<Profile['hearts']> {
-  const settled = heartsState(hearts, nowIso);
+function loseStamina(stamina: Profile['stamina'], nowIso: string): NonNullable<Profile['stamina']> {
+  const settled = staminaState(stamina, nowIso);
   return { count: Math.max(0, settled.count - 1), regenAt: settled.nextRegenAt ?? nowIso };
 }
 
-/** Applied after a rewarded ad grants a heart. Clears the stored state once full again. */
-export function refillHeart(hearts: Profile['hearts'], nowIso: string): Profile['hearts'] {
-  const settled = heartsState(hearts, nowIso);
-  const count = Math.min(HEARTS_MAX, settled.count + 1);
-  return count >= HEARTS_MAX ? undefined : { count, regenAt: settled.nextRegenAt ?? nowIso };
+/** Applied after a rewarded ad grants a stamina point. Clears the stored state once full again. */
+export function refillStamina(stamina: Profile['stamina'], nowIso: string): Profile['stamina'] {
+  const settled = staminaState(stamina, nowIso);
+  const count = Math.min(STAMINA_MAX, settled.count + 1);
+  return count >= STAMINA_MAX ? undefined : { count, regenAt: settled.nextRegenAt ?? nowIso };
 }
 
 export function submit(
@@ -404,15 +404,15 @@ export function submit(
   const mistakes = answer.correct
     ? profile.mistakes.filter((id) => id !== q.id)
     : Array.from(new Set([...profile.mistakes, q.id]));
-  // The daily round and family mode never cost a heart: the grind loop is the
+  // The daily round and family mode never cost a stamina point: the grind loop is the
   // standard/topic/mystery rounds, not the low-friction daily habit.
-  const costsHeart = !answer.correct && !s.daily && !s.family && !value.startsWith('__');
+  const costsStamina = !answer.correct && !s.daily && !s.family && !value.startsWith('__');
   return {
     ...profile,
     solved: Array.from(new Set([...(profile.solved ?? []), ...(answer.correct ? [q.id] : [])])),
     mistakes,
     seen: Array.from(new Set([...profile.seen, q.id])),
-    hearts: costsHeart ? loseHeart(profile.hearts, nowIso) : profile.hearts,
+    stamina: costsStamina ? loseStamina(profile.stamina, nowIso) : profile.stamina,
     session: { ...s, answers: [...s.answers, answer] },
   };
 }
@@ -520,15 +520,15 @@ export function hydrate(raw: string | null, bank: Question[]): Profile {
   )
     throw new Error('Saved daily progress could not be read.');
   if (
-    p.hearts !== undefined &&
-    (!record(p.hearts) ||
-      typeof p.hearts.count !== 'number' ||
-      !Number.isSafeInteger(p.hearts.count) ||
-      p.hearts.count < 0 ||
-      p.hearts.count > HEARTS_MAX ||
-      typeof p.hearts.regenAt !== 'string')
+    p.stamina !== undefined &&
+    (!record(p.stamina) ||
+      typeof p.stamina.count !== 'number' ||
+      !Number.isSafeInteger(p.stamina.count) ||
+      p.stamina.count < 0 ||
+      p.stamina.count > STAMINA_MAX ||
+      typeof p.stamina.regenAt !== 'string')
   )
-    throw new Error('Saved hearts could not be read.');
+    throw new Error('Saved stamina could not be read.');
   if (p.tester !== undefined && typeof p.tester !== 'boolean')
     throw new Error('Saved tester flag could not be read.');
   if (p.latestDaily != null && (!validSession(p.latestDaily) || dailyDate(p.latestDaily) === null))

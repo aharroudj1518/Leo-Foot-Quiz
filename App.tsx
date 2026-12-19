@@ -40,7 +40,7 @@ import {
   correctAnswer,
   needsMoreSpecificAnswer,
   Difficulty,
-  heartsState,
+  staminaState,
   hydrate,
   readProgressFile,
   initialProfile,
@@ -178,7 +178,7 @@ type Screen =
   | 'squads'
   | 'album'
   | 'lineups'
-  | 'hearts';
+  | 'stamina';
 export default function App() {
   return (
     <SafeAreaProvider>
@@ -230,7 +230,7 @@ function Leoqo() {
     body = [s.body, { fontSize: textSize, lineHeight: textSize * 1.5 }];
   const today = useUtcDay(),
     dailyDone = dailyResult(profile, today);
-  const hearts = heartsState(profile.hearts, new Date().toISOString());
+  const stamina = staminaState(profile.stamina, new Date().toISOString());
   const unlocked = !!shop?.owned || !!profile.tester;
   useEffect(() => {
     if (Platform.OS !== 'android') return;
@@ -390,9 +390,9 @@ function Leoqo() {
       !options.preview &&
       !options.family &&
       !unlocked &&
-      heartsState(profileRef.current.hearts, new Date().toISOString()).count <= 0
+      staminaState(profileRef.current.stamina, new Date().toISOString()).count <= 0
     ) {
-      setScreen('hearts');
+      setScreen('stamina');
       return;
     }
     try {
@@ -834,17 +834,17 @@ function Leoqo() {
           keyboardShouldPersistTaps="handled"
           automaticallyAdjustKeyboardInsets
         >
-          {!fatal && screen === 'hearts' && (
+          {!fatal && screen === 'stamina' && (
             <View style={s.narrow}>
-              <Kicker>{t('hearts_kicker')}</Kicker>
-              <Text style={s.h1}>{t('hearts_title')}</Text>
-              <Text style={body}>{t('hearts_body')}</Text>
-              {hearts.nextRegenAt && (
+              <Kicker>{t('stamina_kicker')}</Kicker>
+              <Text style={s.h1}>{t('stamina_title')}</Text>
+              <Text style={body}>{t('stamina_body')}</Text>
+              {stamina.nextRegenAt && (
                 <Text style={body}>
-                  {t('hearts_next_in', {
+                  {t('stamina_next_in', {
                     minutes: Math.max(
                       1,
-                      Math.ceil((Date.parse(hearts.nextRegenAt) - Date.now()) / 60000),
+                      Math.ceil((Date.parse(stamina.nextRegenAt) - Date.now()) / 60000),
                     ),
                   })}
                 </Text>
